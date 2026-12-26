@@ -1,379 +1,239 @@
 row,column,value
-"Main setting, Clean labels, 1","more than 25% off, A",0.0
-"Main setting, Clean labels, 1","more than 25% off, B",0.0
-"Main setting, Clean labels, 1","more than 25% off, AWD",0.0
-"Main setting, Clean labels, 1","trial limit, A",16
-"Main setting, Clean labels, 1","trial limit, B",0
-"Main setting, Clean labels, 1","trial limit, AWD",0
-"Main setting, Clean labels, 1","strength limit, A",0
-"Main setting, Clean labels, 1","strength limit, B",0
-"Main setting, Clean labels, 1","strength limit, AWD",0
-"Main setting, Clean labels, 1","mean trials, A",3.07
-"Main setting, Clean labels, 1","mean trials, B",1.85
-"Main setting, Clean labels, 1","mean trials, AdaDecay",1.00
-"Main setting, Clean labels, 1","mean trials, AWD",2.32
-"Main setting, Clean labels, 1","mean trials, SWD",1.66
-"Main setting, Clean labels, 1","mean trials, CWD",1.37
-"Main setting, Clean labels, 1","mean known runs, A",4.07
-"Main setting, Clean labels, 1","mean known runs, B",2.85
-"Main setting, Clean labels, 1","mean known runs, AdaDecay",2.00
-"Main setting, Clean labels, 1","mean known runs, AWD",3.32
-"Main setting, Clean labels, 1","mean known runs, SWD",2.66
-"Main setting, Clean labels, 1","mean known runs, CWD",2.37
-"Main setting, 3","more than 25% off, A",0.8
-"Main setting, 3","more than 25% off, B",3.2
-"Main setting, 3","more than 25% off, AWD",0.0
-"Main setting, 3","trial limit, A",16
-"Main setting, 3","trial limit, B",3
-"Main setting, 3","trial limit, AWD",0
-"Main setting, 3","strength limit, A",0
-"Main setting, 3","strength limit, B",8
-"Main setting, 3","strength limit, AWD",0
-"Main setting, 3","mean trials, A",3.21
-"Main setting, 3","mean trials, B",1.93
-"Main setting, 3","mean trials, AdaDecay",1.10
-"Main setting, 3","mean trials, AWD",1.48
-"Main setting, 3","mean trials, SWD",1.53
-"Main setting, 3","mean trials, CWD",1.38
-"Main setting, 3","mean known runs, A",7.28
-"Main setting, 3","mean known runs, B",4.78
-"Main setting, 3","mean known runs, AdaDecay",3.10
-"Main setting, 3","mean known runs, AWD",4.81
-"Main setting, 3","mean known runs, SWD",4.19
-"Main setting, 3","mean known runs, CWD",3.75
-"Main setting, Symmetric 20%, 1","more than 25% off, A",2.0
-"Main setting, Symmetric 20%, 1","more than 25% off, B",0.0
-"Main setting, Symmetric 20%, 1","more than 25% off, AWD",0.0
-"Main setting, Symmetric 20%, 1","trial limit, A",35
-"Main setting, Symmetric 20%, 1","trial limit, B",0
-"Main setting, Symmetric 20%, 1","trial limit, AWD",0
-"Main setting, Symmetric 20%, 1","strength limit, A",0
-"Main setting, Symmetric 20%, 1","strength limit, B",0
-"Main setting, Symmetric 20%, 1","strength limit, AWD",0
-"Main setting, Symmetric 20%, 1","mean trials, A",3.94
-"Main setting, Symmetric 20%, 1","mean trials, B",1.71
-"Main setting, Symmetric 20%, 1","mean trials, AdaDecay",1.00
-"Main setting, Symmetric 20%, 1","mean trials, AWD",2.11
-"Main setting, Symmetric 20%, 1","mean trials, SWD",1.72
-"Main setting, Symmetric 20%, 1","mean trials, CWD",1.19
-"Main setting, Symmetric 20%, 1","mean known runs, A",4.94
-"Main setting, Symmetric 20%, 1","mean known runs, B",2.71
-"Main setting, Symmetric 20%, 1","mean known runs, AdaDecay",2.00
-"Main setting, Symmetric 20%, 1","mean known runs, AWD",3.11
-"Main setting, Symmetric 20%, 1","mean known runs, SWD",2.72
-"Main setting, Symmetric 20%, 1","mean known runs, CWD",2.19
-"Main setting, 3","more than 25% off, A",1.6
-"Main setting, 3","more than 25% off, B",3.6
-"Main setting, 3","more than 25% off, AWD",1.6
-"Main setting, 3","trial limit, A",24
-"Main setting, 3","trial limit, B",0
-"Main setting, 3","trial limit, AWD",6
-"Main setting, 3","strength limit, A",0
-"Main setting, 3","strength limit, B",10
-"Main setting, 3","strength limit, AWD",0
-"Main setting, 3","mean trials, A",3.53
-"Main setting, 3","mean trials, B",1.65
-"Main setting, 3","mean trials, AdaDecay",1.09
-"Main setting, 3","mean trials, AWD",1.52
-"Main setting, 3","mean trials, SWD",1.43
-"Main setting, 3","mean trials, CWD",1.39
-"Main setting, 3","mean known runs, A",8.47
-"Main setting, 3","mean known runs, B",4.36
-"Main setting, 3","mean known runs, AdaDecay",3.09
-"Main setting, 3","mean known runs, AWD",4.62
-"Main setting, 3","mean known runs, SWD",4.15
-"Main setting, 3","mean known runs, CWD",3.58
-"Main setting, Class-dependent 20%, 1","more than 25% off, A",0.0
-"Main setting, Class-dependent 20%, 1","more than 25% off, B",0.0
-"Main setting, Class-dependent 20%, 1","more than 25% off, AWD",0.0
-"Main setting, Class-dependent 20%, 1","trial limit, A",24
-"Main setting, Class-dependent 20%, 1","trial limit, B",0
-"Main setting, Class-dependent 20%, 1","trial limit, AWD",0
-"Main setting, Class-dependent 20%, 1","strength limit, A",0
-"Main setting, Class-dependent 20%, 1","strength limit, B",0
-"Main setting, Class-dependent 20%, 1","strength limit, AWD",0
-"Main setting, Class-dependent 20%, 1","mean trials, A",3.68
-"Main setting, Class-dependent 20%, 1","mean trials, B",1.65
-"Main setting, Class-dependent 20%, 1","mean trials, AdaDecay",1.01
-"Main setting, Class-dependent 20%, 1","mean trials, AWD",2.13
-"Main setting, Class-dependent 20%, 1","mean trials, SWD",1.83
-"Main setting, Class-dependent 20%, 1","mean trials, CWD",1.25
-"Main setting, Class-dependent 20%, 1","mean known runs, A",4.68
-"Main setting, Class-dependent 20%, 1","mean known runs, B",2.65
-"Main setting, Class-dependent 20%, 1","mean known runs, AdaDecay",2.01
-"Main setting, Class-dependent 20%, 1","mean known runs, AWD",3.13
-"Main setting, Class-dependent 20%, 1","mean known runs, SWD",2.83
-"Main setting, Class-dependent 20%, 1","mean known runs, CWD",2.25
-"Main setting, 3","more than 25% off, A",0.8
-"Main setting, 3","more than 25% off, B",0.0
-"Main setting, 3","more than 25% off, AWD",0.0
-"Main setting, 3","trial limit, A",23
-"Main setting, 3","trial limit, B",0
-"Main setting, 3","trial limit, AWD",0
-"Main setting, 3","strength limit, A",0
-"Main setting, 3","strength limit, B",2
-"Main setting, 3","strength limit, AWD",0
-"Main setting, 3","mean trials, A",3.33
-"Main setting, 3","mean trials, B",1.68
-"Main setting, 3","mean trials, AdaDecay",1.14
-"Main setting, 3","mean trials, AWD",1.38
-"Main setting, 3","mean trials, SWD",1.41
-"Main setting, 3","mean trials, CWD",1.35
-"Main setting, 3","mean known runs, A",8.01
-"Main setting, 3","mean known runs, B",4.33
-"Main setting, 3","mean known runs, AdaDecay",3.15
-"Main setting, 3","mean known runs, AWD",4.51
-"Main setting, 3","mean known runs, SWD",4.25
-"Main setting, 3","mean known runs, CWD",3.60
-"Main setting, Symmetric 10%, 1","more than 25% off, A",0.4
-"Main setting, Symmetric 10%, 1","more than 25% off, B",0.0
-"Main setting, Symmetric 10%, 1","more than 25% off, AWD",0.0
-"Main setting, Symmetric 10%, 1","trial limit, A",19
-"Main setting, Symmetric 10%, 1","trial limit, B",0
-"Main setting, Symmetric 10%, 1","trial limit, AWD",0
-"Main setting, Symmetric 10%, 1","strength limit, A",0
-"Main setting, Symmetric 10%, 1","strength limit, B",0
-"Main setting, Symmetric 10%, 1","strength limit, AWD",0
-"Main setting, Symmetric 10%, 1","mean trials, A",3.63
-"Main setting, Symmetric 10%, 1","mean trials, B",1.55
-"Main setting, Symmetric 10%, 1","mean trials, AdaDecay",1.00
-"Main setting, Symmetric 10%, 1","mean trials, AWD",2.10
-"Main setting, Symmetric 10%, 1","mean trials, SWD",1.64
-"Main setting, Symmetric 10%, 1","mean trials, CWD",1.29
-"Main setting, Symmetric 10%, 1","mean known runs, A",4.63
-"Main setting, Symmetric 10%, 1","mean known runs, B",2.55
-"Main setting, Symmetric 10%, 1","mean known runs, AdaDecay",2.00
-"Main setting, Symmetric 10%, 1","mean known runs, AWD",3.10
-"Main setting, Symmetric 10%, 1","mean known runs, SWD",2.64
-"Main setting, Symmetric 10%, 1","mean known runs, CWD",2.29
-"Main setting, 3","more than 25% off, A",0.4
-"Main setting, 3","more than 25% off, B",2.4
-"Main setting, 3","more than 25% off, AWD",0.0
-"Main setting, 3","trial limit, A",20
-"Main setting, 3","trial limit, B",0
-"Main setting, 3","trial limit, AWD",2
-"Main setting, 3","strength limit, A",0
-"Main setting, 3","strength limit, B",9
-"Main setting, 3","strength limit, AWD",0
-"Main setting, 3","mean trials, A",3.02
-"Main setting, 3","mean trials, B",1.52
-"Main setting, 3","mean trials, AdaDecay",1.10
-"Main setting, 3","mean trials, AWD",1.42
-"Main setting, 3","mean trials, SWD",1.43
-"Main setting, 3","mean trials, CWD",1.47
-"Main setting, 3","mean known runs, A",7.64
-"Main setting, 3","mean known runs, B",4.08
-"Main setting, 3","mean known runs, AdaDecay",3.10
-"Main setting, 3","mean known runs, AWD",4.52
-"Main setting, 3","mean known runs, SWD",4.07
-"Main setting, 3","mean known runs, CWD",3.75
-"Main setting, Symmetric 40%, 1","more than 25% off, A",2.0
-"Main setting, Symmetric 40%, 1","more than 25% off, B",0.0
-"Main setting, Symmetric 40%, 1","more than 25% off, AWD",0.0
-"Main setting, Symmetric 40%, 1","trial limit, A",61
-"Main setting, Symmetric 40%, 1","trial limit, B",0
-"Main setting, Symmetric 40%, 1","trial limit, AWD",1
-"Main setting, Symmetric 40%, 1","strength limit, A",0
-"Main setting, Symmetric 40%, 1","strength limit, B",0
-"Main setting, Symmetric 40%, 1","strength limit, AWD",0
-"Main setting, Symmetric 40%, 1","mean trials, A",4.50
-"Main setting, Symmetric 40%, 1","mean trials, B",1.96
-"Main setting, Symmetric 40%, 1","mean trials, AdaDecay",1.00
-"Main setting, Symmetric 40%, 1","mean trials, AWD",2.35
-"Main setting, Symmetric 40%, 1","mean trials, SWD",1.87
-"Main setting, Symmetric 40%, 1","mean trials, CWD",1.17
-"Main setting, Symmetric 40%, 1","mean known runs, A",5.50
-"Main setting, Symmetric 40%, 1","mean known runs, B",2.96
-"Main setting, Symmetric 40%, 1","mean known runs, AdaDecay",2.00
-"Main setting, Symmetric 40%, 1","mean known runs, AWD",3.35
-"Main setting, Symmetric 40%, 1","mean known runs, SWD",2.87
-"Main setting, Symmetric 40%, 1","mean known runs, CWD",2.17
-"Main setting, 3","more than 25% off, A",3.2
-"Main setting, 3","more than 25% off, B",9.9
-"Main setting, 3","more than 25% off, AWD",5.2
-"Main setting, 3","trial limit, A",70
-"Main setting, 3","trial limit, B",0
-"Main setting, 3","trial limit, AWD",16
-"Main setting, 3","strength limit, A",0
-"Main setting, 3","strength limit, B",41
-"Main setting, 3","strength limit, AWD",0
-"Main setting, 3","mean trials, A",4.65
-"Main setting, 3","mean trials, B",1.66
-"Main setting, 3","mean trials, AdaDecay",1.13
-"Main setting, 3","mean trials, AWD",1.87
-"Main setting, 3","mean trials, SWD",1.46
-"Main setting, 3","mean trials, CWD",1.38
-"Main setting, 3","mean known runs, A",10.15
-"Main setting, 3","mean known runs, B",4.62
-"Main setting, 3","mean known runs, AdaDecay",3.13
-"Main setting, 3","mean known runs, AWD",5.23
-"Main setting, 3","mean known runs, SWD",4.34
-"Main setting, 3","mean known runs, CWD",3.56
-"Learning rate 0.001, Clean labels, 1","more than 25% off, A",0.0
-"Learning rate 0.001, Clean labels, 1","more than 25% off, B",0.0
-"Learning rate 0.001, Clean labels, 1","more than 25% off, AWD",0.0
-"Learning rate 0.001, Clean labels, 1","trial limit, A",9
-"Learning rate 0.001, Clean labels, 1","trial limit, B",0
-"Learning rate 0.001, Clean labels, 1","trial limit, AWD",0
-"Learning rate 0.001, Clean labels, 1","strength limit, A",0
-"Learning rate 0.001, Clean labels, 1","strength limit, B",0
-"Learning rate 0.001, Clean labels, 1","strength limit, AWD",0
-"Learning rate 0.001, Clean labels, 1","mean trials, A",3.07
-"Learning rate 0.001, Clean labels, 1","mean trials, B",1.67
-"Learning rate 0.001, Clean labels, 1","mean trials, AdaDecay",1.00
-"Learning rate 0.001, Clean labels, 1","mean trials, AWD",1.98
-"Learning rate 0.001, Clean labels, 1","mean trials, SWD",1.58
-"Learning rate 0.001, Clean labels, 1","mean trials, CWD",1.27
-"Learning rate 0.001, Clean labels, 1","mean known runs, A",4.07
-"Learning rate 0.001, Clean labels, 1","mean known runs, B",2.67
-"Learning rate 0.001, Clean labels, 1","mean known runs, AdaDecay",2.00
-"Learning rate 0.001, Clean labels, 1","mean known runs, AWD",2.98
-"Learning rate 0.001, Clean labels, 1","mean known runs, SWD",2.58
-"Learning rate 0.001, Clean labels, 1","mean known runs, CWD",2.27
-"Learning rate 0.001, 3","more than 25% off, A",0.4
-"Learning rate 0.001, 3","more than 25% off, B",0.4
-"Learning rate 0.001, 3","more than 25% off, AWD",0.0
-"Learning rate 0.001, 3","trial limit, A",5
-"Learning rate 0.001, 3","trial limit, B",0
-"Learning rate 0.001, 3","trial limit, AWD",0
-"Learning rate 0.001, 3","strength limit, A",0
-"Learning rate 0.001, 3","strength limit, B",3
-"Learning rate 0.001, 3","strength limit, AWD",0
-"Learning rate 0.001, 3","mean trials, A",2.79
-"Learning rate 0.001, 3","mean trials, B",1.44
-"Learning rate 0.001, 3","mean trials, AdaDecay",1.00
-"Learning rate 0.001, 3","mean trials, AWD",1.54
-"Learning rate 0.001, 3","mean trials, SWD",1.42
-"Learning rate 0.001, 3","mean trials, CWD",1.37
-"Learning rate 0.001, 3","mean known runs, A",6.86
-"Learning rate 0.001, 3","mean known runs, B",4.11
-"Learning rate 0.001, 3","mean known runs, AdaDecay",3.00
-"Learning rate 0.001, 3","mean known runs, AWD",4.52
-"Learning rate 0.001, 3","mean known runs, SWD",4.00
-"Learning rate 0.001, 3","mean known runs, CWD",3.64
-"Learning rate 0.001, Symmetric 20%, 1","more than 25% off, A",0.0
-"Learning rate 0.001, Symmetric 20%, 1","more than 25% off, B",0.0
-"Learning rate 0.001, Symmetric 20%, 1","more than 25% off, AWD",0.0
-"Learning rate 0.001, Symmetric 20%, 1","trial limit, A",22
-"Learning rate 0.001, Symmetric 20%, 1","trial limit, B",0
-"Learning rate 0.001, Symmetric 20%, 1","trial limit, AWD",0
-"Learning rate 0.001, Symmetric 20%, 1","strength limit, A",0
-"Learning rate 0.001, Symmetric 20%, 1","strength limit, B",0
-"Learning rate 0.001, Symmetric 20%, 1","strength limit, AWD",0
-"Learning rate 0.001, Symmetric 20%, 1","mean trials, A",3.54
-"Learning rate 0.001, Symmetric 20%, 1","mean trials, B",1.40
-"Learning rate 0.001, Symmetric 20%, 1","mean trials, AdaDecay",1.00
-"Learning rate 0.001, Symmetric 20%, 1","mean trials, AWD",2.03
-"Learning rate 0.001, Symmetric 20%, 1","mean trials, SWD",1.66
-"Learning rate 0.001, Symmetric 20%, 1","mean trials, CWD",1.20
-"Learning rate 0.001, Symmetric 20%, 1","mean known runs, A",4.54
-"Learning rate 0.001, Symmetric 20%, 1","mean known runs, B",2.40
-"Learning rate 0.001, Symmetric 20%, 1","mean known runs, AdaDecay",2.00
-"Learning rate 0.001, Symmetric 20%, 1","mean known runs, AWD",3.03
-"Learning rate 0.001, Symmetric 20%, 1","mean known runs, SWD",2.66
-"Learning rate 0.001, Symmetric 20%, 1","mean known runs, CWD",2.20
-"Learning rate 0.001, 3","more than 25% off, A",0.4
-"Learning rate 0.001, 3","more than 25% off, B",0.4
-"Learning rate 0.001, 3","more than 25% off, AWD",0.0
-"Learning rate 0.001, 3","trial limit, A",26
-"Learning rate 0.001, 3","trial limit, B",0
-"Learning rate 0.001, 3","trial limit, AWD",0
-"Learning rate 0.001, 3","strength limit, A",0
-"Learning rate 0.001, 3","strength limit, B",8
-"Learning rate 0.001, 3","strength limit, AWD",0
-"Learning rate 0.001, 3","mean trials, A",3.56
-"Learning rate 0.001, 3","mean trials, B",1.50
-"Learning rate 0.001, 3","mean trials, AdaDecay",1.02
-"Learning rate 0.001, 3","mean trials, AWD",1.50
-"Learning rate 0.001, 3","mean trials, SWD",1.43
-"Learning rate 0.001, 3","mean trials, CWD",1.31
-"Learning rate 0.001, 3","mean known runs, A",8.10
-"Learning rate 0.001, 3","mean known runs, B",3.90
-"Learning rate 0.001, 3","mean known runs, AdaDecay",3.02
-"Learning rate 0.001, 3","mean known runs, AWD",4.52
-"Learning rate 0.001, 3","mean known runs, SWD",4.09
-"Learning rate 0.001, 3","mean known runs, CWD",3.52
-"Network [256, 128], Clean labels, 1","more than 25% off, A",0.8
-"Network [256, 128], Clean labels, 1","more than 25% off, B",0.0
-"Network [256, 128], Clean labels, 1","more than 25% off, AWD",3.6
-"Network [256, 128], Clean labels, 1","trial limit, A",31
-"Network [256, 128], Clean labels, 1","trial limit, B",1
-"Network [256, 128], Clean labels, 1","trial limit, AWD",0
-"Network [256, 128], Clean labels, 1","strength limit, A",0
-"Network [256, 128], Clean labels, 1","strength limit, B",0
-"Network [256, 128], Clean labels, 1","strength limit, AWD",9
-"Network [256, 128], Clean labels, 1","mean trials, A",4.05
-"Network [256, 128], Clean labels, 1","mean trials, B",2.16
-"Network [256, 128], Clean labels, 1","mean trials, AdaDecay",1.00
-"Network [256, 128], Clean labels, 1","mean trials, AWD",2.57
-"Network [256, 128], Clean labels, 1","mean trials, SWD",1.51
-"Network [256, 128], Clean labels, 1","mean trials, CWD",1.17
-"Network [256, 128], Clean labels, 1","mean known runs, A",5.05
-"Network [256, 128], Clean labels, 1","mean known runs, B",3.16
-"Network [256, 128], Clean labels, 1","mean known runs, AdaDecay",2.00
-"Network [256, 128], Clean labels, 1","mean known runs, AWD",3.57
-"Network [256, 128], Clean labels, 1","mean known runs, SWD",2.51
-"Network [256, 128], Clean labels, 1","mean known runs, CWD",2.17
-"Network [256, 128], 3","more than 25% off, A",0.4
-"Network [256, 128], 3","more than 25% off, B",2.4
-"Network [256, 128], 3","more than 25% off, AWD",7.1
-"Network [256, 128], 3","trial limit, A",11
-"Network [256, 128], 3","trial limit, B",3
-"Network [256, 128], 3","trial limit, AWD",0
-"Network [256, 128], 3","strength limit, A",0
-"Network [256, 128], 3","strength limit, B",7
-"Network [256, 128], 3","strength limit, AWD",18
-"Network [256, 128], 3","mean trials, A",2.88
-"Network [256, 128], 3","mean trials, B",2.08
-"Network [256, 128], 3","mean trials, AdaDecay",1.09
-"Network [256, 128], 3","mean trials, AWD",1.36
-"Network [256, 128], 3","mean trials, SWD",1.43
-"Network [256, 128], 3","mean trials, CWD",1.25
-"Network [256, 128], 3","mean known runs, A",7.93
-"Network [256, 128], 3","mean known runs, B",5.25
-"Network [256, 128], 3","mean known runs, AdaDecay",3.09
-"Network [256, 128], 3","mean known runs, AWD",4.93
-"Network [256, 128], 3","mean known runs, SWD",3.94
-"Network [256, 128], 3","mean known runs, CWD",3.42
-"Network [256, 128], Symmetric 20%, 1","more than 25% off, A",0.8
-"Network [256, 128], Symmetric 20%, 1","more than 25% off, B",0.0
-"Network [256, 128], Symmetric 20%, 1","more than 25% off, AWD",0.0
-"Network [256, 128], Symmetric 20%, 1","trial limit, A",35
-"Network [256, 128], Symmetric 20%, 1","trial limit, B",0
-"Network [256, 128], Symmetric 20%, 1","trial limit, AWD",1
-"Network [256, 128], Symmetric 20%, 1","strength limit, A",0
-"Network [256, 128], Symmetric 20%, 1","strength limit, B",0
-"Network [256, 128], Symmetric 20%, 1","strength limit, AWD",0
-"Network [256, 128], Symmetric 20%, 1","mean trials, A",4.20
-"Network [256, 128], Symmetric 20%, 1","mean trials, B",1.69
-"Network [256, 128], Symmetric 20%, 1","mean trials, AdaDecay",1.01
-"Network [256, 128], Symmetric 20%, 1","mean trials, AWD",2.46
-"Network [256, 128], Symmetric 20%, 1","mean trials, SWD",1.47
-"Network [256, 128], Symmetric 20%, 1","mean trials, CWD",1.06
-"Network [256, 128], Symmetric 20%, 1","mean known runs, A",5.20
-"Network [256, 128], Symmetric 20%, 1","mean known runs, B",2.69
-"Network [256, 128], Symmetric 20%, 1","mean known runs, AdaDecay",2.01
-"Network [256, 128], Symmetric 20%, 1","mean known runs, AWD",3.46
-"Network [256, 128], Symmetric 20%, 1","mean known runs, SWD",2.47
-"Network [256, 128], Symmetric 20%, 1","mean known runs, CWD",2.06
-"Network [256, 128], 3","more than 25% off, A",1.2
-"Network [256, 128], 3","more than 25% off, B",2.4
-"Network [256, 128], 3","more than 25% off, AWD",1.6
-"Network [256, 128], 3","trial limit, A",34
-"Network [256, 128], 3","trial limit, B",0
-"Network [256, 128], 3","trial limit, AWD",8
-"Network [256, 128], 3","strength limit, A",0
-"Network [256, 128], 3","strength limit, B",9
-"Network [256, 128], 3","strength limit, AWD",0
-"Network [256, 128], 3","mean trials, A",3.78
-"Network [256, 128], 3","mean trials, B",1.81
-"Network [256, 128], 3","mean trials, AdaDecay",1.10
-"Network [256, 128], 3","mean trials, AWD",1.62
-"Network [256, 128], 3","mean trials, SWD",1.39
-"Network [256, 128], 3","mean trials, CWD",1.18
-"Network [256, 128], 3","mean known runs, A",8.98
-"Network [256, 128], 3","mean known runs, B",4.50
-"Network [256, 128], 3","mean known runs, AdaDecay",3.10
-"Network [256, 128], 3","mean known runs, AWD",5.08
-"Network [256, 128], 3","mean known runs, SWD",3.86
-"Network [256, 128], 3","mean known runs, CWD",3.24
+"Learning rate 0.003, accuracy in percent, Best constant",Adult,84.55 (0.16)
+"Learning rate 0.003, accuracy in percent, Best constant",Bank,90.40 (0.25)
+"Learning rate 0.003, accuracy in percent, Best constant",Digits,97.33 (0.48)
+"Learning rate 0.003, accuracy in percent, Best constant",Adult-S,81.91 (0.62)
+"Learning rate 0.003, accuracy in percent, Best constant","Adult-S, corrected scaling",81.88
+"Learning rate 0.003, accuracy in percent, Best constant",Bank-S,88.56 (0.33)
+"Learning rate 0.003, accuracy in percent, Best constant",Digits-S,89.05 (0.88)
+"Learning rate 0.003, accuracy in percent, Best constant, its coefficient",Adult,1
+"Learning rate 0.003, accuracy in percent, Best constant, its coefficient",Bank,3
+"Learning rate 0.003, accuracy in percent, Best constant, its coefficient",Digits,1
+"Learning rate 0.003, accuracy in percent, Best constant, its coefficient",Adult-S,10
+"Learning rate 0.003, accuracy in percent, Best constant, its coefficient","Adult-S, corrected scaling",10
+"Learning rate 0.003, accuracy in percent, Best constant, its coefficient",Bank-S,10
+"Learning rate 0.003, accuracy in percent, Best constant, its coefficient",Digits-S,3
+"Learning rate 0.003, accuracy in percent, Median constant",Adult,84.13 (0.45)
+"Learning rate 0.003, accuracy in percent, Median constant",Bank,89.54 (0.54)
+"Learning rate 0.003, accuracy in percent, Median constant",Digits,96.77 (0.53)
+"Learning rate 0.003, accuracy in percent, Median constant",Adult-S,72.60 (1.79)
+"Learning rate 0.003, accuracy in percent, Median constant","Adult-S, corrected scaling",72.46
+"Learning rate 0.003, accuracy in percent, Median constant",Bank-S,80.70 (2.16)
+"Learning rate 0.003, accuracy in percent, Median constant",Digits-S,84.56 (1.55)
+"Learning rate 0.003, accuracy in percent, Median constant, its coefficient",Adult,0
+"Learning rate 0.003, accuracy in percent, Median constant, its coefficient",Bank,0
+"Learning rate 0.003, accuracy in percent, Median constant, its coefficient",Digits,0
+"Learning rate 0.003, accuracy in percent, Median constant, its coefficient",Adult-S,1
+"Learning rate 0.003, accuracy in percent, Median constant, its coefficient","Adult-S, corrected scaling",1
+"Learning rate 0.003, accuracy in percent, Median constant, its coefficient",Bank-S,1
+"Learning rate 0.003, accuracy in percent, Median constant, its coefficient",Digits-S,0.01
+"Learning rate 0.003, accuracy in percent, Rule A",Adult,84.36 (0.25)
+"Learning rate 0.003, accuracy in percent, Rule A",Bank,89.93 (0.53)
+"Learning rate 0.003, accuracy in percent, Rule A",Digits,95.88 (0.40)
+"Learning rate 0.003, accuracy in percent, Rule A",Adult-S,72.78 (1.70)
+"Learning rate 0.003, accuracy in percent, Rule A","Adult-S, corrected scaling",72.41
+"Learning rate 0.003, accuracy in percent, Rule A",Bank-S,81.27 (1.73)
+"Learning rate 0.003, accuracy in percent, Rule A",Digits-S,89.87 (0.73)
+"Learning rate 0.003, accuracy in percent, Rule A, last coefficient",Adult,0.49
+"Learning rate 0.003, accuracy in percent, Rule A, last coefficient",Bank,0.52
+"Learning rate 0.003, accuracy in percent, Rule A, last coefficient",Digits,5.46
+"Learning rate 0.003, accuracy in percent, Rule A, last coefficient",Adult-S,1.12
+"Learning rate 0.003, accuracy in percent, Rule A, last coefficient",Bank-S,1.08
+"Learning rate 0.003, accuracy in percent, Rule A, last coefficient",Digits-S,5.63
+"Learning rate 0.003, accuracy in percent, AdaDecay, strength 0.0005",Adult,84.12
+"Learning rate 0.003, accuracy in percent, AdaDecay, strength 0.0005",Bank,89.38
+"Learning rate 0.003, accuracy in percent, AdaDecay, strength 0.0005",Digits,96.81
+"Learning rate 0.003, accuracy in percent, AdaDecay, strength 0.0005",Adult-S,70.92
+"Learning rate 0.003, accuracy in percent, AdaDecay, strength 0.0005","Adult-S, corrected scaling",70.68
+"Learning rate 0.003, accuracy in percent, AdaDecay, strength 0.0005",Bank-S,77.34
+"Learning rate 0.003, accuracy in percent, AdaDecay, strength 0.0005",Digits-S,84.60
+"Learning rate 0.003, accuracy in percent, AdaDecay, strength 1",Adult,84.51
+"Learning rate 0.003, accuracy in percent, AdaDecay, strength 1",Bank,90.16
+"Learning rate 0.003, accuracy in percent, AdaDecay, strength 1",Digits,97.11
+"Learning rate 0.003, accuracy in percent, AdaDecay, strength 1",Adult-S,73.18
+"Learning rate 0.003, accuracy in percent, AdaDecay, strength 1","Adult-S, corrected scaling",73.16
+"Learning rate 0.003, accuracy in percent, AdaDecay, strength 1",Bank-S,81.32
+"Learning rate 0.003, accuracy in percent, AdaDecay, strength 1",Digits-S,87.16
+"Learning rate 0.003, accuracy in percent, AdamP without decay",Adult,83.99
+"Learning rate 0.003, accuracy in percent, AdamP without decay",Bank,89.53
+"Learning rate 0.003, accuracy in percent, AdamP without decay",Digits,96.77
+"Learning rate 0.003, accuracy in percent, AdamP without decay",Adult-S,70.55
+"Learning rate 0.003, accuracy in percent, AdamP without decay","Adult-S, corrected scaling",70.54
+"Learning rate 0.003, accuracy in percent, AdamP without decay",Bank-S,77.42
+"Learning rate 0.003, accuracy in percent, AdamP without decay",Digits-S,84.64
+"Learning rate 0.003, accuracy in percent, Cosine schedule, 1 to 0",Adult,84.06
+"Learning rate 0.003, accuracy in percent, Cosine schedule, 1 to 0",Bank,89.89
+"Learning rate 0.003, accuracy in percent, Cosine schedule, 1 to 0",Digits,97.11
+"Learning rate 0.003, accuracy in percent, Cosine schedule, 1 to 0",Adult-S,71.22
+"Learning rate 0.003, accuracy in percent, Cosine schedule, 1 to 0","Adult-S, corrected scaling",71.14
+"Learning rate 0.003, accuracy in percent, Cosine schedule, 1 to 0",Bank-S,78.13
+"Learning rate 0.003, accuracy in percent, Cosine schedule, 1 to 0",Digits-S,85.68
+"Learning rate 0.003, accuracy in percent, Step schedule, 1, then 0",Adult,84.12
+"Learning rate 0.003, accuracy in percent, Step schedule, 1, then 0",Bank,89.88
+"Learning rate 0.003, accuracy in percent, Step schedule, 1, then 0",Digits,97.14
+"Learning rate 0.003, accuracy in percent, Step schedule, 1, then 0",Adult-S,70.82
+"Learning rate 0.003, accuracy in percent, Step schedule, 1, then 0","Adult-S, corrected scaling",70.80
+"Learning rate 0.003, accuracy in percent, Step schedule, 1, then 0",Bank-S,77.44
+"Learning rate 0.003, accuracy in percent, Step schedule, 1, then 0",Digits-S,85.38
+"Learning rate 0.003, training minus test accuracy, in points, Best constant",Adult,2.97
+"Learning rate 0.003, training minus test accuracy, in points, Best constant",Bank,1.30
+"Learning rate 0.003, training minus test accuracy, in points, Best constant",Digits,2.53
+"Learning rate 0.003, training minus test accuracy, in points, Best constant",Adult-S,-9.30
+"Learning rate 0.003, training minus test accuracy, in points, Best constant","Adult-S, corrected scaling",-9.21
+"Learning rate 0.003, training minus test accuracy, in points, Best constant",Bank-S,-14.12
+"Learning rate 0.003, training minus test accuracy, in points, Best constant",Digits-S,-5.37
+"Learning rate 0.003, training minus test accuracy, in points, Median constant",Adult,5.08
+"Learning rate 0.003, training minus test accuracy, in points, Median constant",Bank,4.75
+"Learning rate 0.003, training minus test accuracy, in points, Median constant",Digits,3.23
+"Learning rate 0.003, training minus test accuracy, in points, Median constant",Adult-S,14.68
+"Learning rate 0.003, training minus test accuracy, in points, Median constant","Adult-S, corrected scaling",14.81
+"Learning rate 0.003, training minus test accuracy, in points, Median constant",Bank-S,7.56
+"Learning rate 0.003, training minus test accuracy, in points, Median constant",Digits-S,7.96
+"Learning rate 0.003, training minus test accuracy, in points, Rule A",Adult,3.79
+"Learning rate 0.003, training minus test accuracy, in points, Rule A",Bank,3.34
+"Learning rate 0.003, training minus test accuracy, in points, Rule A",Digits,1.83
+"Learning rate 0.003, training minus test accuracy, in points, Rule A",Adult-S,14.03
+"Learning rate 0.003, training minus test accuracy, in points, Rule A","Adult-S, corrected scaling",14.50
+"Learning rate 0.003, training minus test accuracy, in points, Rule A",Bank-S,6.21
+"Learning rate 0.003, training minus test accuracy, in points, Rule A",Digits-S,-8.15
+"Learning rate 0.003, calibration error, Best constant",Adult,0.021
+"Learning rate 0.003, calibration error, Best constant",Bank,0.019
+"Learning rate 0.003, calibration error, Best constant",Digits,0.036
+"Learning rate 0.003, calibration error, Best constant",Adult-S,0.148
+"Learning rate 0.003, calibration error, Best constant","Adult-S, corrected scaling",0.147
+"Learning rate 0.003, calibration error, Best constant",Bank-S,0.184
+"Learning rate 0.003, calibration error, Best constant",Digits-S,0.228
+"Learning rate 0.003, calibration error, Median constant",Adult,0.042
+"Learning rate 0.003, calibration error, Median constant",Bank,0.031
+"Learning rate 0.003, calibration error, Median constant",Digits,0.014
+"Learning rate 0.003, calibration error, Median constant",Adult-S,0.076
+"Learning rate 0.003, calibration error, Median constant","Adult-S, corrected scaling",0.077
+"Learning rate 0.003, calibration error, Median constant",Bank-S,0.041
+"Learning rate 0.003, calibration error, Median constant",Digits-S,0.062
+"Learning rate 0.003, calibration error, Rule A",Adult,0.029
+"Learning rate 0.003, calibration error, Rule A",Bank,0.019
+"Learning rate 0.003, calibration error, Rule A",Digits,0.155
+"Learning rate 0.003, calibration error, Rule A",Adult-S,0.073
+"Learning rate 0.003, calibration error, Rule A","Adult-S, corrected scaling",0.076
+"Learning rate 0.003, calibration error, Rule A",Bank-S,0.038
+"Learning rate 0.003, calibration error, Rule A",Digits-S,0.331
+"Learning rate 0.001, accuracy in percent, Best constant",Adult-S,82.00
+"Learning rate 0.001, accuracy in percent, Best constant","Adult-S, corrected scaling",82.03
+"Learning rate 0.001, accuracy in percent, Best constant",Bank-S,89.05
+"Learning rate 0.001, accuracy in percent, Best constant",Digits-S,89.20
+"Learning rate 0.001, accuracy in percent, Median constant",Adult-S,72.92
+"Learning rate 0.001, accuracy in percent, Median constant","Adult-S, corrected scaling",72.88
+"Learning rate 0.001, accuracy in percent, Median constant",Bank-S,81.72
+"Learning rate 0.001, accuracy in percent, Median constant",Digits-S,88.83
+"Learning rate 0.001, accuracy in percent, Rule A",Adult-S,73.65
+"Learning rate 0.001, accuracy in percent, Rule A","Adult-S, corrected scaling",73.64
+"Learning rate 0.001, accuracy in percent, Rule A",Bank-S,82.61
+"Learning rate 0.001, accuracy in percent, Rule A",Digits-S,84.53
+"Learning rate 0.01, accuracy in percent, Best constant",Adult-S,80.12
+"Learning rate 0.01, accuracy in percent, Best constant","Adult-S, corrected scaling",80.12
+"Learning rate 0.01, accuracy in percent, Best constant",Bank-S,88.71
+"Learning rate 0.01, accuracy in percent, Best constant",Digits-S,88.31
+"Learning rate 0.01, accuracy in percent, Median constant",Adult-S,75.22
+"Learning rate 0.01, accuracy in percent, Median constant","Adult-S, corrected scaling",75.01
+"Learning rate 0.01, accuracy in percent, Median constant",Bank-S,85.26
+"Learning rate 0.01, accuracy in percent, Median constant",Digits-S,80.85
+"Learning rate 0.01, accuracy in percent, Rule A",Adult-S,74.93
+"Learning rate 0.01, accuracy in percent, Rule A","Adult-S, corrected scaling",75.04
+"Learning rate 0.01, accuracy in percent, Rule A",Bank-S,83.62
+"Learning rate 0.01, accuracy in percent, Rule A",Digits-S,89.35
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, Best minus median, constants",Adult,0.42
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, Best minus median, constants",Bank,0.86
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, Best minus median, constants",Digits,0.56
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, Best minus median, constants",Adult-S,9.30
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, Best minus median, constants","Adult-S, corrected scaling",9.43
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, Best minus median, constants",Bank-S,7.85
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, Best minus median, constants",Digits-S,4.49
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, Best minus median, starts of A",Adult,0.35
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, Best minus median, starts of A",Bank,0.36
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, Best minus median, starts of A",Digits,0.89
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, Best minus median, starts of A",Adult-S,8.27
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, Best minus median, starts of A","Adult-S, corrected scaling",8.62
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, Best minus median, starts of A",Bank-S,7.39
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, Best minus median, starts of A",Digits-S,0.67
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, Interquartile range, constants",Adult,0.30
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, Interquartile range, constants",Bank,1.10
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, Interquartile range, constants",Digits,4.03
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, Interquartile range, constants",Adult-S,5.12
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, Interquartile range, constants","Adult-S, corrected scaling",5.15
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, Interquartile range, constants",Bank-S,10.08
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, Interquartile range, constants",Digits-S,4.45
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, Interquartile range, starts of A",Adult,0.28
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, Interquartile range, starts of A",Bank,0.72
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, Interquartile range, starts of A",Digits,7.90
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, Interquartile range, starts of A",Adult-S,2.26
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, Interquartile range, starts of A","Adult-S, corrected scaling",2.46
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, Interquartile range, starts of A",Bank-S,4.46
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, Interquartile range, starts of A",Digits-S,6.60
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, Interquartile range, starts of A, without the value 30, constants",Adult,0.35
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, Interquartile range, starts of A, without the value 30, constants",Bank,0.67
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, Interquartile range, starts of A, without the value 30, constants",Digits,0.13
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, Interquartile range, starts of A, without the value 30, constants",Adult-S,4.88
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, Interquartile range, starts of A, without the value 30, constants","Adult-S, corrected scaling",4.84
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, Interquartile range, starts of A, without the value 30, constants",Bank-S,8.08
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, Interquartile range, starts of A, without the value 30, constants",Digits-S,2.28
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, Interquartile range, starts of A, without the value 30, starts of A",Adult,0.13
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, Interquartile range, starts of A, without the value 30, starts of A",Bank,0.09
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, Interquartile range, starts of A, without the value 30, starts of A",Digits,1.65
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, Interquartile range, starts of A, without the value 30, starts of A",Adult-S,1.66
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, Interquartile range, starts of A, without the value 30, starts of A","Adult-S, corrected scaling",1.70
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, Interquartile range, starts of A, without the value 30, starts of A",Bank-S,1.65
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, Interquartile range, starts of A, without the value 30, starts of A",Digits-S,0.71
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, Best constant, p",Adult,0.3750
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, Best constant, p",Bank,0.0625
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, Best constant, p",Digits,0.0625
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, Best constant, p",Adult-S,0.0625
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, Best constant, p",Bank-S,0.0625
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, Best constant, p",Digits-S,0.0625
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, Best constant, p, rank-biserial correlation",Adult,-0.53
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, Best constant, p, rank-biserial correlation",Bank,-1.00
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, Best constant, p, rank-biserial correlation",Digits,-1.00
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, Best constant, p, rank-biserial correlation",Adult-S,-1.00
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, Best constant, p, rank-biserial correlation",Bank-S,-1.00
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, Best constant, p, rank-biserial correlation",Digits-S,1.00
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, Best constant, p, standardized difference",Adult,-0.66
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, Best constant, p, standardized difference",Bank,-1.08
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, Best constant, p, standardized difference",Digits,-2.11
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, Best constant, p, standardized difference",Adult-S,-4.99
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, Best constant, p, standardized difference",Bank-S,-4.35
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, Best constant, p, standardized difference",Digits-S,3.86
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, Median constant, p",Adult,0.3750
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, Median constant, p",Bank,0.0625
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, Median constant, p",Digits,0.0625
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, Median constant, p",Adult-S,0.4375
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, Median constant, p",Bank-S,0.4375
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, Median constant, p",Digits-S,0.0625
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, Median constant, p, rank-biserial correlation",Adult,0.53
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, Median constant, p, rank-biserial correlation",Bank,1.00
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, Median constant, p, rank-biserial correlation",Digits,-1.00
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, Median constant, p, rank-biserial correlation",Adult-S,0.47
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, Median constant, p, rank-biserial correlation",Bank-S,0.47
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, Median constant, p, rank-biserial correlation",Digits-S,1.00
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, Median constant, p, standardized difference",Adult,0.56
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, Median constant, p, standardized difference",Bank,2.86
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, Median constant, p, standardized difference",Digits,-1.40
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, Median constant, p, standardized difference",Adult-S,0.52
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, Median constant, p, standardized difference",Bank-S,0.38
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, Median constant, p, standardized difference",Digits-S,3.10
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, Constant equal to the start, p",Adult,0.0315
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, Constant equal to the start, p",Bank,0.0757
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, Constant equal to the start, p",Digits,0.00014
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, Constant equal to the start, p",Adult-S,0.0768
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, Constant equal to the start, p",Bank-S,0.0027
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, Constant equal to the start, p",Digits-S,4.9e-5
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, Constant equal to the start, p, rank-biserial correlation",Adult,0.45
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, Constant equal to the start, p, rank-biserial correlation",Bank,0.41
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, Constant equal to the start, p, rank-biserial correlation",Digits,-0.74
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, Constant equal to the start, p, rank-biserial correlation",Adult-S,0.37
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, Constant equal to the start, p, rank-biserial correlation",Bank-S,0.63
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, Constant equal to the start, p, rank-biserial correlation",Digits-S,0.80
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, Constant equal to the start, p, standardized difference",Adult,0.43
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, Constant equal to the start, p, standardized difference",Bank,0.34
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, Constant equal to the start, p, standardized difference",Digits,-0.67
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, Constant equal to the start, p, standardized difference",Adult-S,0.31
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, Constant equal to the start, p, standardized difference",Bank-S,0.53
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, Constant equal to the start, p, standardized difference",Digits-S,0.93

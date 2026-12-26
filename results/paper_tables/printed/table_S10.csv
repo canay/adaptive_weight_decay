@@ -1,109 +1,505 @@
 row,column,value
-"Which group moves, Holm over 18, A and B minus the published rules, preset settings, clean",mean,-0.82
-"Which group moves, Holm over 18, A and B minus the published rules, preset settings, clean",95% interval,"[-1.68, -0.10]"
-"Which group moves, Holm over 18, A and B minus the published rules, preset settings, clean",positive,9/28
-"Which group moves, Holm over 18, A and B minus the published rules, preset settings, clean",raw p,0.040
-"Which group moves, Holm over 18, A and B minus the published rules, preset settings, clean",Holm p,0.319
-"Which group moves, Holm over 18, A and B minus the published rules, preset settings, clean",result,not shown
-"Which group moves, Holm over 18, A and B minus the published rules, preset settings, noisy",mean,0.81
-"Which group moves, Holm over 18, A and B minus the published rules, preset settings, noisy",95% interval,"[-0.05, 1.86]"
-"Which group moves, Holm over 18, A and B minus the published rules, preset settings, noisy",positive,16/28
-"Which group moves, Holm over 18, A and B minus the published rules, preset settings, noisy",raw p,0.118
-"Which group moves, Holm over 18, A and B minus the published rules, preset settings, noisy",Holm p,0.710
-"Which group moves, Holm over 18, A and B minus the published rules, preset settings, noisy",result,not shown
-"Which group moves, Holm over 18, A and B minus the published rules, joint search, clean",mean,-0.07
-"Which group moves, Holm over 18, A and B minus the published rules, joint search, clean",95% interval,"[-0.27, 0.07]"
-"Which group moves, Holm over 18, A and B minus the published rules, joint search, clean",positive,15/28
-"Which group moves, Holm over 18, A and B minus the published rules, joint search, clean",raw p,0.726
-"Which group moves, Holm over 18, A and B minus the published rules, joint search, clean",Holm p,1.000
-"Which group moves, Holm over 18, A and B minus the published rules, joint search, clean",result,not shown
-"Which group moves, Holm over 18, A and B minus the published rules, joint search, noisy",mean,0.10
-"Which group moves, Holm over 18, A and B minus the published rules, joint search, noisy",95% interval,"[-0.15, 0.36]"
-"Which group moves, Holm over 18, A and B minus the published rules, joint search, noisy",positive,18/28
-"Which group moves, Holm over 18, A and B minus the published rules, joint search, noisy",raw p,0.439
-"Which group moves, Holm over 18, A and B minus the published rules, joint search, noisy",Holm p,1.000
-"Which group moves, Holm over 18, A and B minus the published rules, joint search, noisy",result,not shown
-"Which group moves, Holm over 18, A and B minus the published rules, target, clean",mean,-0.45
-"Which group moves, Holm over 18, A and B minus the published rules, target, clean",95% interval,"[-0.73, -0.22]"
-"Which group moves, Holm over 18, A and B minus the published rules, target, clean",positive,7/28
-"Which group moves, Holm over 18, A and B minus the published rules, target, clean",raw p,5.0e-5
-"Which group moves, Holm over 18, A and B minus the published rules, target, clean",Holm p,0.00085
-"Which group moves, Holm over 18, A and B minus the published rules, target, clean",result,shown
-"Which group moves, Holm over 18, A and B minus the published rules, target, noisy",mean,-0.53
-"Which group moves, Holm over 18, A and B minus the published rules, target, noisy",95% interval,"[-1.03, -0.06]"
-"Which group moves, Holm over 18, A and B minus the published rules, target, noisy",positive,7/28
-"Which group moves, Holm over 18, A and B minus the published rules, target, noisy",raw p,0.042
-"Which group moves, Holm over 18, A and B minus the published rules, target, noisy",Holm p,0.319
-"Which group moves, Holm over 18, A and B minus the published rules, target, noisy",result,not shown
-"Which group moves, Holm over 18, Published rules, joint search minus preset, clean",mean,0.41
-"Which group moves, Holm over 18, Published rules, joint search minus preset, clean",95% interval,"[0.07, 0.85]"
-"Which group moves, Holm over 18, Published rules, joint search minus preset, clean",positive,19/28
-"Which group moves, Holm over 18, Published rules, joint search minus preset, clean",raw p,0.030
-"Which group moves, Holm over 18, Published rules, joint search minus preset, clean",Holm p,0.301
-"Which group moves, Holm over 18, Published rules, joint search minus preset, clean",result,not shown
-"Which group moves, Holm over 18, Published rules, joint search minus preset, noisy",mean,1.77
-"Which group moves, Holm over 18, Published rules, joint search minus preset, noisy",95% interval,"[0.83, 2.92]"
-"Which group moves, Holm over 18, Published rules, joint search minus preset, noisy",positive,24/28
-"Which group moves, Holm over 18, Published rules, joint search minus preset, noisy",raw p,7.0e-6
-"Which group moves, Holm over 18, Published rules, joint search minus preset, noisy",Holm p,0.00013
-"Which group moves, Holm over 18, Published rules, joint search minus preset, noisy",result,shown
-"Which group moves, Holm over 18, Published rules, target minus preset, clean",mean,-0.83
-"Which group moves, Holm over 18, Published rules, target minus preset, clean",95% interval,"[-1.45, -0.23]"
-"Which group moves, Holm over 18, Published rules, target minus preset, clean",positive,8/28
-"Which group moves, Holm over 18, Published rules, target minus preset, clean",raw p,0.012
-"Which group moves, Holm over 18, Published rules, target minus preset, clean",Holm p,0.140
-"Which group moves, Holm over 18, Published rules, target minus preset, clean",result,not shown
-"Which group moves, Holm over 18, Published rules, target minus preset, noisy",mean,0.08
-"Which group moves, Holm over 18, Published rules, target minus preset, noisy",95% interval,"[-0.79, 1.00]"
-"Which group moves, Holm over 18, Published rules, target minus preset, noisy",positive,14/28
-"Which group moves, Holm over 18, Published rules, target minus preset, noisy",raw p,0.867
-"Which group moves, Holm over 18, Published rules, target minus preset, noisy",Holm p,1.000
-"Which group moves, Holm over 18, Published rules, target minus preset, noisy",result,not shown
-"Which group moves, Holm over 18, A and B, joint search minus preset, clean",mean,1.17
-"Which group moves, Holm over 18, A and B, joint search minus preset, clean",95% interval,"[0.38, 2.13]"
-"Which group moves, Holm over 18, A and B, joint search minus preset, clean",positive,23/28
-"Which group moves, Holm over 18, A and B, joint search minus preset, clean",raw p,0.005
-"Which group moves, Holm over 18, A and B, joint search minus preset, clean",Holm p,0.069
-"Which group moves, Holm over 18, A and B, joint search minus preset, clean",result,not shown
-"Which group moves, Holm over 18, A and B, joint search minus preset, noisy",mean,1.07
-"Which group moves, Holm over 18, A and B, joint search minus preset, noisy",95% interval,"[0.53, 1.64]"
-"Which group moves, Holm over 18, A and B, joint search minus preset, noisy",positive,23/28
-"Which group moves, Holm over 18, A and B, joint search minus preset, noisy",raw p,0.00054
-"Which group moves, Holm over 18, A and B, joint search minus preset, noisy",Holm p,0.009
-"Which group moves, Holm over 18, A and B, joint search minus preset, noisy",result,shown
-"Which group moves, Holm over 18, A and B, target minus preset, clean",mean,-0.46
-"Which group moves, Holm over 18, A and B, target minus preset, clean",95% interval,"[-0.99, 0.10]"
-"Which group moves, Holm over 18, A and B, target minus preset, clean",positive,8/28
-"Which group moves, Holm over 18, A and B, target minus preset, clean",raw p,0.120
-"Which group moves, Holm over 18, A and B, target minus preset, clean",Holm p,0.710
-"Which group moves, Holm over 18, A and B, target minus preset, clean",result,not shown
-"Which group moves, Holm over 18, A and B, target minus preset, noisy",mean,-1.26
-"Which group moves, Holm over 18, A and B, target minus preset, noisy",95% interval,"[-1.99, -0.55]"
-"Which group moves, Holm over 18, A and B, target minus preset, noisy",positive,5/28
-"Which group moves, Holm over 18, A and B, target minus preset, noisy",raw p,0.002
-"Which group moves, Holm over 18, A and B, target minus preset, noisy",Holm p,0.029
-"Which group moves, Holm over 18, A and B, target minus preset, noisy",result,shown
-"Which group moves, Holm over 18, Interaction, only the published rules after joint search",mean,0.28
-"Which group moves, Holm over 18, Interaction, only the published rules after joint search",95% interval,"[-0.44, 1.13]"
-"Which group moves, Holm over 18, Interaction, only the published rules after joint search",positive,17/28
-"Which group moves, Holm over 18, Interaction, only the published rules after joint search",raw p,0.558
-"Which group moves, Holm over 18, Interaction, only the published rules after joint search",Holm p,1.000
-"Which group moves, Holm over 18, Interaction, only the published rules after joint search",result,not shown
-"Which group moves, Holm over 18, Interaction, only A and B after joint search",mean,1.53
-"Which group moves, Holm over 18, Interaction, only A and B after joint search",95% interval,"[0.54, 2.74]"
-"Which group moves, Holm over 18, Interaction, only A and B after joint search",positive,22/28
-"Which group moves, Holm over 18, Interaction, only A and B after joint search",raw p,0.003
-"Which group moves, Holm over 18, Interaction, only A and B after joint search",Holm p,0.045
-"Which group moves, Holm over 18, Interaction, only A and B after joint search",result,shown
-"Which group moves, Holm over 18, Interaction, only the published rules at the target",mean,0.72
-"Which group moves, Holm over 18, Interaction, only the published rules at the target",95% interval,"[0.15, 1.38]"
-"Which group moves, Holm over 18, Interaction, only the published rules at the target",positive,21/28
-"Which group moves, Holm over 18, Interaction, only the published rules at the target",raw p,0.027
-"Which group moves, Holm over 18, Interaction, only the published rules at the target",Holm p,0.296
-"Which group moves, Holm over 18, Interaction, only the published rules at the target",result,not shown
-"Which group moves, Holm over 18, Interaction, only A and B at the target",mean,0.83
-"Which group moves, Holm over 18, Interaction, only A and B at the target",95% interval,"[0.13, 1.60]"
-"Which group moves, Holm over 18, Interaction, only A and B at the target",positive,19/28
-"Which group moves, Holm over 18, Interaction, only A and B at the target",raw p,0.033
-"Which group moves, Holm over 18, Interaction, only A and B at the target",Holm p,0.301
-"Which group moves, Holm over 18, Interaction, only A and B at the target",result,not shown
+"Adult, full, clean","none, online",0.077
+"Adult, full, clean","fixed1, online",0.028
+"Adult, full, clean","ctrlA, online",0.043
+"Adult, full, clean","ctrlB, online",0.019
+"Adult, full, clean","adadecay, online",0.027
+"Adult, full, clean","awd, online",0.078
+"Adult, full, clean","swd, online",0.063
+"Adult, full, clean","cwd, online",0.044
+"Adult, full, clean","ctrlA, replay",0.040
+"Adult, full, clean","ctrlA, reverse",0.048
+"Adult, full, clean","ctrlA, constant",0.044
+"Adult, full, clean","ctrlB, replay",0.019
+"Adult, full, clean","ctrlB, reverse",0.033
+"Adult, full, clean","ctrlB, constant",0.018
+"Adult, full, noisy","none, online",0.050
+"Adult, full, noisy","fixed1, online",0.101
+"Adult, full, noisy","ctrlA, online",0.075
+"Adult, full, noisy","ctrlB, online",0.095
+"Adult, full, noisy","adadecay, online",0.101
+"Adult, full, noisy","awd, online",0.052
+"Adult, full, noisy","swd, online",0.052
+"Adult, full, noisy","cwd, online",0.068
+"Adult, full, noisy","ctrlA, replay",0.076
+"Adult, full, noisy","ctrlA, reverse",0.066
+"Adult, full, noisy","ctrlA, constant",0.073
+"Adult, full, noisy","ctrlB, replay",0.098
+"Adult, full, noisy","ctrlB, reverse",0.072
+"Adult, full, noisy","ctrlB, constant",0.088
+"Adult, half, clean","none, online",0.124
+"Adult, half, clean","fixed1, online",0.050
+"Adult, half, clean","ctrlA, online",0.068
+"Adult, half, clean","ctrlB, online",0.029
+"Adult, half, clean","adadecay, online",0.048
+"Adult, half, clean","awd, online",0.123
+"Adult, half, clean","swd, online",0.110
+"Adult, half, clean","cwd, online",0.076
+"Adult, half, clean","ctrlA, replay",0.067
+"Adult, half, clean","ctrlA, reverse",0.081
+"Adult, half, clean","ctrlA, constant",0.070
+"Adult, half, clean","ctrlB, replay",0.029
+"Adult, half, clean","ctrlB, reverse",0.055
+"Adult, half, clean","ctrlB, constant",0.032
+"Adult, half, noisy","none, online",0.165
+"Adult, half, noisy","fixed1, online",0.056
+"Adult, half, noisy","ctrlA, online",0.032
+"Adult, half, noisy","ctrlB, online",0.078
+"Adult, half, noisy","adadecay, online",0.056
+"Adult, half, noisy","awd, online",0.159
+"Adult, half, noisy","swd, online",0.139
+"Adult, half, noisy","cwd, online",0.051
+"Adult, half, noisy","ctrlA, replay",0.028
+"Adult, half, noisy","ctrlA, reverse",0.053
+"Adult, half, noisy","ctrlA, constant",0.034
+"Adult, half, noisy","ctrlB, replay",0.081
+"Adult, half, noisy","ctrlB, reverse",0.045
+"Adult, half, noisy","ctrlB, constant",0.071
+"Bank, full, clean","none, online",0.069
+"Bank, full, clean","fixed1, online",0.016
+"Bank, full, clean","ctrlA, online",0.032
+"Bank, full, clean","ctrlB, online",0.013
+"Bank, full, clean","adadecay, online",0.020
+"Bank, full, clean","awd, online",0.068
+"Bank, full, clean","swd, online",0.056
+"Bank, full, clean","cwd, online",0.029
+"Bank, full, clean","ctrlA, replay",0.029
+"Bank, full, clean","ctrlA, reverse",0.041
+"Bank, full, clean","ctrlA, constant",0.033
+"Bank, full, clean","ctrlB, replay",0.013
+"Bank, full, clean","ctrlB, reverse",0.022
+"Bank, full, clean","ctrlB, constant",0.013
+"Bank, full, noisy","none, online",0.060
+"Bank, full, noisy","fixed1, online",0.144
+"Bank, full, noisy","ctrlA, online",0.111
+"Bank, full, noisy","ctrlB, online",0.136
+"Bank, full, noisy","adadecay, online",0.128
+"Bank, full, noisy","awd, online",0.064
+"Bank, full, noisy","swd, online",0.071
+"Bank, full, noisy","cwd, online",0.107
+"Bank, full, noisy","ctrlA, replay",0.111
+"Bank, full, noisy","ctrlA, reverse",0.090
+"Bank, full, noisy","ctrlA, constant",0.105
+"Bank, full, noisy","ctrlB, replay",0.138
+"Bank, full, noisy","ctrlB, reverse",0.117
+"Bank, full, noisy","ctrlB, constant",0.128
+"Bank, half, clean","none, online",0.097
+"Bank, half, clean","fixed1, online",0.039
+"Bank, half, clean","ctrlA, online",0.056
+"Bank, half, clean","ctrlB, online",0.020
+"Bank, half, clean","adadecay, online",0.044
+"Bank, half, clean","awd, online",0.094
+"Bank, half, clean","swd, online",0.087
+"Bank, half, clean","cwd, online",0.063
+"Bank, half, clean","ctrlA, replay",0.055
+"Bank, half, clean","ctrlA, reverse",0.072
+"Bank, half, clean","ctrlA, constant",0.058
+"Bank, half, clean","ctrlB, replay",0.021
+"Bank, half, clean","ctrlB, reverse",0.047
+"Bank, half, clean","ctrlB, constant",0.020
+"Bank, half, noisy","none, online",0.129
+"Bank, half, noisy","fixed1, online",0.099
+"Bank, half, noisy","ctrlA, online",0.063
+"Bank, half, noisy","ctrlB, online",0.118
+"Bank, half, noisy","adadecay, online",0.081
+"Bank, half, noisy","awd, online",0.127
+"Bank, half, noisy","swd, online",0.104
+"Bank, half, noisy","cwd, online",0.047
+"Bank, half, noisy","ctrlA, replay",0.062
+"Bank, half, noisy","ctrlA, reverse",0.053
+"Bank, half, noisy","ctrlA, constant",0.060
+"Bank, half, noisy","ctrlB, replay",0.115
+"Bank, half, noisy","ctrlB, reverse",0.072
+"Bank, half, noisy","ctrlB, constant",0.102
+"Digits, full, clean","none, online",0.014
+"Digits, full, clean","fixed1, online",0.032
+"Digits, full, clean","ctrlA, online",0.090
+"Digits, full, clean","ctrlB, online",0.165
+"Digits, full, clean","adadecay, online",0.031
+"Digits, full, clean","awd, online",0.015
+"Digits, full, clean","swd, online",0.014
+"Digits, full, clean","cwd, online",0.013
+"Digits, full, clean","ctrlA, replay",0.089
+"Digits, full, clean","ctrlA, reverse",0.027
+"Digits, full, clean","ctrlA, constant",0.083
+"Digits, full, clean","ctrlB, replay",0.167
+"Digits, full, clean","ctrlB, reverse",0.033
+"Digits, full, clean","ctrlB, constant",0.140
+"Digits, full, noisy","none, online",0.145
+"Digits, full, noisy","fixed1, online",0.230
+"Digits, full, noisy","ctrlA, online",0.294
+"Digits, full, noisy","ctrlB, online",0.350
+"Digits, full, noisy","adadecay, online",0.224
+"Digits, full, noisy","awd, online",0.148
+"Digits, full, noisy","swd, online",0.155
+"Digits, full, noisy","cwd, online",0.171
+"Digits, full, noisy","ctrlA, replay",0.295
+"Digits, full, noisy","ctrlA, reverse",0.215
+"Digits, full, noisy","ctrlA, constant",0.284
+"Digits, full, noisy","ctrlB, replay",0.349
+"Digits, full, noisy","ctrlB, reverse",0.219
+"Digits, full, noisy","ctrlB, constant",0.331
+"Digits, half, clean","none, online",0.025
+"Digits, half, clean","fixed1, online",0.028
+"Digits, half, clean","ctrlA, online",0.082
+"Digits, half, clean","ctrlB, online",0.160
+"Digits, half, clean","adadecay, online",0.027
+"Digits, half, clean","awd, online",0.025
+"Digits, half, clean","swd, online",0.020
+"Digits, half, clean","cwd, online",0.018
+"Digits, half, clean","ctrlA, replay",0.082
+"Digits, half, clean","ctrlA, reverse",0.020
+"Digits, half, clean","ctrlA, constant",0.076
+"Digits, half, clean","ctrlB, replay",0.160
+"Digits, half, clean","ctrlB, reverse",0.025
+"Digits, half, clean","ctrlB, constant",0.138
+"Digits, half, noisy","none, online",0.041
+"Digits, half, noisy","fixed1, online",0.138
+"Digits, half, noisy","ctrlA, online",0.282
+"Digits, half, noisy","ctrlB, online",0.338
+"Digits, half, noisy","adadecay, online",0.126
+"Digits, half, noisy","awd, online",0.039
+"Digits, half, noisy","swd, online",0.045
+"Digits, half, noisy","cwd, online",0.036
+"Digits, half, noisy","ctrlA, replay",0.282
+"Digits, half, noisy","ctrlA, reverse",0.172
+"Digits, half, noisy","ctrlA, constant",0.261
+"Digits, half, noisy","ctrlB, replay",0.338
+"Digits, half, noisy","ctrlB, reverse",0.183
+"Digits, half, noisy","ctrlB, constant",0.314
+"Phoneme, full, clean","none, online",0.022
+"Phoneme, full, clean","fixed1, online",0.028
+"Phoneme, full, clean","ctrlA, online",0.024
+"Phoneme, full, clean","ctrlB, online",0.038
+"Phoneme, full, clean","adadecay, online",0.027
+"Phoneme, full, clean","awd, online",0.023
+"Phoneme, full, clean","swd, online",0.020
+"Phoneme, full, clean","cwd, online",0.020
+"Phoneme, full, clean","ctrlA, replay",0.023
+"Phoneme, full, clean","ctrlA, reverse",0.021
+"Phoneme, full, clean","ctrlA, constant",0.020
+"Phoneme, full, clean","ctrlB, replay",0.040
+"Phoneme, full, clean","ctrlB, reverse",0.026
+"Phoneme, full, clean","ctrlB, constant",0.037
+"Phoneme, full, noisy","none, online",0.124
+"Phoneme, full, noisy","fixed1, online",0.121
+"Phoneme, full, noisy","ctrlA, online",0.128
+"Phoneme, full, noisy","ctrlB, online",0.124
+"Phoneme, full, noisy","adadecay, online",0.129
+"Phoneme, full, noisy","awd, online",0.122
+"Phoneme, full, noisy","swd, online",0.125
+"Phoneme, full, noisy","cwd, online",0.130
+"Phoneme, full, noisy","ctrlA, replay",0.130
+"Phoneme, full, noisy","ctrlA, reverse",0.125
+"Phoneme, full, noisy","ctrlA, constant",0.129
+"Phoneme, full, noisy","ctrlB, replay",0.128
+"Phoneme, full, noisy","ctrlB, reverse",0.120
+"Phoneme, full, noisy","ctrlB, constant",0.128
+"Phoneme, half, clean","none, online",0.036
+"Phoneme, half, clean","fixed1, online",0.027
+"Phoneme, half, clean","ctrlA, online",0.022
+"Phoneme, half, clean","ctrlB, online",0.042
+"Phoneme, half, clean","adadecay, online",0.023
+"Phoneme, half, clean","awd, online",0.036
+"Phoneme, half, clean","swd, online",0.027
+"Phoneme, half, clean","cwd, online",0.024
+"Phoneme, half, clean","ctrlA, replay",0.022
+"Phoneme, half, clean","ctrlA, reverse",0.022
+"Phoneme, half, clean","ctrlA, constant",0.022
+"Phoneme, half, clean","ctrlB, replay",0.041
+"Phoneme, half, clean","ctrlB, reverse",0.028
+"Phoneme, half, clean","ctrlB, constant",0.040
+"Phoneme, half, noisy","none, online",0.108
+"Phoneme, half, noisy","fixed1, online",0.138
+"Phoneme, half, noisy","ctrlA, online",0.134
+"Phoneme, half, noisy","ctrlB, online",0.138
+"Phoneme, half, noisy","adadecay, online",0.135
+"Phoneme, half, noisy","awd, online",0.106
+"Phoneme, half, noisy","swd, online",0.114
+"Phoneme, half, noisy","cwd, online",0.123
+"Phoneme, half, noisy","ctrlA, replay",0.133
+"Phoneme, half, noisy","ctrlA, reverse",0.120
+"Phoneme, half, noisy","ctrlA, constant",0.127
+"Phoneme, half, noisy","ctrlB, replay",0.137
+"Phoneme, half, noisy","ctrlB, reverse",0.122
+"Phoneme, half, noisy","ctrlB, constant",0.134
+"Spambase, full, clean","none, online",0.044
+"Spambase, full, clean","fixed1, online",0.025
+"Spambase, full, clean","ctrlA, online",0.025
+"Spambase, full, clean","ctrlB, online",0.011
+"Spambase, full, clean","adadecay, online",0.024
+"Spambase, full, clean","awd, online",0.044
+"Spambase, full, clean","swd, online",0.040
+"Spambase, full, clean","cwd, online",0.036
+"Spambase, full, clean","ctrlA, replay",0.028
+"Spambase, full, clean","ctrlA, reverse",0.036
+"Spambase, full, clean","ctrlA, constant",0.028
+"Spambase, full, clean","ctrlB, replay",0.014
+"Spambase, full, clean","ctrlB, reverse",0.026
+"Spambase, full, clean","ctrlB, constant",0.012
+"Spambase, full, noisy","none, online",0.046
+"Spambase, full, noisy","fixed1, online",0.103
+"Spambase, full, noisy","ctrlA, online",0.090
+"Spambase, full, noisy","ctrlB, online",0.148
+"Spambase, full, noisy","adadecay, online",0.094
+"Spambase, full, noisy","awd, online",0.045
+"Spambase, full, noisy","swd, online",0.045
+"Spambase, full, noisy","cwd, online",0.059
+"Spambase, full, noisy","ctrlA, replay",0.089
+"Spambase, full, noisy","ctrlA, reverse",0.069
+"Spambase, full, noisy","ctrlA, constant",0.080
+"Spambase, full, noisy","ctrlB, replay",0.145
+"Spambase, full, noisy","ctrlB, reverse",0.098
+"Spambase, full, noisy","ctrlB, constant",0.136
+"Spambase, half, clean","none, online",0.065
+"Spambase, half, clean","fixed1, online",0.042
+"Spambase, half, clean","ctrlA, online",0.038
+"Spambase, half, clean","ctrlB, online",0.015
+"Spambase, half, clean","adadecay, online",0.046
+"Spambase, half, clean","awd, online",0.065
+"Spambase, half, clean","swd, online",0.059
+"Spambase, half, clean","cwd, online",0.055
+"Spambase, half, clean","ctrlA, replay",0.041
+"Spambase, half, clean","ctrlA, reverse",0.050
+"Spambase, half, clean","ctrlA, constant",0.042
+"Spambase, half, clean","ctrlB, replay",0.018
+"Spambase, half, clean","ctrlB, reverse",0.043
+"Spambase, half, clean","ctrlB, constant",0.017
+"Spambase, half, noisy","none, online",0.124
+"Spambase, half, noisy","fixed1, online",0.045
+"Spambase, half, noisy","ctrlA, online",0.043
+"Spambase, half, noisy","ctrlB, online",0.099
+"Spambase, half, noisy","adadecay, online",0.040
+"Spambase, half, noisy","awd, online",0.135
+"Spambase, half, noisy","swd, online",0.114
+"Spambase, half, noisy","cwd, online",0.088
+"Spambase, half, noisy","ctrlA, replay",0.047
+"Spambase, half, noisy","ctrlA, reverse",0.068
+"Spambase, half, noisy","ctrlA, constant",0.047
+"Spambase, half, noisy","ctrlB, replay",0.097
+"Spambase, half, noisy","ctrlB, reverse",0.050
+"Spambase, half, noisy","ctrlB, constant",0.084
+"QSAR, full, clean","none, online",0.091
+"QSAR, full, clean","fixed1, online",0.068
+"QSAR, full, clean","ctrlA, online",0.066
+"QSAR, full, clean","ctrlB, online",0.038
+"QSAR, full, clean","adadecay, online",0.072
+"QSAR, full, clean","awd, online",0.083
+"QSAR, full, clean","swd, online",0.085
+"QSAR, full, clean","cwd, online",0.080
+"QSAR, full, clean","ctrlA, replay",0.067
+"QSAR, full, clean","ctrlA, reverse",0.076
+"QSAR, full, clean","ctrlA, constant",0.071
+"QSAR, full, clean","ctrlB, replay",0.039
+"QSAR, full, clean","ctrlB, reverse",0.066
+"QSAR, full, clean","ctrlB, constant",0.040
+"QSAR, full, noisy","none, online",0.059
+"QSAR, full, noisy","fixed1, online",0.069
+"QSAR, full, noisy","ctrlA, online",0.073
+"QSAR, full, noisy","ctrlB, online",0.102
+"QSAR, full, noisy","adadecay, online",0.071
+"QSAR, full, noisy","awd, online",0.059
+"QSAR, full, noisy","swd, online",0.057
+"QSAR, full, noisy","cwd, online",0.065
+"QSAR, full, noisy","ctrlA, replay",0.069
+"QSAR, full, noisy","ctrlA, reverse",0.068
+"QSAR, full, noisy","ctrlA, constant",0.064
+"QSAR, full, noisy","ctrlB, replay",0.105
+"QSAR, full, noisy","ctrlB, reverse",0.065
+"QSAR, full, noisy","ctrlB, constant",0.090
+"QSAR, half, clean","none, online",0.115
+"QSAR, half, clean","fixed1, online",0.095
+"QSAR, half, clean","ctrlA, online",0.088
+"QSAR, half, clean","ctrlB, online",0.039
+"QSAR, half, clean","adadecay, online",0.096
+"QSAR, half, clean","awd, online",0.116
+"QSAR, half, clean","swd, online",0.110
+"QSAR, half, clean","cwd, online",0.112
+"QSAR, half, clean","ctrlA, replay",0.086
+"QSAR, half, clean","ctrlA, reverse",0.098
+"QSAR, half, clean","ctrlA, constant",0.088
+"QSAR, half, clean","ctrlB, replay",0.038
+"QSAR, half, clean","ctrlB, reverse",0.083
+"QSAR, half, clean","ctrlB, constant",0.045
+"QSAR, half, noisy","none, online",0.126
+"QSAR, half, noisy","fixed1, online",0.098
+"QSAR, half, noisy","ctrlA, online",0.076
+"QSAR, half, noisy","ctrlB, online",0.069
+"QSAR, half, noisy","adadecay, online",0.099
+"QSAR, half, noisy","awd, online",0.134
+"QSAR, half, noisy","swd, online",0.116
+"QSAR, half, noisy","cwd, online",0.134
+"QSAR, half, noisy","ctrlA, replay",0.080
+"QSAR, half, noisy","ctrlA, reverse",0.114
+"QSAR, half, noisy","ctrlA, constant",0.086
+"QSAR, half, noisy","ctrlB, replay",0.069
+"QSAR, half, noisy","ctrlB, reverse",0.096
+"QSAR, half, noisy","ctrlB, constant",0.068
+"Waveform, full, clean","none, online",0.116
+"Waveform, full, clean","fixed1, online",0.036
+"Waveform, full, clean","ctrlA, online",0.025
+"Waveform, full, clean","ctrlB, online",0.025
+"Waveform, full, clean","adadecay, online",0.068
+"Waveform, full, clean","awd, online",0.114
+"Waveform, full, clean","swd, online",0.111
+"Waveform, full, clean","cwd, online",0.092
+"Waveform, full, clean","ctrlA, replay",0.027
+"Waveform, full, clean","ctrlA, reverse",0.062
+"Waveform, full, clean","ctrlA, constant",0.038
+"Waveform, full, clean","ctrlB, replay",0.025
+"Waveform, full, clean","ctrlB, reverse",0.038
+"Waveform, full, clean","ctrlB, constant",0.020
+"Waveform, full, noisy","none, online",0.083
+"Waveform, full, noisy","fixed1, online",0.083
+"Waveform, full, noisy","ctrlA, online",0.076
+"Waveform, full, noisy","ctrlB, online",0.142
+"Waveform, full, noisy","adadecay, online",0.073
+"Waveform, full, noisy","awd, online",0.089
+"Waveform, full, noisy","swd, online",0.069
+"Waveform, full, noisy","cwd, online",0.046
+"Waveform, full, noisy","ctrlA, replay",0.075
+"Waveform, full, noisy","ctrlA, reverse",0.043
+"Waveform, full, noisy","ctrlA, constant",0.064
+"Waveform, full, noisy","ctrlB, replay",0.143
+"Waveform, full, noisy","ctrlB, reverse",0.088
+"Waveform, full, noisy","ctrlB, constant",0.134
+"Waveform, half, clean","none, online",0.133
+"Waveform, half, clean","fixed1, online",0.071
+"Waveform, half, clean","ctrlA, online",0.039
+"Waveform, half, clean","ctrlB, online",0.027
+"Waveform, half, clean","adadecay, online",0.090
+"Waveform, half, clean","awd, online",0.133
+"Waveform, half, clean","swd, online",0.127
+"Waveform, half, clean","cwd, online",0.118
+"Waveform, half, clean","ctrlA, replay",0.041
+"Waveform, half, clean","ctrlA, reverse",0.091
+"Waveform, half, clean","ctrlA, constant",0.052
+"Waveform, half, clean","ctrlB, replay",0.029
+"Waveform, half, clean","ctrlB, reverse",0.062
+"Waveform, half, clean","ctrlB, constant",0.019
+"Waveform, half, noisy","none, online",0.233
+"Waveform, half, noisy","fixed1, online",0.067
+"Waveform, half, noisy","ctrlA, online",0.032
+"Waveform, half, noisy","ctrlB, online",0.130
+"Waveform, half, noisy","adadecay, online",0.084
+"Waveform, half, noisy","awd, online",0.233
+"Waveform, half, noisy","swd, online",0.225
+"Waveform, half, noisy","cwd, online",0.187
+"Waveform, half, noisy","ctrlA, replay",0.035
+"Waveform, half, noisy","ctrlA, reverse",0.124
+"Waveform, half, noisy","ctrlA, constant",0.045
+"Waveform, half, noisy","ctrlB, replay",0.128
+"Waveform, half, noisy","ctrlB, reverse",0.044
+"Waveform, half, noisy","ctrlB, constant",0.100
+"MFeat, full, clean","none, online",0.015
+"MFeat, full, clean","fixed1, online",0.032
+"MFeat, full, clean","ctrlA, online",0.075
+"MFeat, full, clean","ctrlB, online",0.164
+"MFeat, full, clean","adadecay, online",0.028
+"MFeat, full, clean","awd, online",0.015
+"MFeat, full, clean","swd, online",0.014
+"MFeat, full, clean","cwd, online",0.015
+"MFeat, full, clean","ctrlA, replay",0.077
+"MFeat, full, clean","ctrlA, reverse",0.023
+"MFeat, full, clean","ctrlA, constant",0.071
+"MFeat, full, clean","ctrlB, replay",0.164
+"MFeat, full, clean","ctrlB, reverse",0.025
+"MFeat, full, clean","ctrlB, constant",0.129
+"MFeat, full, noisy","none, online",0.043
+"MFeat, full, noisy","fixed1, online",0.167
+"MFeat, full, noisy","ctrlA, online",0.277
+"MFeat, full, noisy","ctrlB, online",0.351
+"MFeat, full, noisy","adadecay, online",0.155
+"MFeat, full, noisy","awd, online",0.045
+"MFeat, full, noisy","swd, online",0.052
+"MFeat, full, noisy","cwd, online",0.066
+"MFeat, full, noisy","ctrlA, replay",0.278
+"MFeat, full, noisy","ctrlA, reverse",0.177
+"MFeat, full, noisy","ctrlA, constant",0.258
+"MFeat, full, noisy","ctrlB, replay",0.351
+"MFeat, full, noisy","ctrlB, reverse",0.195
+"MFeat, full, noisy","ctrlB, constant",0.323
+"MFeat, half, clean","none, online",0.027
+"MFeat, half, clean","fixed1, online",0.029
+"MFeat, half, clean","ctrlA, online",0.070
+"MFeat, half, clean","ctrlB, online",0.157
+"MFeat, half, clean","adadecay, online",0.028
+"MFeat, half, clean","awd, online",0.027
+"MFeat, half, clean","swd, online",0.022
+"MFeat, half, clean","cwd, online",0.023
+"MFeat, half, clean","ctrlA, replay",0.072
+"MFeat, half, clean","ctrlA, reverse",0.022
+"MFeat, half, clean","ctrlA, constant",0.065
+"MFeat, half, clean","ctrlB, replay",0.156
+"MFeat, half, clean","ctrlB, reverse",0.020
+"MFeat, half, clean","ctrlB, constant",0.128
+"MFeat, half, noisy","none, online",0.084
+"MFeat, half, noisy","fixed1, online",0.054
+"MFeat, half, noisy","ctrlA, online",0.250
+"MFeat, half, noisy","ctrlB, online",0.335
+"MFeat, half, noisy","adadecay, online",0.044
+"MFeat, half, noisy","awd, online",0.084
+"MFeat, half, noisy","swd, online",0.072
+"MFeat, half, noisy","cwd, online",0.067
+"MFeat, half, noisy","ctrlA, replay",0.251
+"MFeat, half, noisy","ctrlA, reverse",0.087
+"MFeat, half, noisy","ctrlA, constant",0.210
+"MFeat, half, noisy","ctrlB, replay",0.335
+"MFeat, half, noisy","ctrlB, reverse",0.115
+"MFeat, half, noisy","ctrlB, constant",0.289
+"Satimage, full, clean","none, online",0.025
+"Satimage, full, clean","fixed1, online",0.024
+"Satimage, full, clean","ctrlA, online",0.027
+"Satimage, full, clean","ctrlB, online",0.035
+"Satimage, full, clean","adadecay, online",0.021
+"Satimage, full, clean","awd, online",0.022
+"Satimage, full, clean","swd, online",0.021
+"Satimage, full, clean","cwd, online",0.013
+"Satimage, full, clean","ctrlA, replay",0.027
+"Satimage, full, clean","ctrlA, reverse",0.014
+"Satimage, full, clean","ctrlA, constant",0.023
+"Satimage, full, clean","ctrlB, replay",0.035
+"Satimage, full, clean","ctrlB, reverse",0.016
+"Satimage, full, clean","ctrlB, constant",0.029
+"Satimage, full, noisy","none, online",0.174
+"Satimage, full, noisy","fixed1, online",0.201
+"Satimage, full, noisy","ctrlA, online",0.200
+"Satimage, full, noisy","ctrlB, online",0.205
+"Satimage, full, noisy","adadecay, online",0.201
+"Satimage, full, noisy","awd, online",0.173
+"Satimage, full, noisy","swd, online",0.179
+"Satimage, full, noisy","cwd, online",0.193
+"Satimage, full, noisy","ctrlA, replay",0.200
+"Satimage, full, noisy","ctrlA, reverse",0.185
+"Satimage, full, noisy","ctrlA, constant",0.200
+"Satimage, full, noisy","ctrlB, replay",0.204
+"Satimage, full, noisy","ctrlB, reverse",0.182
+"Satimage, full, noisy","ctrlB, constant",0.202
+"Satimage, half, clean","none, online",0.048
+"Satimage, half, clean","fixed1, online",0.022
+"Satimage, half, clean","ctrlA, online",0.022
+"Satimage, half, clean","ctrlB, online",0.034
+"Satimage, half, clean","adadecay, online",0.019
+"Satimage, half, clean","awd, online",0.048
+"Satimage, half, clean","swd, online",0.043
+"Satimage, half, clean","cwd, online",0.027
+"Satimage, half, clean","ctrlA, replay",0.021
+"Satimage, half, clean","ctrlA, reverse",0.019
+"Satimage, half, clean","ctrlA, constant",0.021
+"Satimage, half, clean","ctrlB, replay",0.031
+"Satimage, half, clean","ctrlB, reverse",0.022
+"Satimage, half, clean","ctrlB, constant",0.028
+"Satimage, half, noisy","none, online",0.145
+"Satimage, half, noisy","fixed1, online",0.196
+"Satimage, half, noisy","ctrlA, online",0.192
+"Satimage, half, noisy","ctrlB, online",0.206
+"Satimage, half, noisy","adadecay, online",0.189
+"Satimage, half, noisy","awd, online",0.141
+"Satimage, half, noisy","swd, online",0.151
+"Satimage, half, noisy","cwd, online",0.169
+"Satimage, half, noisy","ctrlA, replay",0.192
+"Satimage, half, noisy","ctrlA, reverse",0.169
+"Satimage, half, noisy","ctrlA, constant",0.190
+"Satimage, half, noisy","ctrlB, replay",0.206
+"Satimage, half, noisy","ctrlB, reverse",0.181
+"Satimage, half, noisy","ctrlB, constant",0.202

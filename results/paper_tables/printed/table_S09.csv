@@ -1,145 +1,505 @@
 row,column,value
-"Preset settings, A against AdaDecay",mean,0.70
-"Preset settings, A against AdaDecay",95% interval,"[0.14, 1.36]"
-"Preset settings, A against AdaDecay",positive,19/28
-"Preset settings, A against AdaDecay",raw p,0.029
-"Preset settings, A against AdaDecay",Holm p,0.348
-"Preset settings, A against AdaDecay",result,not shown
-"Preset settings, A against AWD",mean,1.72
-"Preset settings, A against AWD",95% interval,"[0.98, 2.58]"
-"Preset settings, A against AWD",positive,23/28
-"Preset settings, A against AWD",raw p,2.1e-6
-"Preset settings, A against AWD",Holm p,5.1e-5
-"Preset settings, A against AWD",result,shown
-"Preset settings, A against SWD",mean,1.48
-"Preset settings, A against SWD",95% interval,"[0.77, 2.34]"
-"Preset settings, A against SWD",positive,23/28
-"Preset settings, A against SWD",raw p,1.2e-5
-"Preset settings, A against SWD",Holm p,0.00026
-"Preset settings, A against SWD",result,shown
-"Preset settings, A against CWD",mean,1.18
-"Preset settings, A against CWD",95% interval,"[0.46, 2.06]"
-"Preset settings, A against CWD",positive,21/28
-"Preset settings, A against CWD",raw p,7.6e-5
-"Preset settings, A against CWD",Holm p,0.002
-"Preset settings, A against CWD",result,shown
-"Preset settings, B against AdaDecay",mean,1.43
-"Preset settings, B against AdaDecay",95% interval,"[0.65, 2.33]"
-"Preset settings, B against AdaDecay",positive,21/28
-"Preset settings, B against AdaDecay",raw p,0.00062
-"Preset settings, B against AdaDecay",Holm p,0.011
-"Preset settings, B against AdaDecay",result,shown
-"Preset settings, B against AWD",mean,2.45
-"Preset settings, B against AWD",95% interval,"[1.43, 3.59]"
-"Preset settings, B against AWD",positive,23/28
-"Preset settings, B against AWD",raw p,8.8e-6
-"Preset settings, B against AWD",Holm p,0.00020
-"Preset settings, B against AWD",result,shown
-"Preset settings, B against SWD",mean,2.22
-"Preset settings, B against SWD",95% interval,"[1.20, 3.37]"
-"Preset settings, B against SWD",positive,21/28
-"Preset settings, B against SWD",raw p,3.4e-5
-"Preset settings, B against SWD",Holm p,0.00072
-"Preset settings, B against SWD",result,shown
-"Preset settings, B against CWD",mean,1.91
-"Preset settings, B against CWD",95% interval,"[0.92, 3.08]"
-"Preset settings, B against CWD",positive,21/28
-"Preset settings, B against CWD",raw p,0.00015
-"Preset settings, B against CWD",Holm p,0.003
-"Preset settings, B against CWD",result,shown
-"Joint search, A against AdaDecay",mean,-0.16
-"Joint search, A against AdaDecay",95% interval,"[-0.71, 0.25]"
-"Joint search, A against AdaDecay",positive,14/28
-"Joint search, A against AdaDecay",raw p,0.685
-"Joint search, A against AdaDecay",Holm p,1.000
-"Joint search, A against AdaDecay",result,not shown
-"Joint search, A against AWD",mean,-0.14
-"Joint search, A against AWD",95% interval,"[-0.78, 0.37]"
-"Joint search, A against AWD",positive,13/28
-"Joint search, A against AWD",raw p,0.730
-"Joint search, A against AWD",Holm p,1.000
-"Joint search, A against AWD",result,not shown
-"Joint search, A against SWD",mean,-0.35
-"Joint search, A against SWD",95% interval,"[-0.91, 0.08]"
-"Joint search, A against SWD",positive,12/28
-"Joint search, A against SWD",raw p,0.195
-"Joint search, A against SWD",Holm p,1.000
-"Joint search, A against SWD",result,not shown
-"Joint search, A against CWD",mean,0.39
-"Joint search, A against CWD",95% interval,"[-0.07, 0.92]"
-"Joint search, A against CWD",positive,13/28
-"Joint search, A against CWD",raw p,0.135
-"Joint search, A against CWD",Holm p,1.000
-"Joint search, A against CWD",result,not shown
-"Joint search, B against AdaDecay",mean,0.31
-"Joint search, B against AdaDecay",95% interval,"[0.00, 0.75]"
-"Joint search, B against AdaDecay",positive,19/28
-"Joint search, B against AdaDecay",raw p,0.096
-"Joint search, B against AdaDecay",Holm p,0.860
-"Joint search, B against AdaDecay",result,not shown
-"Joint search, B against AWD",mean,0.33
-"Joint search, B against AWD",95% interval,"[-0.07, 0.82]"
-"Joint search, B against AWD",positive,12/28
-"Joint search, B against AWD",raw p,0.175
-"Joint search, B against AWD",Holm p,1.000
-"Joint search, B against AWD",result,not shown
-"Joint search, B against SWD",mean,0.12
-"Joint search, B against SWD",95% interval,"[-0.19, 0.56]"
-"Joint search, B against SWD",positive,15/28
-"Joint search, B against SWD",raw p,0.722
-"Joint search, B against SWD",Holm p,1.000
-"Joint search, B against SWD",result,not shown
-"Joint search, B against CWD",mean,0.86
-"Joint search, B against CWD",95% interval,"[0.18, 1.73]"
-"Joint search, B against CWD",positive,14/28
-"Joint search, B against CWD",raw p,0.022
-"Joint search, B against CWD",Holm p,0.303
-"Joint search, B against CWD",result,not shown
-"Target, mean of both levels, A against AdaDecay",mean,-0.77
-"Target, mean of both levels, A against AdaDecay",95% interval,"[-1.20, -0.39]"
-"Target, mean of both levels, A against AdaDecay",positive,5/28
-"Target, mean of both levels, A against AdaDecay",raw p,9.0e-5
-"Target, mean of both levels, A against AdaDecay",Holm p,0.002
-"Target, mean of both levels, A against AdaDecay",result,shown
-"Target, mean of both levels, A against AWD",mean,-0.56
-"Target, mean of both levels, A against AWD",95% interval,"[-0.98, -0.18]"
-"Target, mean of both levels, A against AWD",positive,6/28
-"Target, mean of both levels, A against AWD",raw p,0.007
-"Target, mean of both levels, A against AWD",Holm p,0.113
-"Target, mean of both levels, A against AWD",result,not shown
-"Target, mean of both levels, A against SWD",mean,-0.46
-"Target, mean of both levels, A against SWD",95% interval,"[-0.91, -0.04]"
-"Target, mean of both levels, A against SWD",positive,7/28
-"Target, mean of both levels, A against SWD",raw p,0.049
-"Target, mean of both levels, A against SWD",Holm p,0.542
-"Target, mean of both levels, A against SWD",result,not shown
-"Target, mean of both levels, A against CWD",mean,0.03
-"Target, mean of both levels, A against CWD",95% interval,"[-0.63, 0.76]"
-"Target, mean of both levels, A against CWD",positive,13/28
-"Target, mean of both levels, A against CWD",raw p,0.931
-"Target, mean of both levels, A against CWD",Holm p,1.000
-"Target, mean of both levels, A against CWD",result,not shown
-"Target, mean of both levels, B against AdaDecay",mean,-0.05
-"Target, mean of both levels, B against AdaDecay",95% interval,"[-0.23, 0.13]"
-"Target, mean of both levels, B against AdaDecay",positive,13/28
-"Target, mean of both levels, B against AdaDecay",raw p,0.626
-"Target, mean of both levels, B against AdaDecay",Holm p,1.000
-"Target, mean of both levels, B against AdaDecay",result,not shown
-"Target, mean of both levels, B against AWD",mean,0.16
-"Target, mean of both levels, B against AWD",95% interval,"[0.02, 0.34]"
-"Target, mean of both levels, B against AWD",positive,18/28
-"Target, mean of both levels, B against AWD",raw p,0.052
-"Target, mean of both levels, B against AWD",Holm p,0.542
-"Target, mean of both levels, B against AWD",result,not shown
-"Target, mean of both levels, B against SWD",mean,0.27
-"Target, mean of both levels, B against SWD",95% interval,"[0.06, 0.50]"
-"Target, mean of both levels, B against SWD",positive,17/28
-"Target, mean of both levels, B against SWD",raw p,0.025
-"Target, mean of both levels, B against SWD",Holm p,0.325
-"Target, mean of both levels, B against SWD",result,not shown
-"Target, mean of both levels, B against CWD",mean,0.75
-"Target, mean of both levels, B against CWD",95% interval,"[0.19, 1.40]"
-"Target, mean of both levels, B against CWD",positive,17/28
-"Target, mean of both levels, B against CWD",raw p,0.016
-"Target, mean of both levels, B against CWD",Holm p,0.246
-"Target, mean of both levels, B against CWD",result,not shown
+"Adult, full, clean","none, online",82.93
+"Adult, full, clean","fixed1, online",84.09
+"Adult, full, clean","ctrlA, online",83.83
+"Adult, full, clean","ctrlB, online",84.20
+"Adult, full, clean","adadecay, online",84.14
+"Adult, full, clean","awd, online",82.80
+"Adult, full, clean","swd, online",83.52
+"Adult, full, clean","cwd, online",83.85
+"Adult, full, clean","ctrlA, replay",83.76
+"Adult, full, clean","ctrlA, reverse",83.79
+"Adult, full, clean","ctrlA, constant",83.78
+"Adult, full, clean","ctrlB, replay",84.18
+"Adult, full, clean","ctrlB, reverse",84.10
+"Adult, full, clean","ctrlB, constant",84.16
+"Adult, full, noisy","none, online",77.24
+"Adult, full, noisy","fixed1, online",82.41
+"Adult, full, noisy","ctrlA, online",81.35
+"Adult, full, noisy","ctrlB, online",82.35
+"Adult, full, noisy","adadecay, online",82.36
+"Adult, full, noisy","awd, online",76.61
+"Adult, full, noisy","swd, online",78.21
+"Adult, full, noisy","cwd, online",81.29
+"Adult, full, noisy","ctrlA, replay",81.44
+"Adult, full, noisy","ctrlA, reverse",80.88
+"Adult, full, noisy","ctrlA, constant",81.37
+"Adult, full, noisy","ctrlB, replay",82.10
+"Adult, full, noisy","ctrlB, reverse",81.76
+"Adult, full, noisy","ctrlB, constant",81.97
+"Adult, half, clean","none, online",82.07
+"Adult, half, clean","fixed1, online",83.88
+"Adult, half, clean","ctrlA, online",83.38
+"Adult, half, clean","ctrlB, online",84.29
+"Adult, half, clean","adadecay, online",83.82
+"Adult, half, clean","awd, online",82.15
+"Adult, half, clean","swd, online",82.40
+"Adult, half, clean","cwd, online",83.28
+"Adult, half, clean","ctrlA, replay",83.38
+"Adult, half, clean","ctrlA, reverse",83.06
+"Adult, half, clean","ctrlA, constant",83.04
+"Adult, half, clean","ctrlB, replay",84.16
+"Adult, half, clean","ctrlB, reverse",84.02
+"Adult, half, clean","ctrlB, constant",84.24
+"Adult, half, noisy","none, online",71.24
+"Adult, half, noisy","fixed1, online",79.06
+"Adult, half, noisy","ctrlA, online",76.90
+"Adult, half, noisy","ctrlB, online",80.42
+"Adult, half, noisy","adadecay, online",79.16
+"Adult, half, noisy","awd, online",71.75
+"Adult, half, noisy","swd, online",71.86
+"Adult, half, noisy","cwd, online",74.90
+"Adult, half, noisy","ctrlA, replay",76.04
+"Adult, half, noisy","ctrlA, reverse",74.00
+"Adult, half, noisy","ctrlA, constant",76.90
+"Adult, half, noisy","ctrlB, replay",80.56
+"Adult, half, noisy","ctrlB, reverse",77.34
+"Adult, half, noisy","ctrlB, constant",80.24
+"Bank, full, clean","none, online",88.68
+"Bank, full, clean","fixed1, online",90.30
+"Bank, full, clean","ctrlA, online",89.95
+"Bank, full, clean","ctrlB, online",90.38
+"Bank, full, clean","adadecay, online",90.11
+"Bank, full, clean","awd, online",88.85
+"Bank, full, clean","swd, online",89.27
+"Bank, full, clean","cwd, online",89.70
+"Bank, full, clean","ctrlA, replay",89.85
+"Bank, full, clean","ctrlA, reverse",89.52
+"Bank, full, clean","ctrlA, constant",89.92
+"Bank, full, clean","ctrlB, replay",90.22
+"Bank, full, clean","ctrlB, reverse",90.05
+"Bank, full, clean","ctrlB, constant",90.26
+"Bank, full, noisy","none, online",83.32
+"Bank, full, noisy","fixed1, online",89.66
+"Bank, full, noisy","ctrlA, online",88.28
+"Bank, full, noisy","ctrlB, online",89.28
+"Bank, full, noisy","adadecay, online",89.22
+"Bank, full, noisy","awd, online",83.88
+"Bank, full, noisy","swd, online",85.47
+"Bank, full, noisy","cwd, online",88.42
+"Bank, full, noisy","ctrlA, replay",88.51
+"Bank, full, noisy","ctrlA, reverse",87.68
+"Bank, full, noisy","ctrlA, constant",87.89
+"Bank, full, noisy","ctrlB, replay",89.48
+"Bank, full, noisy","ctrlB, reverse",88.55
+"Bank, full, noisy","ctrlB, constant",89.05
+"Bank, half, clean","none, online",88.22
+"Bank, half, clean","fixed1, online",89.58
+"Bank, half, clean","ctrlA, online",89.10
+"Bank, half, clean","ctrlB, online",89.77
+"Bank, half, clean","adadecay, online",89.40
+"Bank, half, clean","awd, online",88.43
+"Bank, half, clean","swd, online",88.59
+"Bank, half, clean","cwd, online",88.93
+"Bank, half, clean","ctrlA, replay",89.24
+"Bank, half, clean","ctrlA, reverse",88.64
+"Bank, half, clean","ctrlA, constant",89.04
+"Bank, half, clean","ctrlB, replay",89.92
+"Bank, half, clean","ctrlB, reverse",89.47
+"Bank, half, clean","ctrlB, constant",89.96
+"Bank, half, noisy","none, online",76.82
+"Bank, half, noisy","fixed1, online",86.89
+"Bank, half, noisy","ctrlA, online",84.93
+"Bank, half, noisy","ctrlB, online",87.25
+"Bank, half, noisy","adadecay, online",86.10
+"Bank, half, noisy","awd, online",77.04
+"Bank, half, noisy","swd, online",78.18
+"Bank, half, noisy","cwd, online",83.04
+"Bank, half, noisy","ctrlA, replay",84.92
+"Bank, half, noisy","ctrlA, reverse",83.33
+"Bank, half, noisy","ctrlA, constant",84.78
+"Bank, half, noisy","ctrlB, replay",87.11
+"Bank, half, noisy","ctrlB, reverse",85.30
+"Bank, half, noisy","ctrlB, constant",86.76
+"Digits, full, clean","none, online",97.48
+"Digits, full, clean","fixed1, online",97.51
+"Digits, full, clean","ctrlA, online",96.96
+"Digits, full, clean","ctrlB, online",95.29
+"Digits, full, clean","adadecay, online",97.40
+"Digits, full, clean","awd, online",97.44
+"Digits, full, clean","swd, online",97.51
+"Digits, full, clean","cwd, online",97.66
+"Digits, full, clean","ctrlA, replay",96.92
+"Digits, full, clean","ctrlA, reverse",97.22
+"Digits, full, clean","ctrlA, constant",96.99
+"Digits, full, clean","ctrlB, replay",95.25
+"Digits, full, clean","ctrlB, reverse",96.81
+"Digits, full, clean","ctrlB, constant",95.92
+"Digits, full, noisy","none, online",90.09
+"Digits, full, noisy","fixed1, online",93.84
+"Digits, full, noisy","ctrlA, online",93.99
+"Digits, full, noisy","ctrlB, online",93.32
+"Digits, full, noisy","adadecay, online",93.32
+"Digits, full, noisy","awd, online",90.35
+"Digits, full, noisy","swd, online",90.46
+"Digits, full, noisy","cwd, online",91.54
+"Digits, full, noisy","ctrlA, replay",94.06
+"Digits, full, noisy","ctrlA, reverse",93.65
+"Digits, full, noisy","ctrlA, constant",93.99
+"Digits, full, noisy","ctrlB, replay",93.14
+"Digits, full, noisy","ctrlB, reverse",93.32
+"Digits, full, noisy","ctrlB, constant",93.77
+"Digits, half, clean","none, online",95.18
+"Digits, half, clean","fixed1, online",95.92
+"Digits, half, clean","ctrlA, online",95.36
+"Digits, half, clean","ctrlB, online",93.95
+"Digits, half, clean","adadecay, online",95.29
+"Digits, half, clean","awd, online",95.21
+"Digits, half, clean","swd, online",95.25
+"Digits, half, clean","cwd, online",95.73
+"Digits, half, clean","ctrlA, replay",95.21
+"Digits, half, clean","ctrlA, reverse",95.40
+"Digits, half, clean","ctrlA, constant",95.29
+"Digits, half, clean","ctrlB, replay",93.95
+"Digits, half, clean","ctrlB, reverse",94.77
+"Digits, half, clean","ctrlB, constant",94.55
+"Digits, half, noisy","none, online",80.85
+"Digits, half, noisy","fixed1, online",87.20
+"Digits, half, noisy","ctrlA, online",91.91
+"Digits, half, noisy","ctrlB, online",91.43
+"Digits, half, noisy","adadecay, online",86.68
+"Digits, half, noisy","awd, online",81.08
+"Digits, half, noisy","swd, online",81.97
+"Digits, half, noisy","cwd, online",82.34
+"Digits, half, noisy","ctrlA, replay",91.95
+"Digits, half, noisy","ctrlA, reverse",90.65
+"Digits, half, noisy","ctrlA, constant",91.76
+"Digits, half, noisy","ctrlB, replay",91.47
+"Digits, half, noisy","ctrlB, reverse",90.69
+"Digits, half, noisy","ctrlB, constant",91.76
+"Phoneme, full, clean","none, online",85.54
+"Phoneme, full, clean","fixed1, online",82.39
+"Phoneme, full, clean","ctrlA, online",84.11
+"Phoneme, full, clean","ctrlB, online",79.65
+"Phoneme, full, clean","adadecay, online",83.12
+"Phoneme, full, clean","awd, online",85.64
+"Phoneme, full, clean","swd, online",85.31
+"Phoneme, full, clean","cwd, online",85.39
+"Phoneme, full, clean","ctrlA, replay",84.07
+"Phoneme, full, clean","ctrlA, reverse",84.50
+"Phoneme, full, clean","ctrlA, constant",84.23
+"Phoneme, full, clean","ctrlB, replay",79.74
+"Phoneme, full, clean","ctrlB, reverse",81.69
+"Phoneme, full, clean","ctrlB, constant",80.10
+"Phoneme, full, noisy","none, online",83.65
+"Phoneme, full, noisy","fixed1, online",80.23
+"Phoneme, full, noisy","ctrlA, online",82.34
+"Phoneme, full, noisy","ctrlB, online",80.91
+"Phoneme, full, noisy","adadecay, online",80.81
+"Phoneme, full, noisy","awd, online",83.57
+"Phoneme, full, noisy","swd, online",83.38
+"Phoneme, full, noisy","cwd, online",82.38
+"Phoneme, full, noisy","ctrlA, replay",82.49
+"Phoneme, full, noisy","ctrlA, reverse",82.90
+"Phoneme, full, noisy","ctrlA, constant",82.95
+"Phoneme, full, noisy","ctrlB, replay",80.94
+"Phoneme, full, noisy","ctrlB, reverse",81.81
+"Phoneme, full, noisy","ctrlB, constant",81.39
+"Phoneme, half, clean","none, online",85.10
+"Phoneme, half, clean","fixed1, online",81.48
+"Phoneme, half, clean","ctrlA, online",83.37
+"Phoneme, half, clean","ctrlB, online",78.95
+"Phoneme, half, clean","adadecay, online",82.17
+"Phoneme, half, clean","awd, online",84.85
+"Phoneme, half, clean","swd, online",85.02
+"Phoneme, half, clean","cwd, online",84.36
+"Phoneme, half, clean","ctrlA, replay",83.17
+"Phoneme, half, clean","ctrlA, reverse",83.59
+"Phoneme, half, clean","ctrlA, constant",83.28
+"Phoneme, half, clean","ctrlB, replay",78.93
+"Phoneme, half, clean","ctrlB, reverse",80.67
+"Phoneme, half, clean","ctrlB, constant",79.53
+"Phoneme, half, noisy","none, online",82.44
+"Phoneme, half, noisy","fixed1, online",80.72
+"Phoneme, half, noisy","ctrlA, online",82.41
+"Phoneme, half, noisy","ctrlB, online",81.07
+"Phoneme, half, noisy","adadecay, online",80.84
+"Phoneme, half, noisy","awd, online",82.37
+"Phoneme, half, noisy","swd, online",82.41
+"Phoneme, half, noisy","cwd, online",81.97
+"Phoneme, half, noisy","ctrlA, replay",82.36
+"Phoneme, half, noisy","ctrlA, reverse",82.54
+"Phoneme, half, noisy","ctrlA, constant",82.49
+"Phoneme, half, noisy","ctrlB, replay",80.96
+"Phoneme, half, noisy","ctrlB, reverse",82.04
+"Phoneme, half, noisy","ctrlB, constant",81.44
+"Spambase, full, clean","none, online",93.49
+"Spambase, full, clean","fixed1, online",93.57
+"Spambase, full, clean","ctrlA, online",93.62
+"Spambase, full, clean","ctrlB, online",92.72
+"Spambase, full, clean","adadecay, online",93.45
+"Spambase, full, clean","awd, online",93.52
+"Spambase, full, clean","swd, online",93.57
+"Spambase, full, clean","cwd, online",93.67
+"Spambase, full, clean","ctrlA, replay",93.48
+"Spambase, full, clean","ctrlA, reverse",93.29
+"Spambase, full, clean","ctrlA, constant",93.30
+"Spambase, full, clean","ctrlB, replay",92.77
+"Spambase, full, clean","ctrlB, reverse",93.00
+"Spambase, full, clean","ctrlB, constant",92.70
+"Spambase, full, noisy","none, online",83.86
+"Spambase, full, noisy","fixed1, online",89.04
+"Spambase, full, noisy","ctrlA, online",88.00
+"Spambase, full, noisy","ctrlB, online",90.46
+"Spambase, full, noisy","adadecay, online",88.58
+"Spambase, full, noisy","awd, online",83.59
+"Spambase, full, noisy","swd, online",84.48
+"Spambase, full, noisy","cwd, online",86.01
+"Spambase, full, noisy","ctrlA, replay",87.88
+"Spambase, full, noisy","ctrlA, reverse",87.07
+"Spambase, full, noisy","ctrlA, constant",87.90
+"Spambase, full, noisy","ctrlB, replay",90.45
+"Spambase, full, noisy","ctrlB, reverse",88.67
+"Spambase, full, noisy","ctrlB, constant",90.25
+"Spambase, half, clean","none, online",92.12
+"Spambase, half, clean","fixed1, online",92.46
+"Spambase, half, clean","ctrlA, online",92.67
+"Spambase, half, clean","ctrlB, online",92.23
+"Spambase, half, clean","adadecay, online",92.13
+"Spambase, half, clean","awd, online",92.07
+"Spambase, half, clean","swd, online",92.09
+"Spambase, half, clean","cwd, online",92.33
+"Spambase, half, clean","ctrlA, replay",92.22
+"Spambase, half, clean","ctrlA, reverse",92.36
+"Spambase, half, clean","ctrlA, constant",92.46
+"Spambase, half, clean","ctrlB, replay",92.39
+"Spambase, half, clean","ctrlB, reverse",92.23
+"Spambase, half, clean","ctrlB, constant",92.42
+"Spambase, half, noisy","none, online",78.09
+"Spambase, half, noisy","fixed1, online",81.77
+"Spambase, half, noisy","ctrlA, online",82.03
+"Spambase, half, noisy","ctrlB, online",86.71
+"Spambase, half, noisy","adadecay, online",81.70
+"Spambase, half, noisy","awd, online",77.28
+"Spambase, half, noisy","swd, online",78.74
+"Spambase, half, noisy","cwd, online",79.00
+"Spambase, half, noisy","ctrlA, replay",82.30
+"Spambase, half, noisy","ctrlA, reverse",80.36
+"Spambase, half, noisy","ctrlA, constant",82.12
+"Spambase, half, noisy","ctrlB, replay",86.93
+"Spambase, half, noisy","ctrlB, reverse",83.51
+"Spambase, half, noisy","ctrlB, constant",86.00
+"QSAR, full, clean","none, online",85.82
+"QSAR, full, clean","fixed1, online",85.95
+"QSAR, full, clean","ctrlA, online",86.08
+"QSAR, full, clean","ctrlB, online",85.70
+"QSAR, full, clean","adadecay, online",85.95
+"QSAR, full, clean","awd, online",85.82
+"QSAR, full, clean","swd, online",85.95
+"QSAR, full, clean","cwd, online",86.20
+"QSAR, full, clean","ctrlA, replay",86.08
+"QSAR, full, clean","ctrlA, reverse",85.82
+"QSAR, full, clean","ctrlA, constant",85.95
+"QSAR, full, clean","ctrlB, replay",85.76
+"QSAR, full, clean","ctrlB, reverse",85.19
+"QSAR, full, clean","ctrlB, constant",85.51
+"QSAR, full, noisy","none, online",79.18
+"QSAR, full, noisy","fixed1, online",81.08
+"QSAR, full, noisy","ctrlA, online",81.46
+"QSAR, full, noisy","ctrlB, online",81.65
+"QSAR, full, noisy","adadecay, online",81.46
+"QSAR, full, noisy","awd, online",79.68
+"QSAR, full, noisy","swd, online",80.19
+"QSAR, full, noisy","cwd, online",80.19
+"QSAR, full, noisy","ctrlA, replay",81.46
+"QSAR, full, noisy","ctrlA, reverse",80.25
+"QSAR, full, noisy","ctrlA, constant",81.33
+"QSAR, full, noisy","ctrlB, replay",82.03
+"QSAR, full, noisy","ctrlB, reverse",80.57
+"QSAR, full, noisy","ctrlB, constant",81.84
+"QSAR, half, clean","none, online",84.49
+"QSAR, half, clean","fixed1, online",84.75
+"QSAR, half, clean","ctrlA, online",85.00
+"QSAR, half, clean","ctrlB, online",84.94
+"QSAR, half, clean","adadecay, online",84.87
+"QSAR, half, clean","awd, online",84.62
+"QSAR, half, clean","swd, online",84.43
+"QSAR, half, clean","cwd, online",84.37
+"QSAR, half, clean","ctrlA, replay",85.00
+"QSAR, half, clean","ctrlA, reverse",85.00
+"QSAR, half, clean","ctrlA, constant",84.81
+"QSAR, half, clean","ctrlB, replay",84.75
+"QSAR, half, clean","ctrlB, reverse",84.56
+"QSAR, half, clean","ctrlB, constant",84.75
+"QSAR, half, noisy","none, online",74.94
+"QSAR, half, noisy","fixed1, online",77.09
+"QSAR, half, noisy","ctrlA, online",77.41
+"QSAR, half, noisy","ctrlB, online",78.16
+"QSAR, half, noisy","adadecay, online",76.96
+"QSAR, half, noisy","awd, online",74.81
+"QSAR, half, noisy","swd, online",75.63
+"QSAR, half, noisy","cwd, online",75.19
+"QSAR, half, noisy","ctrlA, replay",77.66
+"QSAR, half, noisy","ctrlA, reverse",76.01
+"QSAR, half, noisy","ctrlA, constant",77.53
+"QSAR, half, noisy","ctrlB, replay",78.86
+"QSAR, half, noisy","ctrlB, reverse",76.52
+"QSAR, half, noisy","ctrlB, constant",77.85
+"Waveform, full, clean","none, online",83.77
+"Waveform, full, clean","fixed1, online",85.47
+"Waveform, full, clean","ctrlA, online",85.63
+"Waveform, full, clean","ctrlB, online",86.51
+"Waveform, full, clean","adadecay, online",84.44
+"Waveform, full, clean","awd, online",83.99
+"Waveform, full, clean","swd, online",83.92
+"Waveform, full, clean","cwd, online",84.20
+"Waveform, full, clean","ctrlA, replay",85.73
+"Waveform, full, clean","ctrlA, reverse",85.01
+"Waveform, full, clean","ctrlA, constant",85.24
+"Waveform, full, clean","ctrlB, replay",86.43
+"Waveform, full, clean","ctrlB, reverse",85.99
+"Waveform, full, clean","ctrlB, constant",86.39
+"Waveform, full, noisy","none, online",74.25
+"Waveform, full, noisy","fixed1, online",81.49
+"Waveform, full, noisy","ctrlA, online",81.15
+"Waveform, full, noisy","ctrlB, online",83.99
+"Waveform, full, noisy","adadecay, online",81.13
+"Waveform, full, noisy","awd, online",73.83
+"Waveform, full, noisy","swd, online",74.99
+"Waveform, full, noisy","cwd, online",76.56
+"Waveform, full, noisy","ctrlA, replay",81.01
+"Waveform, full, noisy","ctrlA, reverse",78.32
+"Waveform, full, noisy","ctrlA, constant",80.53
+"Waveform, full, noisy","ctrlB, replay",83.95
+"Waveform, full, noisy","ctrlB, reverse",82.48
+"Waveform, full, noisy","ctrlB, constant",83.81
+"Waveform, half, clean","none, online",83.71
+"Waveform, half, clean","fixed1, online",84.69
+"Waveform, half, clean","ctrlA, online",85.16
+"Waveform, half, clean","ctrlB, online",86.13
+"Waveform, half, clean","adadecay, online",84.28
+"Waveform, half, clean","awd, online",83.63
+"Waveform, half, clean","swd, online",83.84
+"Waveform, half, clean","cwd, online",83.83
+"Waveform, half, clean","ctrlA, replay",84.92
+"Waveform, half, clean","ctrlA, reverse",84.73
+"Waveform, half, clean","ctrlA, constant",85.23
+"Waveform, half, clean","ctrlB, replay",86.16
+"Waveform, half, clean","ctrlB, reverse",85.47
+"Waveform, half, clean","ctrlB, constant",85.97
+"Waveform, half, noisy","none, online",67.99
+"Waveform, half, noisy","fixed1, online",73.49
+"Waveform, half, noisy","ctrlA, online",76.36
+"Waveform, half, noisy","ctrlB, online",82.32
+"Waveform, half, noisy","adadecay, online",73.71
+"Waveform, half, noisy","awd, online",68.24
+"Waveform, half, noisy","swd, online",68.36
+"Waveform, half, noisy","cwd, online",68.72
+"Waveform, half, noisy","ctrlA, replay",76.37
+"Waveform, half, noisy","ctrlA, reverse",71.60
+"Waveform, half, noisy","ctrlA, constant",75.08
+"Waveform, half, noisy","ctrlB, replay",82.27
+"Waveform, half, noisy","ctrlB, reverse",76.99
+"Waveform, half, noisy","ctrlB, constant",81.09
+"MFeat, full, clean","none, online",96.50
+"MFeat, full, clean","fixed1, online",96.87
+"MFeat, full, clean","ctrlA, online",96.03
+"MFeat, full, clean","ctrlB, online",95.03
+"MFeat, full, clean","adadecay, online",96.77
+"MFeat, full, clean","awd, online",96.47
+"MFeat, full, clean","swd, online",96.53
+"MFeat, full, clean","cwd, online",96.77
+"MFeat, full, clean","ctrlA, replay",96.03
+"MFeat, full, clean","ctrlA, reverse",96.20
+"MFeat, full, clean","ctrlA, constant",96.20
+"MFeat, full, clean","ctrlB, replay",94.93
+"MFeat, full, clean","ctrlB, reverse",95.57
+"MFeat, full, clean","ctrlB, constant",95.30
+"MFeat, full, noisy","none, online",83.30
+"MFeat, full, noisy","fixed1, online",89.77
+"MFeat, full, noisy","ctrlA, online",92.80
+"MFeat, full, noisy","ctrlB, online",93.67
+"MFeat, full, noisy","adadecay, online",89.27
+"MFeat, full, noisy","awd, online",83.27
+"MFeat, full, noisy","swd, online",84.10
+"MFeat, full, noisy","cwd, online",84.93
+"MFeat, full, noisy","ctrlA, replay",92.97
+"MFeat, full, noisy","ctrlA, reverse",91.03
+"MFeat, full, noisy","ctrlA, constant",92.50
+"MFeat, full, noisy","ctrlB, replay",93.67
+"MFeat, full, noisy","ctrlB, reverse",91.77
+"MFeat, full, noisy","ctrlB, constant",93.33
+"MFeat, half, clean","none, online",94.10
+"MFeat, half, clean","fixed1, online",94.57
+"MFeat, half, clean","ctrlA, online",94.37
+"MFeat, half, clean","ctrlB, online",93.73
+"MFeat, half, clean","adadecay, online",94.20
+"MFeat, half, clean","awd, online",94.07
+"MFeat, half, clean","swd, online",94.10
+"MFeat, half, clean","cwd, online",94.63
+"MFeat, half, clean","ctrlA, replay",94.40
+"MFeat, half, clean","ctrlA, reverse",94.50
+"MFeat, half, clean","ctrlA, constant",94.43
+"MFeat, half, clean","ctrlB, replay",93.70
+"MFeat, half, clean","ctrlB, reverse",94.50
+"MFeat, half, clean","ctrlB, constant",94.10
+"MFeat, half, noisy","none, online",78.97
+"MFeat, half, noisy","fixed1, online",82.17
+"MFeat, half, noisy","ctrlA, online",88.73
+"MFeat, half, noisy","ctrlB, online",90.50
+"MFeat, half, noisy","adadecay, online",81.37
+"MFeat, half, noisy","awd, online",78.97
+"MFeat, half, noisy","swd, online",79.37
+"MFeat, half, noisy","cwd, online",79.20
+"MFeat, half, noisy","ctrlA, replay",88.80
+"MFeat, half, noisy","ctrlA, reverse",84.40
+"MFeat, half, noisy","ctrlA, constant",87.60
+"MFeat, half, noisy","ctrlB, replay",90.47
+"MFeat, half, noisy","ctrlB, reverse",85.47
+"MFeat, half, noisy","ctrlB, constant",89.43
+"Satimage, full, clean","none, online",90.18
+"Satimage, full, clean","fixed1, online",88.52
+"Satimage, full, clean","ctrlA, online",88.52
+"Satimage, full, clean","ctrlB, online",85.90
+"Satimage, full, clean","adadecay, online",89.10
+"Satimage, full, clean","awd, online",90.11
+"Satimage, full, clean","swd, online",90.20
+"Satimage, full, clean","cwd, online",89.90
+"Satimage, full, clean","ctrlA, replay",88.51
+"Satimage, full, clean","ctrlA, reverse",88.90
+"Satimage, full, clean","ctrlA, constant",88.53
+"Satimage, full, clean","ctrlB, replay",85.90
+"Satimage, full, clean","ctrlB, reverse",87.17
+"Satimage, full, clean","ctrlB, constant",86.17
+"Satimage, full, noisy","none, online",88.98
+"Satimage, full, noisy","fixed1, online",86.80
+"Satimage, full, noisy","ctrlA, online",88.02
+"Satimage, full, noisy","ctrlB, online",85.78
+"Satimage, full, noisy","adadecay, online",87.55
+"Satimage, full, noisy","awd, online",88.95
+"Satimage, full, noisy","swd, online",89.10
+"Satimage, full, noisy","cwd, online",88.81
+"Satimage, full, noisy","ctrlA, replay",88.08
+"Satimage, full, noisy","ctrlA, reverse",88.42
+"Satimage, full, noisy","ctrlA, constant",88.15
+"Satimage, full, noisy","ctrlB, replay",85.69
+"Satimage, full, noisy","ctrlB, reverse",86.54
+"Satimage, full, noisy","ctrlB, constant",85.81
+"Satimage, half, clean","none, online",88.73
+"Satimage, half, clean","fixed1, online",88.50
+"Satimage, half, clean","ctrlA, online",88.29
+"Satimage, half, clean","ctrlB, online",86.41
+"Satimage, half, clean","adadecay, online",88.57
+"Satimage, half, clean","awd, online",88.72
+"Satimage, half, clean","swd, online",88.66
+"Satimage, half, clean","cwd, online",88.53
+"Satimage, half, clean","ctrlA, replay",88.30
+"Satimage, half, clean","ctrlA, reverse",88.53
+"Satimage, half, clean","ctrlA, constant",88.42
+"Satimage, half, clean","ctrlB, replay",86.46
+"Satimage, half, clean","ctrlB, reverse",87.68
+"Satimage, half, clean","ctrlB, constant",86.75
+"Satimage, half, noisy","none, online",86.66
+"Satimage, half, noisy","fixed1, online",87.11
+"Satimage, half, noisy","ctrlA, online",87.43
+"Satimage, half, noisy","ctrlB, online",85.93
+"Satimage, half, noisy","adadecay, online",87.21
+"Satimage, half, noisy","awd, online",87.13
+"Satimage, half, noisy","swd, online",87.10
+"Satimage, half, noisy","cwd, online",87.53
+"Satimage, half, noisy","ctrlA, replay",87.39
+"Satimage, half, noisy","ctrlA, reverse",87.70
+"Satimage, half, noisy","ctrlA, constant",87.93
+"Satimage, half, noisy","ctrlB, replay",85.95
+"Satimage, half, noisy","ctrlB, reverse",87.11
+"Satimage, half, noisy","ctrlB, constant",86.12

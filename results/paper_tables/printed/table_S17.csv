@@ -1,33 +1,49 @@
 row,column,value
-"A and B minus the published rules, accuracy in points, Cross-entropy, clean",mean,-0.82
-"A and B minus the published rules, accuracy in points, Cross-entropy, clean",95% interval,"[-1.68, -0.10]"
-"A and B minus the published rules, accuracy in points, Cross-entropy, clean",positive,9/28
-"A and B minus the published rules, accuracy in points, GCE, clean",mean,-0.86
-"A and B minus the published rules, accuracy in points, GCE, clean",95% interval,"[-1.47, -0.31]"
-"A and B minus the published rules, accuracy in points, GCE, clean",positive,9/28
-"A and B minus the published rules, accuracy in points, Cross-entropy minus GCE, clean",mean,0.04
-"A and B minus the published rules, accuracy in points, Cross-entropy minus GCE, clean",95% interval,"[-0.35, 0.35]"
-"A and B minus the published rules, accuracy in points, Cross-entropy minus GCE, clean",positive,18/28
-"A and B minus the published rules, accuracy in points, Cross-entropy, noisy",mean,0.81
-"A and B minus the published rules, accuracy in points, Cross-entropy, noisy",95% interval,"[-0.05, 1.86]"
-"A and B minus the published rules, accuracy in points, Cross-entropy, noisy",positive,16/28
-"A and B minus the published rules, accuracy in points, GCE, noisy",mean,-0.56
-"A and B minus the published rules, accuracy in points, GCE, noisy",95% interval,"[-1.24, 0.08]"
-"A and B minus the published rules, accuracy in points, GCE, noisy",positive,10/28
-"A and B minus the published rules, accuracy in points, Cross-entropy minus GCE, noisy",mean,1.37
-"A and B minus the published rules, accuracy in points, Cross-entropy minus GCE, noisy",95% interval,"[0.74, 2.12]"
-"A and B minus the published rules, accuracy in points, Cross-entropy minus GCE, noisy",positive,25/28
-"Loss of accuracy through noise in a network without decay, in points, Cross-entropy",mean,3.94
-"Loss of accuracy through noise in a network without decay, in points, Cross-entropy",95% interval,"[2.78, 5.28]"
-"Loss of accuracy through noise in a network without decay, in points, Cross-entropy",positive,28/28
-"Loss of accuracy through noise in a network without decay, in points, GCE",mean,1.51
-"Loss of accuracy through noise in a network without decay, in points, GCE",95% interval,"[0.91, 2.12]"
-"Loss of accuracy through noise in a network without decay, in points, GCE",positive,25/28
-"Interaction as a share of this loss, a ratio, Cross-entropy",mean,0.42
-"Interaction as a share of this loss, a ratio, Cross-entropy",95% interval,"[0.29, 0.52]"
-"Interaction as a share of this loss, a ratio, GCE",mean,0.20
-"Interaction as a share of this loss, a ratio, GCE",95% interval,"[0.08, 0.28]"
-"Total decay with GCE divided by that with cross-entropy, median of 252 pairs of runs, Rule A, clean",mean,1.10
-"Total decay with GCE divided by that with cross-entropy, median of 252 pairs of runs, Rule A, noisy",mean,1.24
-"Total decay with GCE divided by that with cross-entropy, median of 252 pairs of runs, Rule B, clean",mean,1.07
-"Total decay with GCE divided by that with cross-entropy, median of 252 pairs of runs, Rule B, noisy",mean,1.41
+"Clean labels, cross-entropy",constant 0,"4,687"
+"Clean labels, cross-entropy",constant 0.01,"4,692"
+"Clean labels, cross-entropy",constant 0.03,"4,717"
+"Clean labels, cross-entropy",constant 0.1,"4,728"
+"Clean labels, cross-entropy",constant 0.3,"4,726"
+"Clean labels, cross-entropy",constant 1,"4,736"
+"Clean labels, cross-entropy",constant 3,"4,725"
+"Clean labels, cross-entropy",chosen,1
+"Clean labels, GCE",constant 0,"4,606"
+"Clean labels, GCE",constant 0.01,"4,595"
+"Clean labels, GCE",constant 0.03,"4,644"
+"Clean labels, GCE",constant 0.1,"4,654"
+"Clean labels, GCE",constant 0.3,"4,690"
+"Clean labels, GCE",constant 1,"4,691"
+"Clean labels, GCE",constant 3,"4,595"
+"Clean labels, GCE",chosen,1
+"First human label, cross-entropy",constant 0,"3,582"
+"First human label, cross-entropy",constant 0.01,"3,610"
+"First human label, cross-entropy",constant 0.03,"3,599"
+"First human label, cross-entropy",constant 0.1,"3,597"
+"First human label, cross-entropy",constant 0.3,"3,634"
+"First human label, cross-entropy",constant 1,"3,565"
+"First human label, cross-entropy",constant 3,"3,605"
+"First human label, cross-entropy",chosen,0.3
+"First human label, GCE",constant 0,"3,749"
+"First human label, GCE",constant 0.01,"3,777"
+"First human label, GCE",constant 0.03,"3,768"
+"First human label, GCE",constant 0.1,"3,770"
+"First human label, GCE",constant 0.3,"3,798"
+"First human label, GCE",constant 1,"3,811"
+"First human label, GCE",constant 3,"3,788"
+"First human label, GCE",chosen,1
+"Worst human label, cross-entropy",constant 0,"2,330"
+"Worst human label, cross-entropy",constant 0.01,"2,330"
+"Worst human label, cross-entropy",constant 0.03,"2,366"
+"Worst human label, cross-entropy",constant 0.1,"2,407"
+"Worst human label, cross-entropy",constant 0.3,"2,405"
+"Worst human label, cross-entropy",constant 1,"2,333"
+"Worst human label, cross-entropy",constant 3,"2,515"
+"Worst human label, cross-entropy",chosen,3
+"Worst human label, GCE",constant 0,"2,723"
+"Worst human label, GCE",constant 0.01,"2,749"
+"Worst human label, GCE",constant 0.03,"2,729"
+"Worst human label, GCE",constant 0.1,"2,675"
+"Worst human label, GCE",constant 0.3,"2,732"
+"Worst human label, GCE",constant 1,"2,768"
+"Worst human label, GCE",constant 3,"2,858"
+"Worst human label, GCE",chosen,3

@@ -21,7 +21,7 @@ python scripts/recompute_interactions.py
 python scripts/recompute_human_labels.py
 ```
 
-The three programs in `scripts/` use the standard library. `make_tables.py` writes the tables of the paper and of the supplementary file to `reproduced/tables/` and compares them with `results/paper_tables/printed/`. `recompute_interactions.py` computes the interaction of every data set on seven paths from the counts of correct test rows, compares them with the locked result files, and counts the networks and candidates that the paper names. `recompute_human_labels.py` makes the choices of the CIFAR-10N experiment again (reference constant, stopping epoch, target) and compares its means, ranges, and hits with both analyses. `python scripts/plot_main_figures.py` draws the result figures of the main experiment (needs matplotlib).
+The three programs in `scripts/` use the standard library. `make_tables.py` writes the tables of the paper, of the supplementary file, and of `additional_tables.md` to `reproduced/tables/` and compares them with `results/paper_tables/printed/`. `recompute_interactions.py` computes the interaction of every data set on seven paths from the counts of correct test rows, compares them with the locked result files, and counts the networks and candidates that the paper names. `recompute_human_labels.py` makes the choices of the CIFAR-10N experiment again (reference constant, stopping epoch, target) and compares its means, ranges, and hits with both analyses. `python scripts/plot_main_figures.py` draws the result figures of the main experiment (needs matplotlib).
 
 ## Level 2: earlier experiments
 

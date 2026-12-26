@@ -1,0 +1,53 @@
+row,column,value
+"Exact replays at target level 1, accuracy in points, Interaction with the exact replays",mean,0.05
+"Exact replays at target level 1, accuracy in points, Interaction with the exact replays",95% interval,"[-0.13, 0.24]"
+"Exact replays at target level 1, accuracy in points, Interaction with the exact replays",positive,12/28
+"Exact replays at target level 1, accuracy in points, Interaction with the exact replays",raw p,0.629
+"Exact replays at target level 1, accuracy in points, minus the interaction of the tuned runs",mean,-0.02
+"Exact replays at target level 1, accuracy in points, minus the interaction of the tuned runs",95% interval,"[-0.08, 0.05]"
+"Exact replays at target level 1, accuracy in points, minus the interaction of the tuned runs",positive,15/28
+"Exact replays at target level 1, accuracy in points, minus the interaction of the tuned runs",raw p,0.624
+"Exact replays at target level 1, accuracy in points, minus the interaction of the tuned runs",result,not shown
+"Exact replays at target level 1, accuracy in points, preset interaction minus this",mean,1.59
+"Exact replays at target level 1, accuracy in points, preset interaction minus this",95% interval,"[0.92, 2.37]"
+"Exact replays at target level 1, accuracy in points, preset interaction minus this",positive,23/28
+"Exact replays at target level 1, accuracy in points, preset interaction minus this",raw p,3.5e-6
+"Exact replays at target level 1, accuracy in points, half of the preset interaction minus this",mean,0.77
+"Exact replays at target level 1, accuracy in points, half of the preset interaction minus this",95% interval,"[0.48, 1.11]"
+"Exact replays at target level 1, accuracy in points, half of the preset interaction minus this",positive,23/28
+"Exact replays at target level 1, accuracy in points, half of the preset interaction minus this",raw p,2.6e-6
+"Exact replays at target level 1, accuracy in points, half of the preset interaction plus this",mean,0.87
+"Exact replays at target level 1, accuracy in points, half of the preset interaction plus this",95% interval,"[0.34, 1.49]"
+"Exact replays at target level 1, accuracy in points, half of the preset interaction plus this",positive,19/28
+"Exact replays at target level 1, accuracy in points, half of the preset interaction plus this",raw p,0.001
+"Exact replays at target level 3, accuracy in points, Interaction with the exact replays",mean,-0.31
+"Exact replays at target level 3, accuracy in points, Interaction with the exact replays",95% interval,"[-0.87, 0.18]"
+"Exact replays at target level 3, accuracy in points, Interaction with the exact replays",positive,10/28
+"Exact replays at target level 3, accuracy in points, Interaction with the exact replays",raw p,0.306
+"Exact replays at target level 3, accuracy in points, minus the interaction of the tuned runs",mean,-0.09
+"Exact replays at target level 3, accuracy in points, minus the interaction of the tuned runs",95% interval,"[-0.29, 0.04]"
+"Exact replays at target level 3, accuracy in points, minus the interaction of the tuned runs",positive,13/28
+"Exact replays at target level 3, accuracy in points, minus the interaction of the tuned runs",raw p,0.560
+"Exact replays at target level 3, accuracy in points, minus the interaction of the tuned runs",result,not shown
+"Exact replays at target level 3, accuracy in points, preset interaction minus this",mean,1.94
+"Exact replays at target level 3, accuracy in points, preset interaction minus this",95% interval,"[1.23, 2.76]"
+"Exact replays at target level 3, accuracy in points, preset interaction minus this",positive,25/28
+"Exact replays at target level 3, accuracy in points, preset interaction minus this",raw p,6.6e-7
+"Exact replays at target level 3, accuracy in points, half of the preset interaction minus this",mean,1.12
+"Exact replays at target level 3, accuracy in points, half of the preset interaction minus this",95% interval,"[0.68, 1.67]"
+"Exact replays at target level 3, accuracy in points, half of the preset interaction minus this",positive,25/28
+"Exact replays at target level 3, accuracy in points, half of the preset interaction minus this",raw p,1.4e-6
+"Exact replays at target level 3, accuracy in points, half of the preset interaction plus this",mean,0.51
+"Exact replays at target level 3, accuracy in points, half of the preset interaction plus this",95% interval,"[-0.28, 1.36]"
+"Exact replays at target level 3, accuracy in points, half of the preset interaction plus this",positive,18/28
+"Exact replays at target level 3, accuracy in points, half of the preset interaction plus this",raw p,0.247
+"Signed deviation from the target in percent, A and B minus the published rules, noisy minus clean, Target level 1",mean,-0.27
+"Signed deviation from the target in percent, A and B minus the published rules, noisy minus clean, Target level 1",95% interval,"[-0.82, 0.30]"
+"Signed deviation from the target in percent, A and B minus the published rules, noisy minus clean, Target level 1",positive,12/28
+"Signed deviation from the target in percent, A and B minus the published rules, noisy minus clean, Target level 1",raw p,0.363
+"Signed deviation from the target in percent, A and B minus the published rules, noisy minus clean, Target level 1",result,not shown
+"Signed deviation from the target in percent, A and B minus the published rules, noisy minus clean, Target level 3",mean,-0.41
+"Signed deviation from the target in percent, A and B minus the published rules, noisy minus clean, Target level 3",95% interval,"[-1.06, 0.21]"
+"Signed deviation from the target in percent, A and B minus the published rules, noisy minus clean, Target level 3",positive,11/28
+"Signed deviation from the target in percent, A and B minus the published rules, noisy minus clean, Target level 3",raw p,0.226
+"Signed deviation from the target in percent, A and B minus the published rules, noisy minus clean, Target level 3",result,not shown

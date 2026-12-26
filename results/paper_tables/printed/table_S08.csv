@@ -1,57 +1,61 @@
 row,column,value
-"Learning rate 0.001, network [64, 32], Preset settings",mean,1.47
-"Learning rate 0.001, network [64, 32], Preset settings",95% interval,"[0.86, 2.16]"
-"Learning rate 0.001, network [64, 32], Preset settings",positive,24/28
-"Learning rate 0.001, network [64, 32], Preset settings",raw p,2.1e-6
-"Learning rate 0.001, network [64, 32], Preset settings",sign test p,0.00018
-"Learning rate 0.001, network [64, 32], Target level 1",mean,0.14
-"Learning rate 0.001, network [64, 32], Target level 1",95% interval,"[0.04, 0.25]"
-"Learning rate 0.001, network [64, 32], Target level 1",positive,19/28
-"Learning rate 0.001, network [64, 32], Target level 1",raw p,0.017
-"Learning rate 0.001, network [64, 32], Target level 1",sign test p,0.087
-"Learning rate 0.001, network [64, 32], Target level 3",mean,-0.17
-"Learning rate 0.001, network [64, 32], Target level 3",95% interval,"[-0.52, 0.14]"
-"Learning rate 0.001, network [64, 32], Target level 3",positive,11/28
-"Learning rate 0.001, network [64, 32], Target level 3",raw p,0.328
-"Learning rate 0.001, network [64, 32], Target level 3",sign test p,0.345
-"Learning rate 0.001, network [64, 32], Preset minus target level 1",mean,1.33
-"Learning rate 0.001, network [64, 32], Preset minus target level 1",95% interval,"[0.75, 1.98]"
-"Learning rate 0.001, network [64, 32], Preset minus target level 1",positive,22/28
-"Learning rate 0.001, network [64, 32], Preset minus target level 1",raw p,1.7e-5
-"Learning rate 0.001, network [64, 32], Preset minus target level 1",sign test p,0.004
-"Learning rate 0.001, network [64, 32], Preset minus target level 3",mean,1.64
-"Learning rate 0.001, network [64, 32], Preset minus target level 3",95% interval,"[1.05, 2.26]"
-"Learning rate 0.001, network [64, 32], Preset minus target level 3",positive,24/28
-"Learning rate 0.001, network [64, 32], Preset minus target level 3",raw p,1.5e-6
-"Learning rate 0.001, network [64, 32], Preset minus target level 3",sign test p,0.00018
-"Learning rate 0.001, network [64, 32], both target levels together",raw p,1.7e-5
-"Learning rate 0.001, network [64, 32], both target levels together",Holm p,1.7e-5
-"Learning rate 0.001, network [64, 32], both target levels together",result,smaller
-"Learning rate 0.003, network [256, 128], Preset settings",mean,1.21
-"Learning rate 0.003, network [256, 128], Preset settings",95% interval,"[0.71, 1.85]"
-"Learning rate 0.003, network [256, 128], Preset settings",positive,23/28
-"Learning rate 0.003, network [256, 128], Preset settings",raw p,1.6e-6
-"Learning rate 0.003, network [256, 128], Preset settings",sign test p,0.00091
-"Learning rate 0.003, network [256, 128], Target level 1",mean,0.00
-"Learning rate 0.003, network [256, 128], Target level 1",95% interval,"[-0.20, 0.18]"
-"Learning rate 0.003, network [256, 128], Target level 1",positive,15/28
-"Learning rate 0.003, network [256, 128], Target level 1",raw p,0.975
-"Learning rate 0.003, network [256, 128], Target level 1",sign test p,0.851
-"Learning rate 0.003, network [256, 128], Target level 3",mean,-0.09
-"Learning rate 0.003, network [256, 128], Target level 3",95% interval,"[-0.43, 0.23]"
-"Learning rate 0.003, network [256, 128], Target level 3",positive,12/28
-"Learning rate 0.003, network [256, 128], Target level 3",raw p,0.597
-"Learning rate 0.003, network [256, 128], Target level 3",sign test p,0.572
-"Learning rate 0.003, network [256, 128], Preset minus target level 1",mean,1.21
-"Learning rate 0.003, network [256, 128], Preset minus target level 1",95% interval,"[0.71, 1.80]"
-"Learning rate 0.003, network [256, 128], Preset minus target level 1",positive,22/28
-"Learning rate 0.003, network [256, 128], Preset minus target level 1",raw p,8.4e-6
-"Learning rate 0.003, network [256, 128], Preset minus target level 1",sign test p,0.004
-"Learning rate 0.003, network [256, 128], Preset minus target level 3",mean,1.30
-"Learning rate 0.003, network [256, 128], Preset minus target level 3",95% interval,"[0.76, 2.00]"
-"Learning rate 0.003, network [256, 128], Preset minus target level 3",positive,25/28
-"Learning rate 0.003, network [256, 128], Preset minus target level 3",raw p,6.0e-6
-"Learning rate 0.003, network [256, 128], Preset minus target level 3",sign test p,2.7e-5
-"Learning rate 0.003, network [256, 128], both target levels together",raw p,8.4e-6
-"Learning rate 0.003, network [256, 128], both target levels together",Holm p,1.7e-5
-"Learning rate 0.003, network [256, 128], both target levels together",result,smaller
+"Rule B with the release condition minus rule B, Holm over 4, Accuracy, points, clean",mean,0.24
+"Rule B with the release condition minus rule B, Holm over 4, Accuracy, points, clean",95% interval,"[0.08, 0.42]"
+"Rule B with the release condition minus rule B, Holm over 4, Accuracy, points, clean",positive,15/28
+"Rule B with the release condition minus rule B, Holm over 4, Accuracy, points, clean",raw p,0.007
+"Rule B with the release condition minus rule B, Holm over 4, Accuracy, points, clean",Holm p,0.029
+"Rule B with the release condition minus rule B, Holm over 4, Accuracy, points, clean",result,shown
+"Rule B with the release condition minus rule B, Holm over 4, Accuracy, points, noisy",mean,0.12
+"Rule B with the release condition minus rule B, Holm over 4, Accuracy, points, noisy",95% interval,"[-0.09, 0.34]"
+"Rule B with the release condition minus rule B, Holm over 4, Accuracy, points, noisy",positive,8/28
+"Rule B with the release condition minus rule B, Holm over 4, Accuracy, points, noisy",raw p,0.281
+"Rule B with the release condition minus rule B, Holm over 4, Accuracy, points, noisy",Holm p,0.562
+"Rule B with the release condition minus rule B, Holm over 4, Accuracy, points, noisy",result,not shown
+"Rule B with the release condition minus rule B, Holm over 4, Calibration error, clean",mean,-0.0003
+"Rule B with the release condition minus rule B, Holm over 4, Calibration error, clean",95% interval,"[-0.0024, 0.0019]"
+"Rule B with the release condition minus rule B, Holm over 4, Calibration error, clean",positive,6/28
+"Rule B with the release condition minus rule B, Holm over 4, Calibration error, clean",raw p,0.770
+"Rule B with the release condition minus rule B, Holm over 4, Calibration error, clean",Holm p,0.770
+"Rule B with the release condition minus rule B, Holm over 4, Calibration error, clean",result,not shown
+"Rule B with the release condition minus rule B, Holm over 4, Calibration error, noisy",mean,-0.0030
+"Rule B with the release condition minus rule B, Holm over 4, Calibration error, noisy",95% interval,"[-0.0066, 0.0014]"
+"Rule B with the release condition minus rule B, Holm over 4, Calibration error, noisy",positive,1/28
+"Rule B with the release condition minus rule B, Holm over 4, Calibration error, noisy",raw p,0.168
+"Rule B with the release condition minus rule B, Holm over 4, Calibration error, noisy",Holm p,0.505
+"Rule B with the release condition minus rule B, Holm over 4, Calibration error, noisy",result,not shown
+"A and B minus CPR, all after joint search, accuracy in points, Holm over 6, A minus CPR, clean",mean,-0.10
+"A and B minus CPR, all after joint search, accuracy in points, Holm over 6, A minus CPR, clean",95% interval,"[-0.26, 0.05]"
+"A and B minus CPR, all after joint search, accuracy in points, Holm over 6, A minus CPR, clean",positive,11/28
+"A and B minus CPR, all after joint search, accuracy in points, Holm over 6, A minus CPR, clean",raw p,0.227
+"A and B minus CPR, all after joint search, accuracy in points, Holm over 6, A minus CPR, clean",Holm p,0.769
+"A and B minus CPR, all after joint search, accuracy in points, Holm over 6, A minus CPR, clean",result,not shown
+"A and B minus CPR, all after joint search, accuracy in points, Holm over 6, A minus CPR, noisy",mean,0.06
+"A and B minus CPR, all after joint search, accuracy in points, Holm over 6, A minus CPR, noisy",95% interval,"[-0.62, 0.71]"
+"A and B minus CPR, all after joint search, accuracy in points, Holm over 6, A minus CPR, noisy",positive,13/28
+"A and B minus CPR, all after joint search, accuracy in points, Holm over 6, A minus CPR, noisy",raw p,0.878
+"A and B minus CPR, all after joint search, accuracy in points, Holm over 6, A minus CPR, noisy",Holm p,1.000
+"A and B minus CPR, all after joint search, accuracy in points, Holm over 6, A minus CPR, noisy",result,not shown
+"A and B minus CPR, all after joint search, accuracy in points, Holm over 6, A minus CPR, noisy minus clean",mean,0.16
+"A and B minus CPR, all after joint search, accuracy in points, Holm over 6, A minus CPR, noisy minus clean",95% interval,"[-0.49, 0.81]"
+"A and B minus CPR, all after joint search, accuracy in points, Holm over 6, A minus CPR, noisy minus clean",positive,15/28
+"A and B minus CPR, all after joint search, accuracy in points, Holm over 6, A minus CPR, noisy minus clean",raw p,0.649
+"A and B minus CPR, all after joint search, accuracy in points, Holm over 6, A minus CPR, noisy minus clean",Holm p,1.000
+"A and B minus CPR, all after joint search, accuracy in points, Holm over 6, A minus CPR, noisy minus clean",result,not shown
+"A and B minus CPR, all after joint search, accuracy in points, Holm over 6, B minus CPR, clean",mean,-0.25
+"A and B minus CPR, all after joint search, accuracy in points, Holm over 6, B minus CPR, clean",95% interval,"[-0.65, 0.02]"
+"A and B minus CPR, all after joint search, accuracy in points, Holm over 6, B minus CPR, clean",positive,9/28
+"A and B minus CPR, all after joint search, accuracy in points, Holm over 6, B minus CPR, clean",raw p,0.154
+"A and B minus CPR, all after joint search, accuracy in points, Holm over 6, B minus CPR, clean",Holm p,0.769
+"A and B minus CPR, all after joint search, accuracy in points, Holm over 6, B minus CPR, clean",result,not shown
+"A and B minus CPR, all after joint search, accuracy in points, Holm over 6, B minus CPR, noisy",mean,0.38
+"A and B minus CPR, all after joint search, accuracy in points, Holm over 6, B minus CPR, noisy",95% interval,"[-0.07, 0.93]"
+"A and B minus CPR, all after joint search, accuracy in points, Holm over 6, B minus CPR, noisy",positive,12/28
+"A and B minus CPR, all after joint search, accuracy in points, Holm over 6, B minus CPR, noisy",raw p,0.172
+"A and B minus CPR, all after joint search, accuracy in points, Holm over 6, B minus CPR, noisy",Holm p,0.769
+"A and B minus CPR, all after joint search, accuracy in points, Holm over 6, B minus CPR, noisy",result,not shown
+"A and B minus CPR, all after joint search, accuracy in points, Holm over 6, B minus CPR, noisy minus clean",mean,0.63
+"A and B minus CPR, all after joint search, accuracy in points, Holm over 6, B minus CPR, noisy minus clean",95% interval,"[0.05, 1.32]"
+"A and B minus CPR, all after joint search, accuracy in points, Holm over 6, B minus CPR, noisy minus clean",positive,15/28
+"A and B minus CPR, all after joint search, accuracy in points, Holm over 6, B minus CPR, noisy minus clean",raw p,0.073
+"A and B minus CPR, all after joint search, accuracy in points, Holm over 6, B minus CPR, noisy minus clean",Holm p,0.440
+"A and B minus CPR, all after joint search, accuracy in points, Holm over 6, B minus CPR, noisy minus clean",result,not shown

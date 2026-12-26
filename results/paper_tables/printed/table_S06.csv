@@ -1,196 +1,145 @@
 row,column,value
-"Class-dependent noise at 20% (28 data sets), Preset settings",mean,1.13
-"Class-dependent noise at 20% (28 data sets), Preset settings",95% interval,"[0.45, 1.96]"
-"Class-dependent noise at 20% (28 data sets), Preset settings",positive,21/28
-"Class-dependent noise at 20% (28 data sets), Preset settings",raw p,0.002
-"Class-dependent noise at 20% (28 data sets), Preset settings",sign test p,0.013
-"Class-dependent noise at 20% (28 data sets), Preset settings",result,established
-"Class-dependent noise at 20% (28 data sets), Joint search",mean,0.31
-"Class-dependent noise at 20% (28 data sets), Joint search",95% interval,"[-0.10, 0.70]"
-"Class-dependent noise at 20% (28 data sets), Joint search",positive,18/28
-"Class-dependent noise at 20% (28 data sets), Joint search",raw p,0.152
-"Class-dependent noise at 20% (28 data sets), Joint search",sign test p,0.185
-"Class-dependent noise at 20% (28 data sets), Target level 1",mean,-0.35
-"Class-dependent noise at 20% (28 data sets), Target level 1",95% interval,"[-0.83, 0.02]"
-"Class-dependent noise at 20% (28 data sets), Target level 1",positive,12/28
-"Class-dependent noise at 20% (28 data sets), Target level 1",raw p,0.114
-"Class-dependent noise at 20% (28 data sets), Target level 1",sign test p,0.572
-"Class-dependent noise at 20% (28 data sets), Target level 1",Holm p,0.228
-"Class-dependent noise at 20% (28 data sets), Target level 3",mean,-0.45
-"Class-dependent noise at 20% (28 data sets), Target level 3",95% interval,"[-1.01, 0.12]"
-"Class-dependent noise at 20% (28 data sets), Target level 3",positive,11/28
-"Class-dependent noise at 20% (28 data sets), Target level 3",raw p,0.131
-"Class-dependent noise at 20% (28 data sets), Target level 3",sign test p,0.345
-"Class-dependent noise at 20% (28 data sets), Target level 3",Holm p,0.228
-"Class-dependent noise at 20% (28 data sets), Preset minus joint search",mean,0.83
-"Class-dependent noise at 20% (28 data sets), Preset minus joint search",95% interval,"[0.02, 1.71]"
-"Class-dependent noise at 20% (28 data sets), Preset minus joint search",positive,17/28
-"Class-dependent noise at 20% (28 data sets), Preset minus joint search",raw p,0.073
-"Class-dependent noise at 20% (28 data sets), Preset minus joint search",sign test p,0.345
-"Class-dependent noise at 20% (28 data sets), Preset minus joint search",Holm p,0.073
-"Class-dependent noise at 20% (28 data sets), Preset minus joint search",result,not shown
-"Class-dependent noise at 20% (28 data sets), Preset minus target level 1",mean,1.48
-"Class-dependent noise at 20% (28 data sets), Preset minus target level 1",95% interval,"[0.79, 2.27]"
-"Class-dependent noise at 20% (28 data sets), Preset minus target level 1",positive,20/28
-"Class-dependent noise at 20% (28 data sets), Preset minus target level 1",raw p,0.00015
-"Class-dependent noise at 20% (28 data sets), Preset minus target level 1",sign test p,0.036
-"Class-dependent noise at 20% (28 data sets), Preset minus target level 3",mean,1.59
-"Class-dependent noise at 20% (28 data sets), Preset minus target level 3",95% interval,"[0.93, 2.26]"
-"Class-dependent noise at 20% (28 data sets), Preset minus target level 3",positive,24/28
-"Class-dependent noise at 20% (28 data sets), Preset minus target level 3",raw p,7.0e-5
-"Class-dependent noise at 20% (28 data sets), Preset minus target level 3",sign test p,0.00018
-"Class-dependent noise at 20% (28 data sets), both target levels together",raw p,0.00015
-"Class-dependent noise at 20% (28 data sets), both target levels together",Holm p,0.00029
-"Class-dependent noise at 20% (28 data sets), both target levels together",result,smaller
-"Class-dependent noise at 20% (28 data sets), the same, Holm over the three kinds of noise",raw p,0.00015
-"Class-dependent noise at 20% (28 data sets), the same, Holm over the three kinds of noise",Holm p,0.00044
-"Class-dependent noise at 20% (28 data sets), the same, Holm over the three kinds of noise",result,smaller
-"Class-dependent noise at 20% (28 data sets), Half of preset minus target level 1",mean,0.91
-"Class-dependent noise at 20% (28 data sets), Half of preset minus target level 1",95% interval,"[0.48, 1.43]"
-"Class-dependent noise at 20% (28 data sets), Half of preset minus target level 1",positive,19/28
-"Class-dependent noise at 20% (28 data sets), Half of preset plus target level 1",mean,0.22
-"Class-dependent noise at 20% (28 data sets), Half of preset plus target level 1",95% interval,"[-0.44, 0.87]"
-"Class-dependent noise at 20% (28 data sets), Half of preset plus target level 1",positive,14/28
-"Class-dependent noise at 20% (28 data sets), Half of preset minus target level 3",mean,1.02
-"Class-dependent noise at 20% (28 data sets), Half of preset minus target level 3",95% interval,"[0.53, 1.49]"
-"Class-dependent noise at 20% (28 data sets), Half of preset minus target level 3",positive,23/28
-"Class-dependent noise at 20% (28 data sets), Half of preset plus target level 3",mean,0.11
-"Class-dependent noise at 20% (28 data sets), Half of preset plus target level 3",95% interval,"[-0.68, 0.97]"
-"Class-dependent noise at 20% (28 data sets), Half of preset plus target level 3",positive,14/28
-"Class-dependent noise at 20% (28 data sets), less than half left at both levels",result,not tested
-"Class-dependent noise at 20% (28 data sets), Target level 1 minus level 3",mean,0.11
-"Class-dependent noise at 20% (28 data sets), Target level 1 minus level 3",95% interval,"[-0.46, 0.65]"
-"Class-dependent noise at 20% (28 data sets), Target level 1 minus level 3",positive,16/28
-"Class-dependent noise at 20% (28 data sets), Target level 1 minus level 3",result,not tested
-"Symmetric noise at 10% (28 data sets), Preset settings",mean,0.64
-"Symmetric noise at 10% (28 data sets), Preset settings",95% interval,"[0.21, 1.13]"
-"Symmetric noise at 10% (28 data sets), Preset settings",positive,20/28
-"Symmetric noise at 10% (28 data sets), Preset settings",raw p,0.008
-"Symmetric noise at 10% (28 data sets), Preset settings",sign test p,0.036
-"Symmetric noise at 10% (28 data sets), Preset settings",result,established
-"Symmetric noise at 10% (28 data sets), Joint search",mean,0.16
-"Symmetric noise at 10% (28 data sets), Joint search",95% interval,"[-0.03, 0.41]"
-"Symmetric noise at 10% (28 data sets), Joint search",positive,12/28
-"Symmetric noise at 10% (28 data sets), Joint search",raw p,0.172
-"Symmetric noise at 10% (28 data sets), Joint search",sign test p,0.701
-"Symmetric noise at 10% (28 data sets), Target level 1",mean,0.04
-"Symmetric noise at 10% (28 data sets), Target level 1",95% interval,"[-0.06, 0.13]"
-"Symmetric noise at 10% (28 data sets), Target level 1",positive,15/28
-"Symmetric noise at 10% (28 data sets), Target level 1",raw p,0.474
-"Symmetric noise at 10% (28 data sets), Target level 1",sign test p,0.851
-"Symmetric noise at 10% (28 data sets), Target level 1",Holm p,0.948
-"Symmetric noise at 10% (28 data sets), Target level 3",mean,0.02
-"Symmetric noise at 10% (28 data sets), Target level 3",95% interval,"[-0.16, 0.19]"
-"Symmetric noise at 10% (28 data sets), Target level 3",positive,16/28
-"Symmetric noise at 10% (28 data sets), Target level 3",raw p,0.859
-"Symmetric noise at 10% (28 data sets), Target level 3",sign test p,0.572
-"Symmetric noise at 10% (28 data sets), Target level 3",Holm p,0.948
-"Symmetric noise at 10% (28 data sets), Preset minus joint search",mean,0.47
-"Symmetric noise at 10% (28 data sets), Preset minus joint search",95% interval,"[0.01, 0.97]"
-"Symmetric noise at 10% (28 data sets), Preset minus joint search",positive,17/28
-"Symmetric noise at 10% (28 data sets), Preset minus joint search",raw p,0.068
-"Symmetric noise at 10% (28 data sets), Preset minus joint search",sign test p,0.345
-"Symmetric noise at 10% (28 data sets), Preset minus joint search",Holm p,0.068
-"Symmetric noise at 10% (28 data sets), Preset minus joint search",result,not shown
-"Symmetric noise at 10% (28 data sets), Preset minus target level 1",mean,0.60
-"Symmetric noise at 10% (28 data sets), Preset minus target level 1",95% interval,"[0.18, 1.08]"
-"Symmetric noise at 10% (28 data sets), Preset minus target level 1",positive,21/28
-"Symmetric noise at 10% (28 data sets), Preset minus target level 1",raw p,0.009
-"Symmetric noise at 10% (28 data sets), Preset minus target level 1",sign test p,0.013
-"Symmetric noise at 10% (28 data sets), Preset minus target level 3",mean,0.62
-"Symmetric noise at 10% (28 data sets), Preset minus target level 3",95% interval,"[0.25, 1.04]"
-"Symmetric noise at 10% (28 data sets), Preset minus target level 3",positive,22/28
-"Symmetric noise at 10% (28 data sets), Preset minus target level 3",raw p,0.002
-"Symmetric noise at 10% (28 data sets), Preset minus target level 3",sign test p,0.004
-"Symmetric noise at 10% (28 data sets), both target levels together",raw p,0.009
-"Symmetric noise at 10% (28 data sets), both target levels together",Holm p,0.019
-"Symmetric noise at 10% (28 data sets), both target levels together",result,smaller
-"Symmetric noise at 10% (28 data sets), the same, Holm over the three kinds of noise",raw p,0.009
-"Symmetric noise at 10% (28 data sets), the same, Holm over the three kinds of noise",Holm p,0.009
-"Symmetric noise at 10% (28 data sets), the same, Holm over the three kinds of noise",result,smaller
-"Symmetric noise at 10% (28 data sets), Half of preset minus target level 1",mean,0.28
-"Symmetric noise at 10% (28 data sets), Half of preset minus target level 1",95% interval,"[0.07, 0.53]"
-"Symmetric noise at 10% (28 data sets), Half of preset minus target level 1",positive,20/28
-"Symmetric noise at 10% (28 data sets), Half of preset plus target level 1",mean,0.35
-"Symmetric noise at 10% (28 data sets), Half of preset plus target level 1",95% interval,"[0.10, 0.64]"
-"Symmetric noise at 10% (28 data sets), Half of preset plus target level 1",positive,18/28
-"Symmetric noise at 10% (28 data sets), Half of preset minus target level 3",mean,0.30
-"Symmetric noise at 10% (28 data sets), Half of preset minus target level 3",95% interval,"[0.11, 0.52]"
-"Symmetric noise at 10% (28 data sets), Half of preset minus target level 3",positive,21/28
-"Symmetric noise at 10% (28 data sets), Half of preset plus target level 3",mean,0.33
-"Symmetric noise at 10% (28 data sets), Half of preset plus target level 3",95% interval,"[0.00, 0.71]"
-"Symmetric noise at 10% (28 data sets), Half of preset plus target level 3",positive,16/28
-"Symmetric noise at 10% (28 data sets), less than half left at both levels",result,not tested
-"Symmetric noise at 10% (28 data sets), Target level 1 minus level 3",mean,0.02
-"Symmetric noise at 10% (28 data sets), Target level 1 minus level 3",95% interval,"[-0.13, 0.18]"
-"Symmetric noise at 10% (28 data sets), Target level 1 minus level 3",positive,12/28
-"Symmetric noise at 10% (28 data sets), Target level 1 minus level 3",result,not tested
-"Symmetric noise at 40% (28 data sets), Preset settings",mean,2.54
-"Symmetric noise at 40% (28 data sets), Preset settings",95% interval,"[1.11, 4.32]"
-"Symmetric noise at 40% (28 data sets), Preset settings",positive,22/28
-"Symmetric noise at 40% (28 data sets), Preset settings",raw p,0.00023
-"Symmetric noise at 40% (28 data sets), Preset settings",sign test p,0.004
-"Symmetric noise at 40% (28 data sets), Preset settings",result,established
-"Symmetric noise at 40% (28 data sets), Joint search",mean,0.00
-"Symmetric noise at 40% (28 data sets), Joint search",95% interval,"[-0.86, 0.71]"
-"Symmetric noise at 40% (28 data sets), Joint search",positive,16/28
-"Symmetric noise at 40% (28 data sets), Joint search",raw p,0.995
-"Symmetric noise at 40% (28 data sets), Joint search",sign test p,0.572
-"Symmetric noise at 40% (28 data sets), Target level 1",mean,-0.17
-"Symmetric noise at 40% (28 data sets), Target level 1",95% interval,"[-0.80, 0.39]"
-"Symmetric noise at 40% (28 data sets), Target level 1",positive,15/28
-"Symmetric noise at 40% (28 data sets), Target level 1",raw p,0.600
-"Symmetric noise at 40% (28 data sets), Target level 1",sign test p,0.851
-"Symmetric noise at 40% (28 data sets), Target level 1",Holm p,0.600
-"Symmetric noise at 40% (28 data sets), Target level 3",mean,-3.19
-"Symmetric noise at 40% (28 data sets), Target level 3",95% interval,"[-5.37, -1.15]"
-"Symmetric noise at 40% (28 data sets), Target level 3",positive,9/28
-"Symmetric noise at 40% (28 data sets), Target level 3",raw p,0.006
-"Symmetric noise at 40% (28 data sets), Target level 3",sign test p,0.087
-"Symmetric noise at 40% (28 data sets), Target level 3",Holm p,0.013
-"Symmetric noise at 40% (28 data sets), Target level 3",result,negative
-"Symmetric noise at 40% (28 data sets), Preset minus joint search",mean,2.54
-"Symmetric noise at 40% (28 data sets), Preset minus joint search",95% interval,"[1.12, 4.23]"
-"Symmetric noise at 40% (28 data sets), Preset minus joint search",positive,20/28
-"Symmetric noise at 40% (28 data sets), Preset minus joint search",raw p,0.00052
-"Symmetric noise at 40% (28 data sets), Preset minus joint search",sign test p,0.036
-"Symmetric noise at 40% (28 data sets), Preset minus joint search",Holm p,0.00052
-"Symmetric noise at 40% (28 data sets), Preset minus joint search",result,smaller
-"Symmetric noise at 40% (28 data sets), Preset minus target level 1",mean,2.71
-"Symmetric noise at 40% (28 data sets), Preset minus target level 1",95% interval,"[1.37, 4.28]"
-"Symmetric noise at 40% (28 data sets), Preset minus target level 1",positive,21/28
-"Symmetric noise at 40% (28 data sets), Preset minus target level 1",raw p,0.00017
-"Symmetric noise at 40% (28 data sets), Preset minus target level 1",sign test p,0.013
-"Symmetric noise at 40% (28 data sets), Preset minus target level 3",mean,5.73
-"Symmetric noise at 40% (28 data sets), Preset minus target level 3",95% interval,"[3.64, 7.90]"
-"Symmetric noise at 40% (28 data sets), Preset minus target level 3",positive,25/28
-"Symmetric noise at 40% (28 data sets), Preset minus target level 3",raw p,7.0e-6
-"Symmetric noise at 40% (28 data sets), Preset minus target level 3",sign test p,2.7e-5
-"Symmetric noise at 40% (28 data sets), both target levels together",raw p,0.00017
-"Symmetric noise at 40% (28 data sets), both target levels together",Holm p,0.00034
-"Symmetric noise at 40% (28 data sets), both target levels together",result,smaller
-"Symmetric noise at 40% (28 data sets), the same, Holm over the three kinds of noise",raw p,0.00017
-"Symmetric noise at 40% (28 data sets), the same, Holm over the three kinds of noise",Holm p,0.00044
-"Symmetric noise at 40% (28 data sets), the same, Holm over the three kinds of noise",result,smaller
-"Symmetric noise at 40% (28 data sets), Half of preset minus target level 1",mean,1.44
-"Symmetric noise at 40% (28 data sets), Half of preset minus target level 1",95% interval,"[0.71, 2.24]"
-"Symmetric noise at 40% (28 data sets), Half of preset minus target level 1",positive,18/28
-"Symmetric noise at 40% (28 data sets), Half of preset plus target level 1",mean,1.10
-"Symmetric noise at 40% (28 data sets), Half of preset plus target level 1",95% interval,"[-0.02, 2.35]"
-"Symmetric noise at 40% (28 data sets), Half of preset plus target level 1",positive,19/28
-"Symmetric noise at 40% (28 data sets), Half of preset minus target level 3",mean,4.46
-"Symmetric noise at 40% (28 data sets), Half of preset minus target level 3",95% interval,"[2.56, 6.50]"
-"Symmetric noise at 40% (28 data sets), Half of preset minus target level 3",positive,25/28
-"Symmetric noise at 40% (28 data sets), Half of preset plus target level 3",mean,-1.92
-"Symmetric noise at 40% (28 data sets), Half of preset plus target level 3",95% interval,"[-4.44, 0.61]"
-"Symmetric noise at 40% (28 data sets), Half of preset plus target level 3",positive,14/28
-"Symmetric noise at 40% (28 data sets), less than half left at both levels",raw p,1.000
-"Symmetric noise at 40% (28 data sets), less than half left at both levels",Holm p,1.000
-"Symmetric noise at 40% (28 data sets), less than half left at both levels",result,not shown
-"Symmetric noise at 40% (28 data sets), Target level 1 minus level 3",mean,3.02
-"Symmetric noise at 40% (28 data sets), Target level 1 minus level 3",95% interval,"[0.98, 5.19]"
-"Symmetric noise at 40% (28 data sets), Target level 1 minus level 3",positive,19/28
-"Symmetric noise at 40% (28 data sets), Target level 1 minus level 3",raw p,0.009
-"Symmetric noise at 40% (28 data sets), Target level 1 minus level 3",sign test p,0.087
-"Symmetric noise at 40% (28 data sets), Target level 1 minus level 3",Holm p,0.017
-"Symmetric noise at 40% (28 data sets), Target level 1 minus level 3",result,differ
+"Preset settings, A against AdaDecay",mean,0.70
+"Preset settings, A against AdaDecay",95% interval,"[0.14, 1.36]"
+"Preset settings, A against AdaDecay",positive,19/28
+"Preset settings, A against AdaDecay",raw p,0.029
+"Preset settings, A against AdaDecay",Holm p,0.348
+"Preset settings, A against AdaDecay",result,not shown
+"Preset settings, A against AWD",mean,1.72
+"Preset settings, A against AWD",95% interval,"[0.98, 2.58]"
+"Preset settings, A against AWD",positive,23/28
+"Preset settings, A against AWD",raw p,2.1e-6
+"Preset settings, A against AWD",Holm p,5.1e-5
+"Preset settings, A against AWD",result,shown
+"Preset settings, A against SWD",mean,1.48
+"Preset settings, A against SWD",95% interval,"[0.77, 2.34]"
+"Preset settings, A against SWD",positive,23/28
+"Preset settings, A against SWD",raw p,1.2e-5
+"Preset settings, A against SWD",Holm p,0.00026
+"Preset settings, A against SWD",result,shown
+"Preset settings, A against CWD",mean,1.18
+"Preset settings, A against CWD",95% interval,"[0.46, 2.06]"
+"Preset settings, A against CWD",positive,21/28
+"Preset settings, A against CWD",raw p,7.6e-5
+"Preset settings, A against CWD",Holm p,0.002
+"Preset settings, A against CWD",result,shown
+"Preset settings, B against AdaDecay",mean,1.43
+"Preset settings, B against AdaDecay",95% interval,"[0.65, 2.33]"
+"Preset settings, B against AdaDecay",positive,21/28
+"Preset settings, B against AdaDecay",raw p,0.00062
+"Preset settings, B against AdaDecay",Holm p,0.011
+"Preset settings, B against AdaDecay",result,shown
+"Preset settings, B against AWD",mean,2.45
+"Preset settings, B against AWD",95% interval,"[1.43, 3.59]"
+"Preset settings, B against AWD",positive,23/28
+"Preset settings, B against AWD",raw p,8.8e-6
+"Preset settings, B against AWD",Holm p,0.00020
+"Preset settings, B against AWD",result,shown
+"Preset settings, B against SWD",mean,2.22
+"Preset settings, B against SWD",95% interval,"[1.20, 3.37]"
+"Preset settings, B against SWD",positive,21/28
+"Preset settings, B against SWD",raw p,3.4e-5
+"Preset settings, B against SWD",Holm p,0.00072
+"Preset settings, B against SWD",result,shown
+"Preset settings, B against CWD",mean,1.91
+"Preset settings, B against CWD",95% interval,"[0.92, 3.08]"
+"Preset settings, B against CWD",positive,21/28
+"Preset settings, B against CWD",raw p,0.00015
+"Preset settings, B against CWD",Holm p,0.003
+"Preset settings, B against CWD",result,shown
+"Joint search, A against AdaDecay",mean,-0.16
+"Joint search, A against AdaDecay",95% interval,"[-0.71, 0.25]"
+"Joint search, A against AdaDecay",positive,14/28
+"Joint search, A against AdaDecay",raw p,0.685
+"Joint search, A against AdaDecay",Holm p,1.000
+"Joint search, A against AdaDecay",result,not shown
+"Joint search, A against AWD",mean,-0.14
+"Joint search, A against AWD",95% interval,"[-0.78, 0.37]"
+"Joint search, A against AWD",positive,13/28
+"Joint search, A against AWD",raw p,0.730
+"Joint search, A against AWD",Holm p,1.000
+"Joint search, A against AWD",result,not shown
+"Joint search, A against SWD",mean,-0.35
+"Joint search, A against SWD",95% interval,"[-0.91, 0.08]"
+"Joint search, A against SWD",positive,12/28
+"Joint search, A against SWD",raw p,0.195
+"Joint search, A against SWD",Holm p,1.000
+"Joint search, A against SWD",result,not shown
+"Joint search, A against CWD",mean,0.39
+"Joint search, A against CWD",95% interval,"[-0.07, 0.92]"
+"Joint search, A against CWD",positive,13/28
+"Joint search, A against CWD",raw p,0.135
+"Joint search, A against CWD",Holm p,1.000
+"Joint search, A against CWD",result,not shown
+"Joint search, B against AdaDecay",mean,0.31
+"Joint search, B against AdaDecay",95% interval,"[0.00, 0.75]"
+"Joint search, B against AdaDecay",positive,19/28
+"Joint search, B against AdaDecay",raw p,0.096
+"Joint search, B against AdaDecay",Holm p,0.860
+"Joint search, B against AdaDecay",result,not shown
+"Joint search, B against AWD",mean,0.33
+"Joint search, B against AWD",95% interval,"[-0.07, 0.82]"
+"Joint search, B against AWD",positive,12/28
+"Joint search, B against AWD",raw p,0.175
+"Joint search, B against AWD",Holm p,1.000
+"Joint search, B against AWD",result,not shown
+"Joint search, B against SWD",mean,0.12
+"Joint search, B against SWD",95% interval,"[-0.19, 0.56]"
+"Joint search, B against SWD",positive,15/28
+"Joint search, B against SWD",raw p,0.722
+"Joint search, B against SWD",Holm p,1.000
+"Joint search, B against SWD",result,not shown
+"Joint search, B against CWD",mean,0.86
+"Joint search, B against CWD",95% interval,"[0.18, 1.73]"
+"Joint search, B against CWD",positive,14/28
+"Joint search, B against CWD",raw p,0.022
+"Joint search, B against CWD",Holm p,0.303
+"Joint search, B against CWD",result,not shown
+"Target, mean of both levels, A against AdaDecay",mean,-0.77
+"Target, mean of both levels, A against AdaDecay",95% interval,"[-1.20, -0.39]"
+"Target, mean of both levels, A against AdaDecay",positive,5/28
+"Target, mean of both levels, A against AdaDecay",raw p,9.0e-5
+"Target, mean of both levels, A against AdaDecay",Holm p,0.002
+"Target, mean of both levels, A against AdaDecay",result,shown
+"Target, mean of both levels, A against AWD",mean,-0.56
+"Target, mean of both levels, A against AWD",95% interval,"[-0.98, -0.18]"
+"Target, mean of both levels, A against AWD",positive,6/28
+"Target, mean of both levels, A against AWD",raw p,0.007
+"Target, mean of both levels, A against AWD",Holm p,0.113
+"Target, mean of both levels, A against AWD",result,not shown
+"Target, mean of both levels, A against SWD",mean,-0.46
+"Target, mean of both levels, A against SWD",95% interval,"[-0.91, -0.04]"
+"Target, mean of both levels, A against SWD",positive,7/28
+"Target, mean of both levels, A against SWD",raw p,0.049
+"Target, mean of both levels, A against SWD",Holm p,0.542
+"Target, mean of both levels, A against SWD",result,not shown
+"Target, mean of both levels, A against CWD",mean,0.03
+"Target, mean of both levels, A against CWD",95% interval,"[-0.63, 0.76]"
+"Target, mean of both levels, A against CWD",positive,13/28
+"Target, mean of both levels, A against CWD",raw p,0.931
+"Target, mean of both levels, A against CWD",Holm p,1.000
+"Target, mean of both levels, A against CWD",result,not shown
+"Target, mean of both levels, B against AdaDecay",mean,-0.05
+"Target, mean of both levels, B against AdaDecay",95% interval,"[-0.23, 0.13]"
+"Target, mean of both levels, B against AdaDecay",positive,13/28
+"Target, mean of both levels, B against AdaDecay",raw p,0.626
+"Target, mean of both levels, B against AdaDecay",Holm p,1.000
+"Target, mean of both levels, B against AdaDecay",result,not shown
+"Target, mean of both levels, B against AWD",mean,0.16
+"Target, mean of both levels, B against AWD",95% interval,"[0.02, 0.34]"
+"Target, mean of both levels, B against AWD",positive,18/28
+"Target, mean of both levels, B against AWD",raw p,0.052
+"Target, mean of both levels, B against AWD",Holm p,0.542
+"Target, mean of both levels, B against AWD",result,not shown
+"Target, mean of both levels, B against SWD",mean,0.27
+"Target, mean of both levels, B against SWD",95% interval,"[0.06, 0.50]"
+"Target, mean of both levels, B against SWD",positive,17/28
+"Target, mean of both levels, B against SWD",raw p,0.025
+"Target, mean of both levels, B against SWD",Holm p,0.325
+"Target, mean of both levels, B against SWD",result,not shown
+"Target, mean of both levels, B against CWD",mean,0.75
+"Target, mean of both levels, B against CWD",95% interval,"[0.19, 1.40]"
+"Target, mean of both levels, B against CWD",positive,17/28
+"Target, mean of both levels, B against CWD",raw p,0.016
+"Target, mean of both levels, B against CWD",Holm p,0.246
+"Target, mean of both levels, B against CWD",result,not shown

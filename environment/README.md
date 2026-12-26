@@ -1,14 +1,14 @@
 # Software environments
 
-| Experiment | Python | PyTorch | NumPy | Files |
+| Experiment (code in Table 3) | Python | PyTorch | NumPy | Files |
 |---|---|---|---|---|
-| Main experiment, robustness settings, repeats | 3.12.12 | 2.11.0 (CPU) | 2.3.5 | `requirements-main-cpu.txt`, `cpu_container.def` |
-| CIFAR-10N | 3.12.12 | 2.11.0 with CUDA 12.6 | 2.3.5 | `requirements-main-gpu.txt`, `gpu_container.def` |
-| Equal-budget factorial, rate by strength grid | 3.12.3 | 2.8.0 | 1.26.4 | `../config/observed_training_environments.json` (factorial) |
-| Validation search | 3.12.3 | 2.12.0 | 2.4.6 | `../config/observed_training_environments.json` |
-| 18-task comparison and Fashion-MNIST, first run; first six-task study; streams | 3.12.12 | 2.5.1 | 2.4.6 | no list of packages |
-| 18-task comparison, second run | 3.12.12 | 2.11.0 | 2.5.2 | no list of packages |
-| Fashion-MNIST, second run | 3.12.12 | 2.11.0 | not recorded | no list of packages |
+| Main experiment, robustness settings, repeats (V1) | 3.12.12 | 2.11.0 (CPU) | 2.3.5 | `requirements-main-cpu.txt`, `cpu_container.def` |
+| CIFAR-10N (V1) | 3.12.12 | 2.11.0 with CUDA 12.6 | 2.3.5 | `requirements-main-gpu.txt`, `gpu_container.def` |
+| Equal-budget factorial, rate by strength grid (V2) | 3.12.3 | 2.8.0 | 1.26.4 | `../config/observed_training_environments.json` (factorial) |
+| Validation search (V3) | 3.12.3 | 2.12.0 | 2.4.6 | `../config/observed_training_environments.json` |
+| 18-task comparison and Fashion-MNIST, first run; first six-task study; streams (V4) | 3.12.12 | 2.5.1 | 2.4.6 | no list of packages |
+| 18-task comparison, second run (V5) | 3.12.12 | 2.11.0 | 2.5.2 | no list of packages |
+| Fashion-MNIST, second run (V5) | 3.12.12 | 2.11.0 | not recorded | no list of packages |
 | Analysis of the earlier experiments (`reproduce.py`) | 3.12 | not needed | 2.5.2 | `../requirements-analysis.txt` |
 | Programs in `scripts/` | 3.12 | not needed | only `make_run_tables.py` | matplotlib for `plot_main_figures.py` |
 

@@ -1,15 +1,16 @@
-"""Write the tables of the paper and of its supplementary file again, from the result files and tables of runs in this repository.
+"""Write the tables of the paper, of its supplementary file, and of additional_tables.md again, from the result files and tables of runs here.
 
   python scripts/make_tables.py [--out reproduced/tables]        (from the root of the repository; standard library only, under one minute)
 
 It writes one CSV file for each table: table_02.csv to table_11.csv and table_A1.csv to table_E2.csv for the paper (a letter at the end names a
-panel), and table_S02.csv to table_S42.csv for the supplementary file, which hold one row for each printed number. The numbers have the digits of
-the paper. The program then compares its files with those in results/paper_tables/printed/ and ends with exit code 1 if one of them differs.
+part), table_S02.csv to table_S18.csv for the supplementary file, and table_R01.csv to table_R27.csv for results/paper_tables/additional_tables.md.
+The files of the S and R tables hold one row for each printed number. All numbers have the printed digits. The program then compares its files with
+those in results/paper_tables/printed/ and ends with exit code 1 if one of them differs.
 
 Tables of single experiments are computed from the tables of runs: the numbers of runs (3), calibration (9), Fashion-MNIST and streams (11), the
-factorial (D1), the validation search (D2), and most of S37 to S39. Tests, intervals, and the other tables are read from the result files of the analyses.
-results/paper_tables/supplement_numbers.csv names the place of every number of the supplementary file. Table 1 compares studies and Table S1 names
-the place of every analysis; they hold no result.
+factorial (D1), the validation search (D2), and most of S13 to S15. Tests, intervals, and the other tables are read from the result files of the analyses.
+results/paper_tables/supplement_numbers.csv names the place of every number of the S and R tables. Table 1 compares studies and Table S1 names the
+place of every planned analysis; they hold no result.
 """
 import argparse
 import ast
@@ -80,7 +81,7 @@ def third(x, digits="0.001"):
 
 
 def constant(x):
-    """an equivalent constant in the supplementary file"""
+    """an equivalent constant in the S and R tables"""
     return "0" if x == 0 else "%.1f" % x if x >= 10 else "%.2f" % x if x >= .01 else "%.4f" % x
 
 
@@ -100,7 +101,7 @@ def rules():
 
 
 def experiments():
-    """Table 3: settings as text; the numbers of runs are counted in the tables of runs"""
+    """Table 3: settings as text; the numbers of runs are counted in the tables of runs. Part c lists the versions behind the codes V1 to V5"""
     count = lambda name, test: sum(map(test, table(name)))
     networks = [r for r in table("human_labels/runs/networks.csv") if r["network"] == "last"]
     first, images = "predecessor/q1_suite/q1_raw.csv", lambda r: r["name"].startswith("fashion")
@@ -111,8 +112,22 @@ def experiments():
             "18-task comparison, second run": (lines("locked/confirmatory_raw.csv"),), "Fashion-MNIST, first run": (count(first, images),), "Fashion-MNIST, second run": (lines("cnn/architecture_raw.csv"),),
             "First six-task study": (lines("predecessor/raw_runs.csv"),), "Streams": (lines("predecessor/streaming/streaming_raw.csv"),), "Rate by strength grid": (lines("rate_strength_grid/main_raw.csv"),)}
     upper, lower = table("paper_tables/experiments_data_and_training.csv"), table("paper_tables/experiments_runs_and_software.csv")
-    return {"03a": [list(upper[0])] + [list(r.values()) for r in upper],
-            "03b": [list(lower[0])] + [[r["experiment"], r["seeds"], "+".join("{:,}".format(n) for n in runs[r["experiment"]]), r["python"], r["pytorch"], r["numpy"]] for r in lower]}
+    versions, used = [], {}
+    for r in lower:                                                           # codes in the order of the table
+        used[r["experiment"]] = (r["python"], r["pytorch"], r["numpy"])
+        if r["numpy"] != "not recorded" and used[r["experiment"]] not in versions:
+            versions.append(used[r["experiment"]])
+    used["Fashion-MNIST, second run"] = used["18-task comparison, second run"]      # its version of NumPy was not recorded
+    code, total = (lambda e: "V%d" % (versions.index(used[e]) + 1)), (lambda e: "+".join("{:,}".format(n) for n in runs[e]))
+    second = [["experiment", "seeds", "runs", "software"]]
+    for r in lower:
+        e = r["experiment"]
+        if not e.endswith(", second run"):
+            both = [e, e.replace(", first run", ", second run")] if e.endswith(", first run") else [e]
+            second.append([e.replace(", first run", ", both runs"), r["seeds"], "; ".join(map(total, both)), "; ".join(map(code, both))])
+    third_part = [["software", "python", "pytorch", "numpy"]] + [["V%d" % i, *v] for i, v in enumerate(versions, 1)]
+    third_part[-1][-1] += " (not recorded for Fashion-MNIST)"
+    return {"03a": [list(upper[0])] + [list(r.values()) for r in upper], "03b": second, "03c": third_part}
 
 
 def interaction():
@@ -375,7 +390,7 @@ def eighteen_tasks():
     return {"E2": out}
 
 
-# ------------------------------------------------------------------------------------------------ supplementary file: a number and the place where it stands
+# ------------------------------------------------------------------------------------------------ S and R tables: a number and the place where it stands
 def walk(name, path):
     x = result(name)
     for k in path:

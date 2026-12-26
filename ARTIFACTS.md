@@ -2,7 +2,7 @@
 
 `results.json` is `results/main_experiment/results.json`; the words after it are its keys, and `secondary.S2` stands for the key that begins with S2. `results/main_experiment/results.md` holds the same numbers as text. The result files of the locked analyses say "published" where the paper says "preset", and "matched" for the amount-matched constants. [results/main_experiment/COLUMNS.md](results/main_experiment/COLUMNS.md), [results/human_labels/README.md](results/human_labels/README.md), and [results/repeats/COLUMNS.md](results/repeats/COLUMNS.md) explain the names.
 
-`python scripts/make_tables.py` writes every table below again, and [results/paper_tables/printed](results/paper_tables/README.md) holds its output: the numbers with the digits of the paper, for example `table_04a.csv` for the first part of Table 4 and `table_S13.csv` for Table S13.
+`python scripts/make_tables.py` writes every table below again, and [results/paper_tables/printed](results/paper_tables/README.md) holds its output: the numbers with the digits of the paper, for example `table_04a.csv` for the first part of Table 4 and `table_R08.csv` for Table R8. The labels S1 to S22 in the plan, the programs, and the result files name the planned secondary analyses; they are not numbers of tables.
 
 ## Paper
 
@@ -36,52 +36,62 @@ Numbers in the text on single subjects: counts of networks, trainings, and candi
 
 ## Supplementary file
 
-File names without a folder are in `results/paper_tables/`. `results/paper_tables/supplement_numbers.csv` names the place of every single number.
+File names without a folder are in `results/paper_tables/`. `results/paper_tables/supplement_numbers.csv` names the place of every single number of the S and R tables.
 
 | Number | Table | File |
 |---|---|---|
-| S1 | Planned secondary analyses and the place of their results | the list of the planned analyses, no result |
-| S2 | Main contrasts of single data sets, in points | `results.json`: `per_set_contrasts`, `main` |
-| S3 | Main and further tests with balanced accuracy and with the calibration error | `results.json`: `repetitions` (S7a, S7b) |
-| S4 | Main and further tests without groups of data sets, accuracy in points | `results.json`: `repetitions` (S9a, S9c, main tests) |
-| S5 | Main tests with each data set left out once | `results.json`: `repetitions` (S9b) |
-| S6 | Main and further tests with other kinds of label noise, accuracy in points | `results.json`: `repetitions` (S10a, S10b, S10c) |
-| S7 | The same tests without the data sets with a one-class network, accuracy in points | `results.json`: `repetitions` (S10a, S10b, S10c) |
-| S8 | Preset settings against the common target with a lower learning rate and a wider network, accuracy in points | `results.json`: `repetitions` (S8) |
-| S9 | Interaction of every pair of a controller and a published rule, in points | `results.json`: `secondary` (S1) |
-| S10 | Change of the two groups of rules, accuracy in points | `results.json`: `secondary` (S2) |
-| S11 | Cost of the common target and range of the rules, accuracy in points | `results.json`: `secondary` (S3, S5) |
-| S12 | Exact replays of rules A and B, and the signed error of the target | `results.json`: `exact_match`, `secondary` (S20) |
-| S13 | Delivered decay as the equivalent constant, median and range over 252 runs | `results.json`: `decay` |
-| S14 | Hits of the common target, in percent, and largest deviation from it, in percent | `results.json`: `closeness`, `closeness_other_settings` |
-| S15 | Runs far from the target, ends of the tuning, and number of trials | `results.json`: `closeness`, `closeness_other_settings` |
-| S16 | Runs of the second and third seed with the strength that was tuned for the first seed | `results.json`: `closeness` |
-| S17 | Parts of the contrast between cross-entropy and GCE | `results.json`: `secondary` (S6) |
-| S18 | Share of the wrong labels that the networks learned, in percent | `results.json`: `secondary` (S6) |
-| S19 | Calibration error of every rule with cross-entropy (CE) and with GCE | `results.json`: `secondary` (S6) |
-| S20 | Reference methods, the release condition of rule B, and CPR | `results.json`: `secondary` (S12, S13, S15) |
-| S21 | Reference R and averaged weights, accuracy in points | `results.json`: `secondary` (S17) |
-| S22 | Calibration error of the compared networks after clean and after noisy training | `results.json`: `secondary` (S12, S17) |
-| S23 | Searches of one setting and the joint search without zero decay, in points | `results.json`: `other_paths`, `secondary` (S16) |
-| S24 | Accuracy of A and B minus that of the published rules by rate of symmetric noise, in points | `results.json`: `noise_rates` |
-| S25 | Accuracy of every rule by path and rate of symmetric noise, in percent | `results.json`: `noise_rates` |
-| S26 | Predicted classes of the six tuned rules for all cells and for the thirds with the shortest and the longest training | `second_analysis/results/second_reading.json` |
-| S27 | Further outcomes and the fit of the training labels, means over 28 data sets | `results/main_experiment/data_set_values.csv` |
-| S28 | Choices of the four searches, counted over 84 selections per rule | `results.json`: `selection` |
-| S29 | Usable candidates of the searches and the largest decay that a usable candidate delivered | `results.json`: `selection` |
-| S30 | Winners of the joint search that a stricter condition would have lost, counted over 84 searches per rule | `results.json`: `selection` |
-| S31 | Trainings, decay factors, and label noise of the evaluation runs | `results.json`: `runs` |
-| S32 | Decay of each tensor divided by the total decay of the run, median over the runs | `second_analysis/results/second_reading.json` |
-| S33 | Accuracy by data set in the equal-budget factorial, in percent | `equal_budget_factorial_by_data_set.csv`; per run: `results/factorial/main_raw.csv` |
-| S34 | Calibration error by data set in the equal-budget factorial | `equal_budget_factorial_by_data_set.csv`; per run: `results/factorial/main_raw.csv` |
-| S35 | Accuracy and calibration error by data set after the validation search | `validation_search_by_data_set.csv`; per run: `results/tuning/all_trials.csv` |
-| S36 | Archived and repeated comparisons of the factorial and the validation search, in points | `results/repeats/results.json` |
-| S37 | Accuracy on Fashion-MNIST and on the three data streams, in percent | `results/cnn/architecture_raw.csv`; `results/predecessor/streaming/streaming_raw.csv`; `results/repeats/results.json` |
-| S38 | Accuracy on the 18 tasks in the second run of the 18-task comparison, in percent | `results/locked/confirmatory_raw.csv`; `results/repeats/results.json`; `results/locked/primary_comparisons.csv`, `results/predecessor/stats_audit.json` |
-| S39 | Results of the first six-task study for constants, rule A, and five other methods | `results/predecessor/raw_runs.csv`; `results/repeats/results.json` (`small_task`); `results/locked/primary_comparisons.csv`, `results/predecessor/stats_audit.json` |
-| S40 | Data sets left after each step of the selection | `screening_of_the_data_sets.csv` |
-| S41 | Accuracy, calibration error, fitted wrong labels, and decay in the experiment with human labels | `results/human_labels/*/results.json` |
-| S42 | Correctly predicted held-out images in the searches, judged by their given labels | `results/human_labels/*/results.json` |
+| Table S1 | Planned secondary analyses and the place of their results | the list of the planned analyses, no result |
+| Table S2 | Main and further tests with balanced accuracy and with the calibration error | `results.json`: `repetitions` (S7a, S7b) |
+| Table S3 | Main and further tests without groups of data sets, accuracy in points | `results.json`: `repetitions` (S9a, main tests) |
+| Table S4 | Main and further tests with other kinds of label noise, accuracy in points | `results.json`: `repetitions` (S10a, S10b, S10c) |
+| Table S5 | Preset settings against the common target with a lower learning rate and a wider network, accuracy in points | `results.json`: `repetitions` (S8) |
+| Table S6 | Interaction of every pair of a controller and a published rule, in points | `results.json`: `secondary` (S1) |
+| Table S7 | Cost of the common target and range of the rules, accuracy in points | `results.json`: `secondary` (S3, S5) |
+| Table S8 | Rule B with the release condition against rule B, and rules A and B against CPR | `results.json`: `secondary` (S13, S15) |
+| Table S9 | Accuracy by data set in the equal-budget factorial, in percent | `equal_budget_factorial_by_data_set.csv`; per run: `results/factorial/main_raw.csv` |
+| Table S10 | Calibration error by data set in the equal-budget factorial | `equal_budget_factorial_by_data_set.csv`; per run: `results/factorial/main_raw.csv` |
+| Table S11 | Accuracy and calibration error by data set after the validation search | `validation_search_by_data_set.csv`; per run: `results/tuning/all_trials.csv` |
+| Table S12 | Archived and repeated comparisons of the factorial and the validation search, in points | `results/repeats/results.json` |
+| Table S13 | Accuracy on Fashion-MNIST and on the three data streams, in percent | `results/cnn/architecture_raw.csv`; `results/predecessor/streaming/streaming_raw.csv`; `results/repeats/results.json` |
+| Table S14 | Accuracy on the 18 tasks in the second run of the 18-task comparison, in percent | `results/locked/confirmatory_raw.csv`; `results/repeats/results.json`; `results/locked/primary_comparisons.csv`, `results/predecessor/stats_audit.json` |
+| Table S15 | Results of the first six-task study for constants, rule A, and five other methods | `results/predecessor/raw_runs.csv`; `results/repeats/results.json` (`small_task`); `results/locked/primary_comparisons.csv`, `results/predecessor/stats_audit.json` |
+| Table S16 | Data sets left after each step of the selection | `screening_of_the_data_sets.csv` |
+| Table S17 | Correctly predicted held-out images in the searches, judged by their given labels | `results/human_labels/*/results.json` |
+| Table S18 | Accuracy, calibration error, fitted wrong labels, and decay in the experiment with human labels | `results/human_labels/*/results.json` |
+
+## Additional tables
+
+These tables are in [results/paper_tables/additional_tables.md](results/paper_tables/additional_tables.md). They show the planned secondary analyses that the supplementary file leaves out.
+
+| Number | Table | File |
+|---|---|---|
+| Table R1 | Main contrasts of single data sets, in points | `results.json`: `per_set_contrasts`, `main` |
+| Table R2 | Main and further tests without one of the two census sets, accuracy in points | `results.json`: `repetitions` (S9c) |
+| Table R3 | Main tests with each data set left out once | `results.json`: `repetitions` (S9b) |
+| Table R4 | Main and further tests with other label noise, without the data sets with a one-class network, accuracy in points | `results.json`: `repetitions` (S10a, S10b, S10c) |
+| Table R5 | The four contrasts behind the test of less than half left in the repetitions of the supplementary material | `results.json`: `repetitions` (S7a, S7b, S9a, S10a, S10b, S10c, main tests) |
+| Table R6 | Change of the two groups of rules, accuracy in points | `results.json`: `secondary` (S2) |
+| Table R7 | Exact replays of rules A and B, and the signed error of the target | `results.json`: `exact_match`, `secondary` (S20) |
+| Table R8 | Delivered decay as the equivalent constant, median and range over 252 runs | `results.json`: `decay` |
+| Table R9 | Hits of the common target, in percent, and largest deviation from it, in percent | `results.json`: `closeness`, `closeness_other_settings` |
+| Table R10 | Runs far from the target, ends of the tuning, and number of trials | `results.json`: `closeness`, `closeness_other_settings` |
+| Table R11 | Runs of the second and third seed with the strength that was tuned for the first seed | `results.json`: `closeness` |
+| Table R12 | Parts of the contrast between cross-entropy and GCE | `results.json`: `secondary` (S6) |
+| Table R13 | Share of the wrong labels that the networks learned, in percent | `results.json`: `secondary` (S6) |
+| Table R14 | Calibration error of every rule with cross-entropy (CE) and with GCE | `results.json`: `secondary` (S6) |
+| Table R15 | Generalized cross-entropy and early stopping minus the jointly searched constant, accuracy in points | `results.json`: `secondary` (S12) |
+| Table R16 | Reference R and averaged weights, accuracy in points | `results.json`: `secondary` (S17) |
+| Table R17 | Calibration error of the compared networks after clean and after noisy training | `results.json`: `secondary` (S12, S17) |
+| Table R18 | Searches of one setting and the joint search without zero decay, in points | `results.json`: `other_paths`, `secondary` (S16) |
+| Table R19 | Accuracy of A and B minus that of the published rules by rate of symmetric noise, in points | `results.json`: `noise_rates` |
+| Table R20 | Accuracy of every rule by path and rate of symmetric noise, in percent | `results.json`: `noise_rates` |
+| Table R21 | Predicted classes of the six tuned rules for all cells and for the thirds with the shortest and the longest training | `second_analysis/results/second_reading.json` |
+| Table R22 | Further outcomes and the fit of the training labels, means over 28 data sets | `results/main_experiment/data_set_values.csv` |
+| Table R23 | Choices of the four searches, counted over 84 selections per rule | `results.json`: `selection` |
+| Table R24 | Usable candidates of the searches and the largest decay that a usable candidate delivered | `results.json`: `selection` |
+| Table R25 | Winners of the joint search that a stricter condition would have lost, counted over 84 searches per rule | `results.json`: `selection` |
+| Table R26 | Trainings, decay factors, and label noise of the evaluation runs | `results.json`: `runs` |
+| Table R27 | Decay of each tensor divided by the total decay of the run, median over the runs | `second_analysis/results/second_reading.json` |
 
 The transition matrices of the class-dependent noise are in `results.json`, `class_dependent_noise`, and the main contrasts of every data set in `per_set_contrasts`.
 

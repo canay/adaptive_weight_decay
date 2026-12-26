@@ -1,0 +1,109 @@
+row,column,value
+"Which group moves, Holm over 18, A and B minus the published rules, preset settings, clean",mean,-0.82
+"Which group moves, Holm over 18, A and B minus the published rules, preset settings, clean",95% interval,"[-1.68, -0.10]"
+"Which group moves, Holm over 18, A and B minus the published rules, preset settings, clean",positive,9/28
+"Which group moves, Holm over 18, A and B minus the published rules, preset settings, clean",raw p,0.040
+"Which group moves, Holm over 18, A and B minus the published rules, preset settings, clean",Holm p,0.319
+"Which group moves, Holm over 18, A and B minus the published rules, preset settings, clean",result,not shown
+"Which group moves, Holm over 18, A and B minus the published rules, preset settings, noisy",mean,0.81
+"Which group moves, Holm over 18, A and B minus the published rules, preset settings, noisy",95% interval,"[-0.05, 1.86]"
+"Which group moves, Holm over 18, A and B minus the published rules, preset settings, noisy",positive,16/28
+"Which group moves, Holm over 18, A and B minus the published rules, preset settings, noisy",raw p,0.118
+"Which group moves, Holm over 18, A and B minus the published rules, preset settings, noisy",Holm p,0.710
+"Which group moves, Holm over 18, A and B minus the published rules, preset settings, noisy",result,not shown
+"Which group moves, Holm over 18, A and B minus the published rules, joint search, clean",mean,-0.07
+"Which group moves, Holm over 18, A and B minus the published rules, joint search, clean",95% interval,"[-0.27, 0.07]"
+"Which group moves, Holm over 18, A and B minus the published rules, joint search, clean",positive,15/28
+"Which group moves, Holm over 18, A and B minus the published rules, joint search, clean",raw p,0.726
+"Which group moves, Holm over 18, A and B minus the published rules, joint search, clean",Holm p,1.000
+"Which group moves, Holm over 18, A and B minus the published rules, joint search, clean",result,not shown
+"Which group moves, Holm over 18, A and B minus the published rules, joint search, noisy",mean,0.10
+"Which group moves, Holm over 18, A and B minus the published rules, joint search, noisy",95% interval,"[-0.15, 0.36]"
+"Which group moves, Holm over 18, A and B minus the published rules, joint search, noisy",positive,18/28
+"Which group moves, Holm over 18, A and B minus the published rules, joint search, noisy",raw p,0.439
+"Which group moves, Holm over 18, A and B minus the published rules, joint search, noisy",Holm p,1.000
+"Which group moves, Holm over 18, A and B minus the published rules, joint search, noisy",result,not shown
+"Which group moves, Holm over 18, A and B minus the published rules, target, clean",mean,-0.45
+"Which group moves, Holm over 18, A and B minus the published rules, target, clean",95% interval,"[-0.73, -0.22]"
+"Which group moves, Holm over 18, A and B minus the published rules, target, clean",positive,7/28
+"Which group moves, Holm over 18, A and B minus the published rules, target, clean",raw p,5.0e-5
+"Which group moves, Holm over 18, A and B minus the published rules, target, clean",Holm p,0.00085
+"Which group moves, Holm over 18, A and B minus the published rules, target, clean",result,shown
+"Which group moves, Holm over 18, A and B minus the published rules, target, noisy",mean,-0.53
+"Which group moves, Holm over 18, A and B minus the published rules, target, noisy",95% interval,"[-1.03, -0.06]"
+"Which group moves, Holm over 18, A and B minus the published rules, target, noisy",positive,7/28
+"Which group moves, Holm over 18, A and B minus the published rules, target, noisy",raw p,0.042
+"Which group moves, Holm over 18, A and B minus the published rules, target, noisy",Holm p,0.319
+"Which group moves, Holm over 18, A and B minus the published rules, target, noisy",result,not shown
+"Which group moves, Holm over 18, Published rules, joint search minus preset, clean",mean,0.41
+"Which group moves, Holm over 18, Published rules, joint search minus preset, clean",95% interval,"[0.07, 0.85]"
+"Which group moves, Holm over 18, Published rules, joint search minus preset, clean",positive,19/28
+"Which group moves, Holm over 18, Published rules, joint search minus preset, clean",raw p,0.030
+"Which group moves, Holm over 18, Published rules, joint search minus preset, clean",Holm p,0.301
+"Which group moves, Holm over 18, Published rules, joint search minus preset, clean",result,not shown
+"Which group moves, Holm over 18, Published rules, joint search minus preset, noisy",mean,1.77
+"Which group moves, Holm over 18, Published rules, joint search minus preset, noisy",95% interval,"[0.83, 2.92]"
+"Which group moves, Holm over 18, Published rules, joint search minus preset, noisy",positive,24/28
+"Which group moves, Holm over 18, Published rules, joint search minus preset, noisy",raw p,7.0e-6
+"Which group moves, Holm over 18, Published rules, joint search minus preset, noisy",Holm p,0.00013
+"Which group moves, Holm over 18, Published rules, joint search minus preset, noisy",result,shown
+"Which group moves, Holm over 18, Published rules, target minus preset, clean",mean,-0.83
+"Which group moves, Holm over 18, Published rules, target minus preset, clean",95% interval,"[-1.45, -0.23]"
+"Which group moves, Holm over 18, Published rules, target minus preset, clean",positive,8/28
+"Which group moves, Holm over 18, Published rules, target minus preset, clean",raw p,0.012
+"Which group moves, Holm over 18, Published rules, target minus preset, clean",Holm p,0.140
+"Which group moves, Holm over 18, Published rules, target minus preset, clean",result,not shown
+"Which group moves, Holm over 18, Published rules, target minus preset, noisy",mean,0.08
+"Which group moves, Holm over 18, Published rules, target minus preset, noisy",95% interval,"[-0.79, 1.00]"
+"Which group moves, Holm over 18, Published rules, target minus preset, noisy",positive,14/28
+"Which group moves, Holm over 18, Published rules, target minus preset, noisy",raw p,0.867
+"Which group moves, Holm over 18, Published rules, target minus preset, noisy",Holm p,1.000
+"Which group moves, Holm over 18, Published rules, target minus preset, noisy",result,not shown
+"Which group moves, Holm over 18, A and B, joint search minus preset, clean",mean,1.17
+"Which group moves, Holm over 18, A and B, joint search minus preset, clean",95% interval,"[0.38, 2.13]"
+"Which group moves, Holm over 18, A and B, joint search minus preset, clean",positive,23/28
+"Which group moves, Holm over 18, A and B, joint search minus preset, clean",raw p,0.005
+"Which group moves, Holm over 18, A and B, joint search minus preset, clean",Holm p,0.069
+"Which group moves, Holm over 18, A and B, joint search minus preset, clean",result,not shown
+"Which group moves, Holm over 18, A and B, joint search minus preset, noisy",mean,1.07
+"Which group moves, Holm over 18, A and B, joint search minus preset, noisy",95% interval,"[0.53, 1.64]"
+"Which group moves, Holm over 18, A and B, joint search minus preset, noisy",positive,23/28
+"Which group moves, Holm over 18, A and B, joint search minus preset, noisy",raw p,0.00054
+"Which group moves, Holm over 18, A and B, joint search minus preset, noisy",Holm p,0.009
+"Which group moves, Holm over 18, A and B, joint search minus preset, noisy",result,shown
+"Which group moves, Holm over 18, A and B, target minus preset, clean",mean,-0.46
+"Which group moves, Holm over 18, A and B, target minus preset, clean",95% interval,"[-0.99, 0.10]"
+"Which group moves, Holm over 18, A and B, target minus preset, clean",positive,8/28
+"Which group moves, Holm over 18, A and B, target minus preset, clean",raw p,0.120
+"Which group moves, Holm over 18, A and B, target minus preset, clean",Holm p,0.710
+"Which group moves, Holm over 18, A and B, target minus preset, clean",result,not shown
+"Which group moves, Holm over 18, A and B, target minus preset, noisy",mean,-1.26
+"Which group moves, Holm over 18, A and B, target minus preset, noisy",95% interval,"[-1.99, -0.55]"
+"Which group moves, Holm over 18, A and B, target minus preset, noisy",positive,5/28
+"Which group moves, Holm over 18, A and B, target minus preset, noisy",raw p,0.002
+"Which group moves, Holm over 18, A and B, target minus preset, noisy",Holm p,0.029
+"Which group moves, Holm over 18, A and B, target minus preset, noisy",result,shown
+"Which group moves, Holm over 18, Interaction, only the published rules after joint search",mean,0.28
+"Which group moves, Holm over 18, Interaction, only the published rules after joint search",95% interval,"[-0.44, 1.13]"
+"Which group moves, Holm over 18, Interaction, only the published rules after joint search",positive,17/28
+"Which group moves, Holm over 18, Interaction, only the published rules after joint search",raw p,0.558
+"Which group moves, Holm over 18, Interaction, only the published rules after joint search",Holm p,1.000
+"Which group moves, Holm over 18, Interaction, only the published rules after joint search",result,not shown
+"Which group moves, Holm over 18, Interaction, only A and B after joint search",mean,1.53
+"Which group moves, Holm over 18, Interaction, only A and B after joint search",95% interval,"[0.54, 2.74]"
+"Which group moves, Holm over 18, Interaction, only A and B after joint search",positive,22/28
+"Which group moves, Holm over 18, Interaction, only A and B after joint search",raw p,0.003
+"Which group moves, Holm over 18, Interaction, only A and B after joint search",Holm p,0.045
+"Which group moves, Holm over 18, Interaction, only A and B after joint search",result,shown
+"Which group moves, Holm over 18, Interaction, only the published rules at the target",mean,0.72
+"Which group moves, Holm over 18, Interaction, only the published rules at the target",95% interval,"[0.15, 1.38]"
+"Which group moves, Holm over 18, Interaction, only the published rules at the target",positive,21/28
+"Which group moves, Holm over 18, Interaction, only the published rules at the target",raw p,0.027
+"Which group moves, Holm over 18, Interaction, only the published rules at the target",Holm p,0.296
+"Which group moves, Holm over 18, Interaction, only the published rules at the target",result,not shown
+"Which group moves, Holm over 18, Interaction, only A and B at the target",mean,0.83
+"Which group moves, Holm over 18, Interaction, only A and B at the target",95% interval,"[0.13, 1.60]"
+"Which group moves, Holm over 18, Interaction, only A and B at the target",positive,19/28
+"Which group moves, Holm over 18, Interaction, only A and B at the target",raw p,0.033
+"Which group moves, Holm over 18, Interaction, only A and B at the target",Holm p,0.301
+"Which group moves, Holm over 18, Interaction, only A and B at the target",result,not shown

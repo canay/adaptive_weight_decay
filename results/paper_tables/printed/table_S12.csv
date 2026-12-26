@@ -1,53 +1,118 @@
 row,column,value
-"Exact replays at target level 1, accuracy in points, Interaction with the exact replays",mean,0.05
-"Exact replays at target level 1, accuracy in points, Interaction with the exact replays",95% interval,"[-0.13, 0.24]"
-"Exact replays at target level 1, accuracy in points, Interaction with the exact replays",positive,12/28
-"Exact replays at target level 1, accuracy in points, Interaction with the exact replays",raw p,0.629
-"Exact replays at target level 1, accuracy in points, minus the interaction of the tuned runs",mean,-0.02
-"Exact replays at target level 1, accuracy in points, minus the interaction of the tuned runs",95% interval,"[-0.08, 0.05]"
-"Exact replays at target level 1, accuracy in points, minus the interaction of the tuned runs",positive,15/28
-"Exact replays at target level 1, accuracy in points, minus the interaction of the tuned runs",raw p,0.624
-"Exact replays at target level 1, accuracy in points, minus the interaction of the tuned runs",result,not shown
-"Exact replays at target level 1, accuracy in points, preset interaction minus this",mean,1.59
-"Exact replays at target level 1, accuracy in points, preset interaction minus this",95% interval,"[0.92, 2.37]"
-"Exact replays at target level 1, accuracy in points, preset interaction minus this",positive,23/28
-"Exact replays at target level 1, accuracy in points, preset interaction minus this",raw p,3.5e-6
-"Exact replays at target level 1, accuracy in points, half of the preset interaction minus this",mean,0.77
-"Exact replays at target level 1, accuracy in points, half of the preset interaction minus this",95% interval,"[0.48, 1.11]"
-"Exact replays at target level 1, accuracy in points, half of the preset interaction minus this",positive,23/28
-"Exact replays at target level 1, accuracy in points, half of the preset interaction minus this",raw p,2.6e-6
-"Exact replays at target level 1, accuracy in points, half of the preset interaction plus this",mean,0.87
-"Exact replays at target level 1, accuracy in points, half of the preset interaction plus this",95% interval,"[0.34, 1.49]"
-"Exact replays at target level 1, accuracy in points, half of the preset interaction plus this",positive,19/28
-"Exact replays at target level 1, accuracy in points, half of the preset interaction plus this",raw p,0.001
-"Exact replays at target level 3, accuracy in points, Interaction with the exact replays",mean,-0.31
-"Exact replays at target level 3, accuracy in points, Interaction with the exact replays",95% interval,"[-0.87, 0.18]"
-"Exact replays at target level 3, accuracy in points, Interaction with the exact replays",positive,10/28
-"Exact replays at target level 3, accuracy in points, Interaction with the exact replays",raw p,0.306
-"Exact replays at target level 3, accuracy in points, minus the interaction of the tuned runs",mean,-0.09
-"Exact replays at target level 3, accuracy in points, minus the interaction of the tuned runs",95% interval,"[-0.29, 0.04]"
-"Exact replays at target level 3, accuracy in points, minus the interaction of the tuned runs",positive,13/28
-"Exact replays at target level 3, accuracy in points, minus the interaction of the tuned runs",raw p,0.560
-"Exact replays at target level 3, accuracy in points, minus the interaction of the tuned runs",result,not shown
-"Exact replays at target level 3, accuracy in points, preset interaction minus this",mean,1.94
-"Exact replays at target level 3, accuracy in points, preset interaction minus this",95% interval,"[1.23, 2.76]"
-"Exact replays at target level 3, accuracy in points, preset interaction minus this",positive,25/28
-"Exact replays at target level 3, accuracy in points, preset interaction minus this",raw p,6.6e-7
-"Exact replays at target level 3, accuracy in points, half of the preset interaction minus this",mean,1.12
-"Exact replays at target level 3, accuracy in points, half of the preset interaction minus this",95% interval,"[0.68, 1.67]"
-"Exact replays at target level 3, accuracy in points, half of the preset interaction minus this",positive,25/28
-"Exact replays at target level 3, accuracy in points, half of the preset interaction minus this",raw p,1.4e-6
-"Exact replays at target level 3, accuracy in points, half of the preset interaction plus this",mean,0.51
-"Exact replays at target level 3, accuracy in points, half of the preset interaction plus this",95% interval,"[-0.28, 1.36]"
-"Exact replays at target level 3, accuracy in points, half of the preset interaction plus this",positive,18/28
-"Exact replays at target level 3, accuracy in points, half of the preset interaction plus this",raw p,0.247
-"Signed deviation from the target in percent, A and B minus the published rules, noisy minus clean, Target level 1",mean,-0.27
-"Signed deviation from the target in percent, A and B minus the published rules, noisy minus clean, Target level 1",95% interval,"[-0.82, 0.30]"
-"Signed deviation from the target in percent, A and B minus the published rules, noisy minus clean, Target level 1",positive,12/28
-"Signed deviation from the target in percent, A and B minus the published rules, noisy minus clean, Target level 1",raw p,0.363
-"Signed deviation from the target in percent, A and B minus the published rules, noisy minus clean, Target level 1",result,not shown
-"Signed deviation from the target in percent, A and B minus the published rules, noisy minus clean, Target level 3",mean,-0.41
-"Signed deviation from the target in percent, A and B minus the published rules, noisy minus clean, Target level 3",95% interval,"[-1.06, 0.21]"
-"Signed deviation from the target in percent, A and B minus the published rules, noisy minus clean, Target level 3",positive,11/28
-"Signed deviation from the target in percent, A and B minus the published rules, noisy minus clean, Target level 3",raw p,0.226
-"Signed deviation from the target in percent, A and B minus the published rules, noisy minus clean, Target level 3",result,not shown
+"Factorial, interaction, Holm over 8, Mean of the eight pairs","archive, mean",4.06
+"Factorial, interaction, Holm over 8, Mean of the eight pairs","repeat, mean",4.05
+"Factorial, interaction, Holm over 8, A against AdaDecay","archive, mean",0.88
+"Factorial, interaction, Holm over 8, A against AdaDecay","archive, Holm p",0.344
+"Factorial, interaction, Holm over 8, A against AdaDecay","repeat, mean",0.80
+"Factorial, interaction, Holm over 8, A against AdaDecay","repeat, Holm p",0.387
+"Factorial, interaction, Holm over 8, A against AWD","archive, mean",4.45
+"Factorial, interaction, Holm over 8, A against AWD","archive, Holm p",0.031
+"Factorial, interaction, Holm over 8, A against AWD","repeat, mean",4.45
+"Factorial, interaction, Holm over 8, A against AWD","repeat, Holm p",0.031
+"Factorial, interaction, Holm over 8, A against SWD","archive, mean",3.90
+"Factorial, interaction, Holm over 8, A against SWD","archive, Holm p",0.031
+"Factorial, interaction, Holm over 8, A against SWD","repeat, mean",3.84
+"Factorial, interaction, Holm over 8, A against SWD","repeat, Holm p",0.031
+"Factorial, interaction, Holm over 8, A against CWD","archive, mean",3.08
+"Factorial, interaction, Holm over 8, A against CWD","archive, Holm p",0.031
+"Factorial, interaction, Holm over 8, A against CWD","repeat, mean",3.01
+"Factorial, interaction, Holm over 8, A against CWD","repeat, Holm p",0.031
+"Factorial, interaction, Holm over 8, B against AdaDecay","archive, mean",2.84
+"Factorial, interaction, Holm over 8, B against AdaDecay","archive, Holm p",0.031
+"Factorial, interaction, Holm over 8, B against AdaDecay","repeat, mean",2.85
+"Factorial, interaction, Holm over 8, B against AdaDecay","repeat, Holm p",0.031
+"Factorial, interaction, Holm over 8, B against AWD","archive, mean",6.41
+"Factorial, interaction, Holm over 8, B against AWD","archive, Holm p",0.031
+"Factorial, interaction, Holm over 8, B against AWD","repeat, mean",6.50
+"Factorial, interaction, Holm over 8, B against AWD","repeat, Holm p",0.031
+"Factorial, interaction, Holm over 8, B against SWD","archive, mean",5.87
+"Factorial, interaction, Holm over 8, B against SWD","archive, Holm p",0.031
+"Factorial, interaction, Holm over 8, B against SWD","repeat, mean",5.89
+"Factorial, interaction, Holm over 8, B against SWD","repeat, Holm p",0.031
+"Factorial, interaction, Holm over 8, B against CWD","archive, mean",5.04
+"Factorial, interaction, Holm over 8, B against CWD","archive, Holm p",0.031
+"Factorial, interaction, Holm over 8, B against CWD","repeat, mean",5.06
+"Factorial, interaction, Holm over 8, B against CWD","repeat, Holm p",0.031
+"Factorial, rule with feedback minus the path of another seed, Holm over 2, Rule A","archive, mean",0.03
+"Factorial, rule with feedback minus the path of another seed, Holm over 2, Rule A","archive, Holm p",0.930
+"Factorial, rule with feedback minus the path of another seed, Holm over 2, Rule A","repeat, mean",-0.02
+"Factorial, rule with feedback minus the path of another seed, Holm over 2, Rule A","repeat, Holm p",0.563
+"Factorial, rule with feedback minus the path of another seed, Holm over 2, Rule B","archive, mean",-0.02
+"Factorial, rule with feedback minus the path of another seed, Holm over 2, Rule B","archive, Holm p",0.930
+"Factorial, rule with feedback minus the path of another seed, Holm over 2, Rule B","repeat, mean",0.00
+"Factorial, rule with feedback minus the path of another seed, Holm over 2, Rule B","repeat, Holm p",0.922
+"Validation search, interaction, Holm over 12, Mean of the first eight pairs","archive, mean",-0.16
+"Validation search, interaction, Holm over 12, Mean of the first eight pairs","repeat, mean",-0.23
+"Validation search, interaction, Holm over 12, Mean of the first eight pairs","repeat with new choices, mean",-0.02
+"Validation search, interaction, Holm over 12, A against AdaDecay","archive, mean",-0.76
+"Validation search, interaction, Holm over 12, A against AdaDecay","archive, Holm p",1.000
+"Validation search, interaction, Holm over 12, A against AdaDecay","repeat, mean",-0.74
+"Validation search, interaction, Holm over 12, A against AdaDecay","repeat, Holm p",1.000
+"Validation search, interaction, Holm over 12, A against AdaDecay","repeat with new choices, mean",-0.99
+"Validation search, interaction, Holm over 12, A against AdaDecay","repeat with new choices, Holm p",0.844
+"Validation search, interaction, Holm over 12, A against AWD","archive, mean",-0.11
+"Validation search, interaction, Holm over 12, A against AWD","archive, Holm p",1.000
+"Validation search, interaction, Holm over 12, A against AWD","repeat, mean",-0.13
+"Validation search, interaction, Holm over 12, A against AWD","repeat, Holm p",1.000
+"Validation search, interaction, Holm over 12, A against AWD","repeat with new choices, mean",0.37
+"Validation search, interaction, Holm over 12, A against AWD","repeat with new choices, Holm p",1.000
+"Validation search, interaction, Holm over 12, A against SWD","archive, mean",-0.44
+"Validation search, interaction, Holm over 12, A against SWD","archive, Holm p",1.000
+"Validation search, interaction, Holm over 12, A against SWD","repeat, mean",-0.50
+"Validation search, interaction, Holm over 12, A against SWD","repeat, Holm p",1.000
+"Validation search, interaction, Holm over 12, A against SWD","repeat with new choices, mean",-0.22
+"Validation search, interaction, Holm over 12, A against SWD","repeat with new choices, Holm p",1.000
+"Validation search, interaction, Holm over 12, A against CWD","archive, mean",0.07
+"Validation search, interaction, Holm over 12, A against CWD","archive, Holm p",1.000
+"Validation search, interaction, Holm over 12, A against CWD","repeat, mean",-0.02
+"Validation search, interaction, Holm over 12, A against CWD","repeat, Holm p",1.000
+"Validation search, interaction, Holm over 12, A against CWD","repeat with new choices, mean",-0.03
+"Validation search, interaction, Holm over 12, A against CWD","repeat with new choices, Holm p",1.000
+"Validation search, interaction, Holm over 12, B against AdaDecay","archive, mean",-0.46
+"Validation search, interaction, Holm over 12, B against AdaDecay","archive, Holm p",1.000
+"Validation search, interaction, Holm over 12, B against AdaDecay","repeat, mean",-0.50
+"Validation search, interaction, Holm over 12, B against AdaDecay","repeat, Holm p",1.000
+"Validation search, interaction, Holm over 12, B against AdaDecay","repeat with new choices, mean",-0.59
+"Validation search, interaction, Holm over 12, B against AdaDecay","repeat with new choices, Holm p",0.898
+"Validation search, interaction, Holm over 12, B against AWD","archive, mean",0.18
+"Validation search, interaction, Holm over 12, B against AWD","archive, Holm p",1.000
+"Validation search, interaction, Holm over 12, B against AWD","repeat, mean",0.11
+"Validation search, interaction, Holm over 12, B against AWD","repeat, Holm p",1.000
+"Validation search, interaction, Holm over 12, B against AWD","repeat with new choices, mean",0.78
+"Validation search, interaction, Holm over 12, B against AWD","repeat with new choices, Holm p",0.859
+"Validation search, interaction, Holm over 12, B against SWD","archive, mean",-0.15
+"Validation search, interaction, Holm over 12, B against SWD","archive, Holm p",1.000
+"Validation search, interaction, Holm over 12, B against SWD","repeat, mean",-0.26
+"Validation search, interaction, Holm over 12, B against SWD","repeat, Holm p",1.000
+"Validation search, interaction, Holm over 12, B against SWD","repeat with new choices, mean",0.18
+"Validation search, interaction, Holm over 12, B against SWD","repeat with new choices, Holm p",1.000
+"Validation search, interaction, Holm over 12, B against CWD","archive, mean",0.36
+"Validation search, interaction, Holm over 12, B against CWD","archive, Holm p",1.000
+"Validation search, interaction, Holm over 12, B against CWD","repeat, mean",0.23
+"Validation search, interaction, Holm over 12, B against CWD","repeat, Holm p",1.000
+"Validation search, interaction, Holm over 12, B against CWD","repeat with new choices, mean",0.37
+"Validation search, interaction, Holm over 12, B against CWD","repeat with new choices, Holm p",1.000
+"Validation search, interaction, Holm over 12, A against CPR","archive, mean",-0.19
+"Validation search, interaction, Holm over 12, A against CPR","archive, Holm p",1.000
+"Validation search, interaction, Holm over 12, A against CPR","repeat, mean",-0.19
+"Validation search, interaction, Holm over 12, A against CPR","repeat, Holm p",1.000
+"Validation search, interaction, Holm over 12, A against CPR","repeat with new choices, mean",-0.19
+"Validation search, interaction, Holm over 12, A against CPR","repeat with new choices, Holm p",1.000
+"Validation search, interaction, Holm over 12, A against the searched constant","archive, mean",-0.33
+"Validation search, interaction, Holm over 12, A against the searched constant","archive, Holm p",1.000
+"Validation search, interaction, Holm over 12, A against the searched constant","repeat, mean",-0.34
+"Validation search, interaction, Holm over 12, A against the searched constant","repeat, Holm p",1.000
+"Validation search, interaction, Holm over 12, A against the searched constant","repeat with new choices, mean",-0.41
+"Validation search, interaction, Holm over 12, A against the searched constant","repeat with new choices, Holm p",1.000
+"Validation search, interaction, Holm over 12, B against CPR","archive, mean",0.11
+"Validation search, interaction, Holm over 12, B against CPR","archive, Holm p",1.000
+"Validation search, interaction, Holm over 12, B against CPR","repeat, mean",0.05
+"Validation search, interaction, Holm over 12, B against CPR","repeat, Holm p",1.000
+"Validation search, interaction, Holm over 12, B against CPR","repeat with new choices, mean",0.21
+"Validation search, interaction, Holm over 12, B against CPR","repeat with new choices, Holm p",1.000
+"Validation search, interaction, Holm over 12, B against the searched constant","archive, mean",-0.04
+"Validation search, interaction, Holm over 12, B against the searched constant","archive, Holm p",1.000
+"Validation search, interaction, Holm over 12, B against the searched constant","repeat, mean",-0.09
+"Validation search, interaction, Holm over 12, B against the searched constant","repeat, Holm p",1.000
+"Validation search, interaction, Holm over 12, B against the searched constant","repeat with new choices, mean",-0.01
+"Validation search, interaction, Holm over 12, B against the searched constant","repeat with new choices, Holm p",1.000

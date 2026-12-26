@@ -1,62 +1,142 @@
 row,column,value
-Preset interaction,smallest,-0.71
-Preset interaction,largest,8.32
-Preset interaction,spread,9.03
-Preset interaction,above 0.5,19
-Preset interaction,below -0.5,2
-Preset interaction,sign test p,0.004
-Preset minus joint search,smallest,-0.67
-Preset minus joint search,largest,7.47
-Preset minus joint search,spread,8.14
-Preset minus joint search,above 0.5,17
-Preset minus joint search,below -0.5,3
-Preset minus joint search,sign test p,0.013
-Preset minus target level 1,smallest,-0.53
-Preset minus target level 1,largest,7.22
-Preset minus target level 1,spread,7.76
-Preset minus target level 1,above 0.5,21
-Preset minus target level 1,below -0.5,2
-Preset minus target level 1,sign test p,0.00018
-Preset minus target level 3,smallest,-0.46
-Preset minus target level 3,largest,7.86
-Preset minus target level 3,spread,8.32
-Preset minus target level 3,above 0.5,22
-Preset minus target level 3,below -0.5,0
-Preset minus target level 3,sign test p,2.7e-5
-Half of preset minus target level 1,smallest,-0.24
-Half of preset minus target level 1,largest,3.19
-Half of preset minus target level 1,spread,3.42
-Half of preset minus target level 1,above 0.5,14
-Half of preset minus target level 1,below -0.5,0
-Half of preset plus target level 1,smallest,-0.89
-Half of preset plus target level 1,largest,6.14
-Half of preset plus target level 1,spread,7.04
-Half of preset plus target level 1,above 0.5,14
-Half of preset plus target level 1,below -0.5,3
-Half of preset minus target level 3,smallest,-0.45
-Half of preset minus target level 3,largest,4.49
-Half of preset minus target level 3,spread,4.95
-Half of preset minus target level 3,above 0.5,20
-Half of preset minus target level 3,below -0.5,0
-Half of preset plus target level 3,smallest,-3.24
-Half of preset plus target level 3,largest,7.31
-Half of preset plus target level 3,spread,10.55
-Half of preset plus target level 3,above 0.5,11
-Half of preset plus target level 3,below -0.5,7
-Cross-entropy minus GCE,smallest,-0.94
-Cross-entropy minus GCE,largest,7.25
-Cross-entropy minus GCE,spread,8.20
-Cross-entropy minus GCE,above 0.5,13
-Cross-entropy minus GCE,below -0.5,1
-Cross-entropy minus GCE,sign test p,0.004
-Target level 1 minus level 3,smallest,-2.08
-Target level 1 minus level 3,largest,2.34
-Target level 1 minus level 3,spread,4.43
-Target level 1 minus level 3,above 0.5,8
-Target level 1 minus level 3,below -0.5,3
-Target level 1 minus level 3,sign test p,0.185
-Preset minus amount-matched constants,smallest,-0.43
-Preset minus amount-matched constants,largest,0.87
-Preset minus amount-matched constants,spread,1.31
-Preset minus amount-matched constants,above 0.5,7
-Preset minus amount-matched constants,below -0.5,0
+"Balanced accuracy, in points (28 data sets), Preset settings",mean,2.24
+"Balanced accuracy, in points (28 data sets), Preset settings",95% interval,"[1.04, 3.82]"
+"Balanced accuracy, in points (28 data sets), Preset settings",positive,22/28
+"Balanced accuracy, in points (28 data sets), Preset settings",raw p,2.2e-5
+"Balanced accuracy, in points (28 data sets), Preset settings",sign test p,0.004
+"Balanced accuracy, in points (28 data sets), Preset settings",result,established
+"Balanced accuracy, in points (28 data sets), Joint search",mean,0.03
+"Balanced accuracy, in points (28 data sets), Joint search",95% interval,"[-0.33, 0.32]"
+"Balanced accuracy, in points (28 data sets), Joint search",positive,17/28
+"Balanced accuracy, in points (28 data sets), Joint search",raw p,0.902
+"Balanced accuracy, in points (28 data sets), Joint search",sign test p,0.345
+"Balanced accuracy, in points (28 data sets), Target level 1",mean,0.06
+"Balanced accuracy, in points (28 data sets), Target level 1",95% interval,"[-0.21, 0.37]"
+"Balanced accuracy, in points (28 data sets), Target level 1",positive,13/28
+"Balanced accuracy, in points (28 data sets), Target level 1",raw p,0.680
+"Balanced accuracy, in points (28 data sets), Target level 1",sign test p,0.851
+"Balanced accuracy, in points (28 data sets), Target level 1",Holm p,1.000
+"Balanced accuracy, in points (28 data sets), Target level 3",mean,-0.07
+"Balanced accuracy, in points (28 data sets), Target level 3",95% interval,"[-0.52, 0.41]"
+"Balanced accuracy, in points (28 data sets), Target level 3",positive,11/28
+"Balanced accuracy, in points (28 data sets), Target level 3",raw p,0.770
+"Balanced accuracy, in points (28 data sets), Target level 3",sign test p,0.345
+"Balanced accuracy, in points (28 data sets), Target level 3",Holm p,1.000
+"Balanced accuracy, in points (28 data sets), Preset settings with GCE",mean,-0.26
+"Balanced accuracy, in points (28 data sets), Preset settings with GCE",95% interval,"[-1.38, 0.52]"
+"Balanced accuracy, in points (28 data sets), Preset settings with GCE",positive,21/28
+"Balanced accuracy, in points (28 data sets), Preset settings with GCE",raw p,0.660
+"Balanced accuracy, in points (28 data sets), Preset settings with GCE",sign test p,0.013
+"Balanced accuracy, in points (28 data sets), Amount-matched constants",mean,1.97
+"Balanced accuracy, in points (28 data sets), Amount-matched constants",95% interval,"[0.86, 3.43]"
+"Balanced accuracy, in points (28 data sets), Amount-matched constants",positive,22/28
+"Balanced accuracy, in points (28 data sets), Frozen constants, one per rule",mean,0.69
+"Balanced accuracy, in points (28 data sets), Frozen constants, one per rule",95% interval,"[0.13, 1.22]"
+"Balanced accuracy, in points (28 data sets), Frozen constants, one per rule",positive,20/28
+"Balanced accuracy, in points (28 data sets), Preset minus joint search",mean,2.21
+"Balanced accuracy, in points (28 data sets), Preset minus joint search",95% interval,"[0.94, 4.02]"
+"Balanced accuracy, in points (28 data sets), Preset minus joint search",positive,21/28
+"Balanced accuracy, in points (28 data sets), Preset minus joint search",raw p,4.0e-5
+"Balanced accuracy, in points (28 data sets), Preset minus joint search",sign test p,0.013
+"Balanced accuracy, in points (28 data sets), Preset minus joint search",Holm p,4.0e-5
+"Balanced accuracy, in points (28 data sets), Preset minus joint search",result,smaller
+"Balanced accuracy, in points (28 data sets), Preset minus target level 1",mean,2.17
+"Balanced accuracy, in points (28 data sets), Preset minus target level 1",95% interval,"[1.04, 3.79]"
+"Balanced accuracy, in points (28 data sets), Preset minus target level 1",positive,24/28
+"Balanced accuracy, in points (28 data sets), Preset minus target level 1",raw p,3.3e-6
+"Balanced accuracy, in points (28 data sets), Preset minus target level 1",sign test p,0.00018
+"Balanced accuracy, in points (28 data sets), Preset minus target level 3",mean,2.31
+"Balanced accuracy, in points (28 data sets), Preset minus target level 3",95% interval,"[1.30, 3.71]"
+"Balanced accuracy, in points (28 data sets), Preset minus target level 3",positive,25/28
+"Balanced accuracy, in points (28 data sets), Preset minus target level 3",raw p,7.5e-7
+"Balanced accuracy, in points (28 data sets), Preset minus target level 3",sign test p,2.7e-5
+"Balanced accuracy, in points (28 data sets), both target levels together",raw p,3.3e-6
+"Balanced accuracy, in points (28 data sets), both target levels together",Holm p,6.5e-6
+"Balanced accuracy, in points (28 data sets), both target levels together",result,smaller
+"Balanced accuracy, in points (28 data sets), less than half left at both levels",raw p,0.060
+"Balanced accuracy, in points (28 data sets), less than half left at both levels",Holm p,0.121
+"Balanced accuracy, in points (28 data sets), less than half left at both levels",result,not shown
+"Balanced accuracy, in points (28 data sets), Cross-entropy minus GCE",mean,2.50
+"Balanced accuracy, in points (28 data sets), Cross-entropy minus GCE",95% interval,"[0.84, 4.95]"
+"Balanced accuracy, in points (28 data sets), Cross-entropy minus GCE",positive,22/28
+"Balanced accuracy, in points (28 data sets), Cross-entropy minus GCE",raw p,5.4e-5
+"Balanced accuracy, in points (28 data sets), Cross-entropy minus GCE",sign test p,0.004
+"Balanced accuracy, in points (28 data sets), Cross-entropy minus GCE",Holm p,0.00021
+"Balanced accuracy, in points (28 data sets), Cross-entropy minus GCE",result,smaller
+"Balanced accuracy, in points (28 data sets), Target level 1 minus level 3",mean,0.14
+"Balanced accuracy, in points (28 data sets), Target level 1 minus level 3",95% interval,"[-0.21, 0.48]"
+"Balanced accuracy, in points (28 data sets), Target level 1 minus level 3",positive,17/28
+"Balanced accuracy, in points (28 data sets), Target level 1 minus level 3",raw p,0.453
+"Balanced accuracy, in points (28 data sets), Target level 1 minus level 3",sign test p,0.345
+"Balanced accuracy, in points (28 data sets), Target level 1 minus level 3",Holm p,0.453
+"Balanced accuracy, in points (28 data sets), Target level 1 minus level 3",result,not shown
+"Balanced accuracy, in points (28 data sets), Preset minus amount-matched constants",mean,0.27
+"Balanced accuracy, in points (28 data sets), Preset minus amount-matched constants",95% interval,"[0.11, 0.44]"
+"Balanced accuracy, in points (28 data sets), Preset minus amount-matched constants",positive,19/28
+"Balanced accuracy, in points (28 data sets), Preset minus amount-matched constants",raw p,0.006
+"Balanced accuracy, in points (28 data sets), Preset minus amount-matched constants",Holm p,0.018
+"Balanced accuracy, in points (28 data sets), Preset minus amount-matched constants",result,within the margin
+"Calibration error (28 data sets); Holm over three in the further tests, without an equivalence test, Preset settings",mean,0.0140
+"Calibration error (28 data sets); Holm over three in the further tests, without an equivalence test, Preset settings",95% interval,"[0.0027, 0.0279]"
+"Calibration error (28 data sets); Holm over three in the further tests, without an equivalence test, Preset settings",positive,20/28
+"Calibration error (28 data sets); Holm over three in the further tests, without an equivalence test, Preset settings",raw p,0.022
+"Calibration error (28 data sets); Holm over three in the further tests, without an equivalence test, Preset settings",sign test p,0.036
+"Calibration error (28 data sets); Holm over three in the further tests, without an equivalence test, Preset settings",result,established
+"Calibration error (28 data sets); Holm over three in the further tests, without an equivalence test, Joint search",mean,0.0014
+"Calibration error (28 data sets); Holm over three in the further tests, without an equivalence test, Joint search",95% interval,"[-0.0045, 0.0081]"
+"Calibration error (28 data sets); Holm over three in the further tests, without an equivalence test, Joint search",positive,13/28
+"Calibration error (28 data sets); Holm over three in the further tests, without an equivalence test, Joint search",raw p,0.689
+"Calibration error (28 data sets); Holm over three in the further tests, without an equivalence test, Joint search",sign test p,0.851
+"Calibration error (28 data sets); Holm over three in the further tests, without an equivalence test, Target level 1",mean,0.0033
+"Calibration error (28 data sets); Holm over three in the further tests, without an equivalence test, Target level 1",95% interval,"[-0.0001, 0.0070]"
+"Calibration error (28 data sets); Holm over three in the further tests, without an equivalence test, Target level 1",positive,17/28
+"Calibration error (28 data sets); Holm over three in the further tests, without an equivalence test, Target level 1",raw p,0.084
+"Calibration error (28 data sets); Holm over three in the further tests, without an equivalence test, Target level 1",sign test p,0.345
+"Calibration error (28 data sets); Holm over three in the further tests, without an equivalence test, Target level 1",Holm p,0.167
+"Calibration error (28 data sets); Holm over three in the further tests, without an equivalence test, Target level 3",mean,0.0024
+"Calibration error (28 data sets); Holm over three in the further tests, without an equivalence test, Target level 3",95% interval,"[-0.0054, 0.0114]"
+"Calibration error (28 data sets); Holm over three in the further tests, without an equivalence test, Target level 3",positive,16/28
+"Calibration error (28 data sets); Holm over three in the further tests, without an equivalence test, Target level 3",raw p,0.610
+"Calibration error (28 data sets); Holm over three in the further tests, without an equivalence test, Target level 3",sign test p,0.572
+"Calibration error (28 data sets); Holm over three in the further tests, without an equivalence test, Target level 3",Holm p,0.610
+"Calibration error (28 data sets); Holm over three in the further tests, without an equivalence test, Preset settings with GCE",mean,-0.0047
+"Calibration error (28 data sets); Holm over three in the further tests, without an equivalence test, Preset settings with GCE",95% interval,"[-0.0109, 0.0005]"
+"Calibration error (28 data sets); Holm over three in the further tests, without an equivalence test, Preset settings with GCE",positive,14/28
+"Calibration error (28 data sets); Holm over three in the further tests, without an equivalence test, Amount-matched constants",mean,0.0115
+"Calibration error (28 data sets); Holm over three in the further tests, without an equivalence test, Amount-matched constants",95% interval,"[0.0028, 0.0227]"
+"Calibration error (28 data sets); Holm over three in the further tests, without an equivalence test, Amount-matched constants",positive,20/28
+"Calibration error (28 data sets); Holm over three in the further tests, without an equivalence test, Frozen constants, one per rule",mean,0.0166
+"Calibration error (28 data sets); Holm over three in the further tests, without an equivalence test, Frozen constants, one per rule",95% interval,"[0.0099, 0.0232]"
+"Calibration error (28 data sets); Holm over three in the further tests, without an equivalence test, Frozen constants, one per rule",positive,23/28
+"Calibration error (28 data sets); Holm over three in the further tests, without an equivalence test, Preset minus joint search",mean,0.0126
+"Calibration error (28 data sets); Holm over three in the further tests, without an equivalence test, Preset minus joint search",95% interval,"[0.0009, 0.0261]"
+"Calibration error (28 data sets); Holm over three in the further tests, without an equivalence test, Preset minus joint search",positive,22/28
+"Calibration error (28 data sets); Holm over three in the further tests, without an equivalence test, Preset minus joint search",raw p,0.042
+"Calibration error (28 data sets); Holm over three in the further tests, without an equivalence test, Preset minus joint search",sign test p,0.004
+"Calibration error (28 data sets); Holm over three in the further tests, without an equivalence test, Preset minus joint search",Holm p,0.084
+"Calibration error (28 data sets); Holm over three in the further tests, without an equivalence test, Preset minus joint search",result,not shown
+"Calibration error (28 data sets); Holm over three in the further tests, without an equivalence test, Preset minus target level 1",mean,0.0106
+"Calibration error (28 data sets); Holm over three in the further tests, without an equivalence test, Preset minus target level 1",95% interval,"[0.0001, 0.0235]"
+"Calibration error (28 data sets); Holm over three in the further tests, without an equivalence test, Preset minus target level 1",positive,18/28
+"Calibration error (28 data sets); Holm over three in the further tests, without an equivalence test, Preset minus target level 1",raw p,0.085
+"Calibration error (28 data sets); Holm over three in the further tests, without an equivalence test, Preset minus target level 1",sign test p,0.185
+"Calibration error (28 data sets); Holm over three in the further tests, without an equivalence test, Preset minus target level 3",mean,0.0115
+"Calibration error (28 data sets); Holm over three in the further tests, without an equivalence test, Preset minus target level 3",95% interval,"[0.0023, 0.0211]"
+"Calibration error (28 data sets); Holm over three in the further tests, without an equivalence test, Preset minus target level 3",positive,18/28
+"Calibration error (28 data sets); Holm over three in the further tests, without an equivalence test, Preset minus target level 3",raw p,0.025
+"Calibration error (28 data sets); Holm over three in the further tests, without an equivalence test, Preset minus target level 3",sign test p,0.185
+"Calibration error (28 data sets); Holm over three in the further tests, without an equivalence test, both target levels together",raw p,0.085
+"Calibration error (28 data sets); Holm over three in the further tests, without an equivalence test, both target levels together",Holm p,0.085
+"Calibration error (28 data sets); Holm over three in the further tests, without an equivalence test, both target levels together",result,not shown
+"Calibration error (28 data sets); Holm over three in the further tests, without an equivalence test, less than half left at both levels",result,not tested
+"Calibration error (28 data sets); Holm over three in the further tests, without an equivalence test, Cross-entropy minus GCE",mean,0.0187
+"Calibration error (28 data sets); Holm over three in the further tests, without an equivalence test, Cross-entropy minus GCE",95% interval,"[0.0065, 0.0340]"
+"Calibration error (28 data sets); Holm over three in the further tests, without an equivalence test, Cross-entropy minus GCE",positive,18/28
+"Calibration error (28 data sets); Holm over three in the further tests, without an equivalence test, Cross-entropy minus GCE",result,not tested
+"Calibration error (28 data sets); Holm over three in the further tests, without an equivalence test, Target level 1 minus level 3",mean,0.0009
+"Calibration error (28 data sets); Holm over three in the further tests, without an equivalence test, Target level 1 minus level 3",95% interval,"[-0.0078, 0.0091]"
+"Calibration error (28 data sets); Holm over three in the further tests, without an equivalence test, Target level 1 minus level 3",positive,17/28
+"Calibration error (28 data sets); Holm over three in the further tests, without an equivalence test, Target level 1 minus level 3",result,not tested
+"Calibration error (28 data sets); Holm over three in the further tests, without an equivalence test, Preset minus amount-matched constants",mean,0.0024
+"Calibration error (28 data sets); Holm over three in the further tests, without an equivalence test, Preset minus amount-matched constants",95% interval,"[-0.0009, 0.0057]"
+"Calibration error (28 data sets); Holm over three in the further tests, without an equivalence test, Preset minus amount-matched constants",positive,18/28

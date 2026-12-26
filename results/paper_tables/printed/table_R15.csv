@@ -1,0 +1,49 @@
+row,column,value
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, GCE, searched constant, clean",mean,-0.28
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, GCE, searched constant, clean",95% interval,"[-0.68, 0.09]"
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, GCE, searched constant, clean",positive,11/28
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, GCE, searched constant, clean",raw p,0.174
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, GCE, searched constant, clean",Holm p,0.570
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, GCE, searched constant, clean",result,not shown
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, GCE, searched constant, noisy",mean,0.56
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, GCE, searched constant, noisy",95% interval,"[0.15, 0.98]"
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, GCE, searched constant, noisy",positive,20/28
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, GCE, searched constant, noisy",raw p,0.012
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, GCE, searched constant, noisy",Holm p,0.058
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, GCE, searched constant, noisy",result,not shown
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, GCE, constant 1, clean",mean,-1.04
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, GCE, constant 1, clean",95% interval,"[-1.86, -0.36]"
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, GCE, constant 1, clean",positive,9/28
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, GCE, constant 1, clean",raw p,0.005
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, GCE, constant 1, clean",Holm p,0.028
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, GCE, constant 1, clean",result,shown
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, GCE, constant 1, noisy",mean,-0.33
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, GCE, constant 1, noisy",95% interval,"[-0.97, 0.25]"
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, GCE, constant 1, noisy",positive,13/28
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, GCE, constant 1, noisy",raw p,0.312
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, GCE, constant 1, noisy",Holm p,0.623
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, GCE, constant 1, noisy",result,not shown
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, GCE, constant 3, clean",mean,-2.34
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, GCE, constant 3, clean",95% interval,"[-3.51, -1.31]"
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, GCE, constant 3, clean",positive,4/28
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, GCE, constant 3, clean",raw p,2.9e-5
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, GCE, constant 3, clean",Holm p,0.00023
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, GCE, constant 3, clean",result,shown
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, GCE, constant 3, noisy",mean,-1.50
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, GCE, constant 3, noisy",95% interval,"[-2.40, -0.65]"
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, GCE, constant 3, noisy",positive,9/28
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, GCE, constant 3, noisy",raw p,0.002
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, GCE, constant 3, noisy",Holm p,0.012
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, GCE, constant 3, noisy",result,shown
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, Early stopping without decay, clean",mean,-0.10
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, Early stopping without decay, clean",95% interval,"[-0.23, 0.03]"
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, Early stopping without decay, clean",positive,9/28
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, Early stopping without decay, clean",raw p,0.143
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, Early stopping without decay, clean",Holm p,0.570
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, Early stopping without decay, clean",result,not shown
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, Early stopping without decay, noisy",mean,-0.03
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, Early stopping without decay, noisy",95% interval,"[-0.35, 0.32]"
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, Early stopping without decay, noisy",positive,14/28
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, Early stopping without decay, noisy",raw p,0.851
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, Early stopping without decay, noisy",Holm p,0.851
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, Early stopping without decay, noisy",result,not shown

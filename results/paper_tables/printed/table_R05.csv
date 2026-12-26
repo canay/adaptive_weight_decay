@@ -1,0 +1,85 @@
+row,column,value
+"Table S2, balanced accuracy, in points (28 data sets), Half of preset minus target level 1",mean,1.05
+"Table S2, balanced accuracy, in points (28 data sets), Half of preset minus target level 1",95% interval,"[0.49, 1.90]"
+"Table S2, balanced accuracy, in points (28 data sets), Half of preset minus target level 1",positive,25/28
+"Table S2, balanced accuracy, in points (28 data sets), Half of preset plus target level 1",mean,1.18
+"Table S2, balanced accuracy, in points (28 data sets), Half of preset plus target level 1",95% interval,"[0.46, 2.03]"
+"Table S2, balanced accuracy, in points (28 data sets), Half of preset plus target level 1",positive,20/28
+"Table S2, balanced accuracy, in points (28 data sets), Half of preset minus target level 3",mean,1.19
+"Table S2, balanced accuracy, in points (28 data sets), Half of preset minus target level 3",95% interval,"[0.67, 1.89]"
+"Table S2, balanced accuracy, in points (28 data sets), Half of preset minus target level 3",positive,24/28
+"Table S2, balanced accuracy, in points (28 data sets), Half of preset plus target level 3",mean,1.05
+"Table S2, balanced accuracy, in points (28 data sets), Half of preset plus target level 3",95% interval,"[0.12, 2.15]"
+"Table S2, balanced accuracy, in points (28 data sets), Half of preset plus target level 3",positive,18/28
+"Table S2, calibration error (28 data sets), Half of preset minus target level 1",mean,0.0037
+"Table S2, calibration error (28 data sets), Half of preset minus target level 1",95% interval,"[-0.0020, 0.0099]"
+"Table S2, calibration error (28 data sets), Half of preset minus target level 1",positive,15/28
+"Table S2, calibration error (28 data sets), Half of preset plus target level 1",mean,0.0103
+"Table S2, calibration error (28 data sets), Half of preset plus target level 1",95% interval,"[0.0026, 0.0193]"
+"Table S2, calibration error (28 data sets), Half of preset plus target level 1",positive,21/28
+"Table S2, calibration error (28 data sets), Half of preset minus target level 3",mean,0.0046
+"Table S2, calibration error (28 data sets), Half of preset minus target level 3",95% interval,"[-0.0017, 0.0110]"
+"Table S2, calibration error (28 data sets), Half of preset minus target level 3",positive,17/28
+"Table S2, calibration error (28 data sets), Half of preset plus target level 3",mean,0.0094
+"Table S2, calibration error (28 data sets), Half of preset plus target level 3",95% interval,"[-0.0025, 0.0243]"
+"Table S2, calibration error (28 data sets), Half of preset plus target level 3",positive,19/28
+"Table S3, without the seven sets with related rows (21 left), Half of preset minus target level 1",mean,0.79
+"Table S3, without the seven sets with related rows (21 left), Half of preset minus target level 1",95% interval,"[0.49, 1.13]"
+"Table S3, without the seven sets with related rows (21 left), Half of preset minus target level 1",positive,19/21
+"Table S3, without the seven sets with related rows (21 left), Half of preset plus target level 1",mean,0.93
+"Table S3, without the seven sets with related rows (21 left), Half of preset plus target level 1",95% interval,"[0.33, 1.66]"
+"Table S3, without the seven sets with related rows (21 left), Half of preset plus target level 1",positive,16/21
+"Table S3, without the seven sets with related rows (21 left), Half of preset minus target level 3",mean,1.12
+"Table S3, without the seven sets with related rows (21 left), Half of preset minus target level 3",95% interval,"[0.64, 1.65]"
+"Table S3, without the seven sets with related rows (21 left), Half of preset minus target level 3",positive,17/21
+"Table S3, without the seven sets with related rows (21 left), Half of preset plus target level 3",mean,0.60
+"Table S3, without the seven sets with related rows (21 left), Half of preset plus target level 3",95% interval,"[-0.08, 1.37]"
+"Table S3, without the seven sets with related rows (21 left), Half of preset plus target level 3",positive,15/21
+"Table S3, without the five sets with a one-class network (23 left), Half of preset minus target level 1",mean,0.82
+"Table S3, without the five sets with a one-class network (23 left), Half of preset minus target level 1",95% interval,"[0.48, 1.21]"
+"Table S3, without the five sets with a one-class network (23 left), Half of preset minus target level 1",positive,20/23
+"Table S3, without the five sets with a one-class network (23 left), Half of preset plus target level 1",mean,1.06
+"Table S3, without the five sets with a one-class network (23 left), Half of preset plus target level 1",95% interval,"[0.42, 1.83]"
+"Table S3, without the five sets with a one-class network (23 left), Half of preset plus target level 1",positive,18/23
+"Table S3, without the five sets with a one-class network (23 left), Half of preset minus target level 3",mean,1.07
+"Table S3, without the five sets with a one-class network (23 left), Half of preset minus target level 3",95% interval,"[0.69, 1.52]"
+"Table S3, without the five sets with a one-class network (23 left), Half of preset minus target level 3",positive,21/23
+"Table S3, without the five sets with a one-class network (23 left), Half of preset plus target level 3",mean,0.81
+"Table S3, without the five sets with a one-class network (23 left), Half of preset plus target level 3",95% interval,"[0.07, 1.72]"
+"Table S3, without the five sets with a one-class network (23 left), Half of preset plus target level 3",positive,16/23
+"Table S4, class-dependent noise at 20% (28 data sets), Half of preset minus target level 1",mean,0.91
+"Table S4, class-dependent noise at 20% (28 data sets), Half of preset minus target level 1",95% interval,"[0.48, 1.43]"
+"Table S4, class-dependent noise at 20% (28 data sets), Half of preset minus target level 1",positive,19/28
+"Table S4, class-dependent noise at 20% (28 data sets), Half of preset plus target level 1",mean,0.22
+"Table S4, class-dependent noise at 20% (28 data sets), Half of preset plus target level 1",95% interval,"[-0.44, 0.87]"
+"Table S4, class-dependent noise at 20% (28 data sets), Half of preset plus target level 1",positive,14/28
+"Table S4, class-dependent noise at 20% (28 data sets), Half of preset minus target level 3",mean,1.02
+"Table S4, class-dependent noise at 20% (28 data sets), Half of preset minus target level 3",95% interval,"[0.53, 1.49]"
+"Table S4, class-dependent noise at 20% (28 data sets), Half of preset minus target level 3",positive,23/28
+"Table S4, class-dependent noise at 20% (28 data sets), Half of preset plus target level 3",mean,0.11
+"Table S4, class-dependent noise at 20% (28 data sets), Half of preset plus target level 3",95% interval,"[-0.68, 0.97]"
+"Table S4, class-dependent noise at 20% (28 data sets), Half of preset plus target level 3",positive,14/28
+"Table S4, symmetric noise at 10% (28 data sets), Half of preset minus target level 1",mean,0.28
+"Table S4, symmetric noise at 10% (28 data sets), Half of preset minus target level 1",95% interval,"[0.07, 0.53]"
+"Table S4, symmetric noise at 10% (28 data sets), Half of preset minus target level 1",positive,20/28
+"Table S4, symmetric noise at 10% (28 data sets), Half of preset plus target level 1",mean,0.35
+"Table S4, symmetric noise at 10% (28 data sets), Half of preset plus target level 1",95% interval,"[0.10, 0.64]"
+"Table S4, symmetric noise at 10% (28 data sets), Half of preset plus target level 1",positive,18/28
+"Table S4, symmetric noise at 10% (28 data sets), Half of preset minus target level 3",mean,0.30
+"Table S4, symmetric noise at 10% (28 data sets), Half of preset minus target level 3",95% interval,"[0.11, 0.52]"
+"Table S4, symmetric noise at 10% (28 data sets), Half of preset minus target level 3",positive,21/28
+"Table S4, symmetric noise at 10% (28 data sets), Half of preset plus target level 3",mean,0.33
+"Table S4, symmetric noise at 10% (28 data sets), Half of preset plus target level 3",95% interval,"[0.00, 0.71]"
+"Table S4, symmetric noise at 10% (28 data sets), Half of preset plus target level 3",positive,16/28
+"Table S4, symmetric noise at 40% (28 data sets), Half of preset minus target level 1",mean,1.44
+"Table S4, symmetric noise at 40% (28 data sets), Half of preset minus target level 1",95% interval,"[0.71, 2.24]"
+"Table S4, symmetric noise at 40% (28 data sets), Half of preset minus target level 1",positive,18/28
+"Table S4, symmetric noise at 40% (28 data sets), Half of preset plus target level 1",mean,1.10
+"Table S4, symmetric noise at 40% (28 data sets), Half of preset plus target level 1",95% interval,"[-0.02, 2.35]"
+"Table S4, symmetric noise at 40% (28 data sets), Half of preset plus target level 1",positive,19/28
+"Table S4, symmetric noise at 40% (28 data sets), Half of preset minus target level 3",mean,4.46
+"Table S4, symmetric noise at 40% (28 data sets), Half of preset minus target level 3",95% interval,"[2.56, 6.50]"
+"Table S4, symmetric noise at 40% (28 data sets), Half of preset minus target level 3",positive,25/28
+"Table S4, symmetric noise at 40% (28 data sets), Half of preset plus target level 3",mean,-1.92
+"Table S4, symmetric noise at 40% (28 data sets), Half of preset plus target level 3",95% interval,"[-4.44, 0.61]"
+"Table S4, symmetric noise at 40% (28 data sets), Half of preset plus target level 3",positive,14/28

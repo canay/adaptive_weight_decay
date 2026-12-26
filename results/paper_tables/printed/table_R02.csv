@@ -1,0 +1,179 @@
+row,column,value
+"Without house_16H (27 left), Preset settings",mean,1.67
+"Without house_16H (27 left), Preset settings",95% interval,"[0.87, 2.64]"
+"Without house_16H (27 left), Preset settings",positive,21/27
+"Without house_16H (27 left), Preset settings",raw p,2.0e-5
+"Without house_16H (27 left), Preset settings",sign test p,0.006
+"Without house_16H (27 left), Preset settings",result,established
+"Without house_16H (27 left), Joint search",mean,0.17
+"Without house_16H (27 left), Joint search",95% interval,"[-0.02, 0.39]"
+"Without house_16H (27 left), Joint search",positive,17/27
+"Without house_16H (27 left), Joint search",raw p,0.110
+"Without house_16H (27 left), Joint search",sign test p,0.248
+"Without house_16H (27 left), Target level 1",mean,0.07
+"Without house_16H (27 left), Target level 1",95% interval,"[-0.15, 0.31]"
+"Without house_16H (27 left), Target level 1",positive,14/27
+"Without house_16H (27 left), Target level 1",raw p,0.588
+"Without house_16H (27 left), Target level 1",sign test p,1.000
+"Without house_16H (27 left), Target level 1",Holm p,0.695
+"Without house_16H (27 left), Target level 3",mean,-0.22
+"Without house_16H (27 left), Target level 3",95% interval,"[-0.66, 0.24]"
+"Without house_16H (27 left), Target level 3",positive,10/27
+"Without house_16H (27 left), Target level 3",raw p,0.347
+"Without house_16H (27 left), Target level 3",sign test p,0.248
+"Without house_16H (27 left), Target level 3",Holm p,0.695
+"Without house_16H (27 left), Preset settings with GCE",mean,0.30
+"Without house_16H (27 left), Preset settings with GCE",95% interval,"[0.08, 0.52]"
+"Without house_16H (27 left), Preset settings with GCE",positive,21/27
+"Without house_16H (27 left), Preset settings with GCE",raw p,0.016
+"Without house_16H (27 left), Preset settings with GCE",sign test p,0.006
+"Without house_16H (27 left), Amount-matched constants",mean,1.44
+"Without house_16H (27 left), Amount-matched constants",95% interval,"[0.69, 2.32]"
+"Without house_16H (27 left), Amount-matched constants",positive,22/27
+"Without house_16H (27 left), Frozen constants, one per rule",mean,0.77
+"Without house_16H (27 left), Frozen constants, one per rule",95% interval,"[0.34, 1.24]"
+"Without house_16H (27 left), Frozen constants, one per rule",positive,19/27
+"Without house_16H (27 left), Preset minus joint search",mean,1.50
+"Without house_16H (27 left), Preset minus joint search",95% interval,"[0.71, 2.43]"
+"Without house_16H (27 left), Preset minus joint search",positive,20/27
+"Without house_16H (27 left), Preset minus joint search",raw p,0.00022
+"Without house_16H (27 left), Preset minus joint search",sign test p,0.019
+"Without house_16H (27 left), Preset minus joint search",Holm p,0.00022
+"Without house_16H (27 left), Preset minus joint search",result,smaller
+"Without house_16H (27 left), Preset minus target level 1",mean,1.60
+"Without house_16H (27 left), Preset minus target level 1",95% interval,"[0.94, 2.41]"
+"Without house_16H (27 left), Preset minus target level 1",positive,23/27
+"Without house_16H (27 left), Preset minus target level 1",raw p,2.7e-6
+"Without house_16H (27 left), Preset minus target level 1",sign test p,0.00031
+"Without house_16H (27 left), Preset minus target level 3",mean,1.90
+"Without house_16H (27 left), Preset minus target level 3",95% interval,"[1.21, 2.68]"
+"Without house_16H (27 left), Preset minus target level 3",positive,24/27
+"Without house_16H (27 left), Preset minus target level 3",raw p,1.2e-6
+"Without house_16H (27 left), Preset minus target level 3",sign test p,4.9e-5
+"Without house_16H (27 left), both target levels together",raw p,2.7e-6
+"Without house_16H (27 left), both target levels together",Holm p,5.3e-6
+"Without house_16H (27 left), both target levels together",result,smaller
+"Without house_16H (27 left), Half of preset minus target level 1",mean,0.77
+"Without house_16H (27 left), Half of preset minus target level 1",95% interval,"[0.48, 1.11]"
+"Without house_16H (27 left), Half of preset minus target level 1",positive,23/27
+"Without house_16H (27 left), Half of preset plus target level 1",mean,0.90
+"Without house_16H (27 left), Half of preset plus target level 1",95% interval,"[0.33, 1.58]"
+"Without house_16H (27 left), Half of preset plus target level 1",positive,19/27
+"Without house_16H (27 left), Half of preset minus target level 3",mean,1.06
+"Without house_16H (27 left), Half of preset minus target level 3",95% interval,"[0.67, 1.50]"
+"Without house_16H (27 left), Half of preset minus target level 3",positive,23/27
+"Without house_16H (27 left), Half of preset plus target level 3",mean,0.61
+"Without house_16H (27 left), Half of preset plus target level 3",95% interval,"[-0.10, 1.47]"
+"Without house_16H (27 left), Half of preset plus target level 3",positive,17/27
+"Without house_16H (27 left), less than half left at both levels",raw p,0.156
+"Without house_16H (27 left), less than half left at both levels",Holm p,0.188
+"Without house_16H (27 left), less than half left at both levels",result,not shown
+"Without house_16H (27 left), Cross-entropy minus GCE",mean,1.37
+"Without house_16H (27 left), Cross-entropy minus GCE",95% interval,"[0.63, 2.28]"
+"Without house_16H (27 left), Cross-entropy minus GCE",positive,21/27
+"Without house_16H (27 left), Cross-entropy minus GCE",raw p,9.9e-5
+"Without house_16H (27 left), Cross-entropy minus GCE",sign test p,0.006
+"Without house_16H (27 left), Cross-entropy minus GCE",Holm p,0.00040
+"Without house_16H (27 left), Cross-entropy minus GCE",result,smaller
+"Without house_16H (27 left), Target level 1 minus level 3",mean,0.29
+"Without house_16H (27 left), Target level 1 minus level 3",95% interval,"[-0.04, 0.61]"
+"Without house_16H (27 left), Target level 1 minus level 3",positive,17/27
+"Without house_16H (27 left), Target level 1 minus level 3",raw p,0.094
+"Without house_16H (27 left), Target level 1 minus level 3",sign test p,0.248
+"Without house_16H (27 left), Target level 1 minus level 3",Holm p,0.188
+"Without house_16H (27 left), Target level 1 minus level 3",result,not shown
+"Without house_16H (27 left), Preset minus amount-matched constants",mean,0.24
+"Without house_16H (27 left), Preset minus amount-matched constants",95% interval,"[0.11, 0.36]"
+"Without house_16H (27 left), Preset minus amount-matched constants",positive,21/27
+"Without house_16H (27 left), Preset minus amount-matched constants",raw p,0.00026
+"Without house_16H (27 left), Preset minus amount-matched constants",Holm p,0.00079
+"Without house_16H (27 left), Preset minus amount-matched constants",result,within the margin
+"Without california (27 left), Preset settings",mean,1.66
+"Without california (27 left), Preset settings",95% interval,"[0.87, 2.63]"
+"Without california (27 left), Preset settings",positive,21/27
+"Without california (27 left), Preset settings",raw p,2.2e-5
+"Without california (27 left), Preset settings",sign test p,0.006
+"Without california (27 left), Preset settings",result,established
+"Without california (27 left), Joint search",mean,0.17
+"Without california (27 left), Joint search",95% interval,"[-0.02, 0.39]"
+"Without california (27 left), Joint search",positive,17/27
+"Without california (27 left), Joint search",raw p,0.116
+"Without california (27 left), Joint search",sign test p,0.248
+"Without california (27 left), Target level 1",mean,0.08
+"Without california (27 left), Target level 1",95% interval,"[-0.13, 0.32]"
+"Without california (27 left), Target level 1",positive,15/27
+"Without california (27 left), Target level 1",raw p,0.499
+"Without california (27 left), Target level 1",sign test p,0.701
+"Without california (27 left), Target level 1",Holm p,0.816
+"Without california (27 left), Target level 3",mean,-0.19
+"Without california (27 left), Target level 3",95% interval,"[-0.63, 0.25]"
+"Without california (27 left), Target level 3",positive,10/27
+"Without california (27 left), Target level 3",raw p,0.408
+"Without california (27 left), Target level 3",sign test p,0.248
+"Without california (27 left), Target level 3",Holm p,0.816
+"Without california (27 left), Preset settings with GCE",mean,0.29
+"Without california (27 left), Preset settings with GCE",95% interval,"[0.07, 0.52]"
+"Without california (27 left), Preset settings with GCE",positive,21/27
+"Without california (27 left), Preset settings with GCE",raw p,0.018
+"Without california (27 left), Preset settings with GCE",sign test p,0.006
+"Without california (27 left), Amount-matched constants",mean,1.43
+"Without california (27 left), Amount-matched constants",95% interval,"[0.69, 2.33]"
+"Without california (27 left), Amount-matched constants",positive,22/27
+"Without california (27 left), Frozen constants, one per rule",mean,0.78
+"Without california (27 left), Frozen constants, one per rule",95% interval,"[0.35, 1.25]"
+"Without california (27 left), Frozen constants, one per rule",positive,19/27
+"Without california (27 left), Preset minus joint search",mean,1.49
+"Without california (27 left), Preset minus joint search",95% interval,"[0.70, 2.44]"
+"Without california (27 left), Preset minus joint search",positive,20/27
+"Without california (27 left), Preset minus joint search",raw p,0.00024
+"Without california (27 left), Preset minus joint search",sign test p,0.019
+"Without california (27 left), Preset minus joint search",Holm p,0.00024
+"Without california (27 left), Preset minus joint search",result,smaller
+"Without california (27 left), Preset minus target level 1",mean,1.58
+"Without california (27 left), Preset minus target level 1",95% interval,"[0.91, 2.40]"
+"Without california (27 left), Preset minus target level 1",positive,23/27
+"Without california (27 left), Preset minus target level 1",raw p,3.1e-6
+"Without california (27 left), Preset minus target level 1",sign test p,0.00031
+"Without california (27 left), Preset minus target level 3",mean,1.86
+"Without california (27 left), Preset minus target level 3",95% interval,"[1.17, 2.66]"
+"Without california (27 left), Preset minus target level 3",positive,24/27
+"Without california (27 left), Preset minus target level 3",raw p,1.3e-6
+"Without california (27 left), Preset minus target level 3",sign test p,4.9e-5
+"Without california (27 left), both target levels together",raw p,3.1e-6
+"Without california (27 left), both target levels together",Holm p,6.2e-6
+"Without california (27 left), both target levels together",result,smaller
+"Without california (27 left), Half of preset minus target level 1",mean,0.75
+"Without california (27 left), Half of preset minus target level 1",95% interval,"[0.45, 1.09]"
+"Without california (27 left), Half of preset minus target level 1",positive,23/27
+"Without california (27 left), Half of preset plus target level 1",mean,0.92
+"Without california (27 left), Half of preset plus target level 1",95% interval,"[0.35, 1.60]"
+"Without california (27 left), Half of preset plus target level 1",positive,19/27
+"Without california (27 left), Half of preset minus target level 3",mean,1.03
+"Without california (27 left), Half of preset minus target level 3",95% interval,"[0.64, 1.47]"
+"Without california (27 left), Half of preset minus target level 3",positive,23/27
+"Without california (27 left), Half of preset plus target level 3",mean,0.64
+"Without california (27 left), Half of preset plus target level 3",95% interval,"[-0.07, 1.49]"
+"Without california (27 left), Half of preset plus target level 3",positive,18/27
+"Without california (27 left), less than half left at both levels",raw p,0.136
+"Without california (27 left), less than half left at both levels",Holm p,0.215
+"Without california (27 left), less than half left at both levels",result,not shown
+"Without california (27 left), Cross-entropy minus GCE",mean,1.37
+"Without california (27 left), Cross-entropy minus GCE",95% interval,"[0.63, 2.28]"
+"Without california (27 left), Cross-entropy minus GCE",positive,21/27
+"Without california (27 left), Cross-entropy minus GCE",raw p,0.00010
+"Without california (27 left), Cross-entropy minus GCE",sign test p,0.006
+"Without california (27 left), Cross-entropy minus GCE",Holm p,0.00042
+"Without california (27 left), Cross-entropy minus GCE",result,smaller
+"Without california (27 left), Target level 1 minus level 3",mean,0.28
+"Without california (27 left), Target level 1 minus level 3",95% interval,"[-0.04, 0.60]"
+"Without california (27 left), Target level 1 minus level 3",positive,17/27
+"Without california (27 left), Target level 1 minus level 3",raw p,0.108
+"Without california (27 left), Target level 1 minus level 3",sign test p,0.248
+"Without california (27 left), Target level 1 minus level 3",Holm p,0.215
+"Without california (27 left), Target level 1 minus level 3",result,not shown
+"Without california (27 left), Preset minus amount-matched constants",mean,0.23
+"Without california (27 left), Preset minus amount-matched constants",95% interval,"[0.10, 0.36]"
+"Without california (27 left), Preset minus amount-matched constants",positive,20/27
+"Without california (27 left), Preset minus amount-matched constants",raw p,0.00024
+"Without california (27 left), Preset minus amount-matched constants",Holm p,0.00072
+"Without california (27 left), Preset minus amount-matched constants",result,within the margin

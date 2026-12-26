@@ -1,6 +1,6 @@
 # Second analysis
 
-The programs here compute the results again from the records of the runs. Those in `code/`, `code_s/`, `code_c/`, and `code_b/` were written from the protocol, without access to the locked analysis; `code_s/` uses the statistics of `code/`. `coefficients/` and `code_r/` read the records once more for one figure and for numbers of the supplementary file. `code_r/` was written with knowledge of the first results.
+The programs here compute the results again from the records of the runs. Those in `code/`, `code_s/`, `code_c/`, and `code_b/` were written from the protocol, without access to the locked analysis; `code_s/` uses the statistics of `code/`. `coefficients/` and `code_r/` read the records once more for one figure and for numbers of the additional tables. `code_r/` was written with knowledge of the first results.
 
 | Folder | Subject | Result file |
 |---|---|---|

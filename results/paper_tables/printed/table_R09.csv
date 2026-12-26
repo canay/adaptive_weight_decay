@@ -1,0 +1,253 @@
+row,column,value
+"Main setting, Clean labels, 1",all published rules,100.0
+"Main setting, Clean labels, 1",all six rules,97.2
+"Main setting, Clean labels, 1","hits, A",97.2
+"Main setting, Clean labels, 1","hits, B",100.0
+"Main setting, Clean labels, 1","hits, AdaDecay",100.0
+"Main setting, Clean labels, 1","hits, AWD",100.0
+"Main setting, Clean labels, 1","hits, SWD",100.0
+"Main setting, Clean labels, 1","hits, CWD",100.0
+"Main setting, Clean labels, 1","largest deviation, A",22
+"Main setting, Clean labels, 1","largest deviation, B",5
+"Main setting, Clean labels, 1","largest deviation, AdaDecay",4
+"Main setting, Clean labels, 1","largest deviation, AWD",5
+"Main setting, Clean labels, 1","largest deviation, SWD",5
+"Main setting, Clean labels, 1","largest deviation, CWD",5
+"Main setting, Clean labels, 3",all published rules,100.0
+"Main setting, Clean labels, 3",all six rules,94.4
+"Main setting, Clean labels, 3","hits, A",96.0
+"Main setting, Clean labels, 3","hits, B",96.4
+"Main setting, Clean labels, 3","hits, AdaDecay",100.0
+"Main setting, Clean labels, 3","hits, AWD",100.0
+"Main setting, Clean labels, 3","hits, SWD",100.0
+"Main setting, Clean labels, 3","hits, CWD",100.0
+"Main setting, Clean labels, 3","largest deviation, A",29
+"Main setting, Clean labels, 3","largest deviation, B",44
+"Main setting, Clean labels, 3","largest deviation, AdaDecay",5
+"Main setting, Clean labels, 3","largest deviation, AWD",5
+"Main setting, Clean labels, 3","largest deviation, SWD",5
+"Main setting, Clean labels, 3","largest deviation, CWD",5
+"Main setting, Symmetric 20%, 1",all published rules,100.0
+"Main setting, Symmetric 20%, 1",all six rules,92.5
+"Main setting, Symmetric 20%, 1","hits, A",92.5
+"Main setting, Symmetric 20%, 1","hits, B",100.0
+"Main setting, Symmetric 20%, 1","hits, AdaDecay",100.0
+"Main setting, Symmetric 20%, 1","hits, AWD",100.0
+"Main setting, Symmetric 20%, 1","hits, SWD",100.0
+"Main setting, Symmetric 20%, 1","hits, CWD",100.0
+"Main setting, Symmetric 20%, 1","largest deviation, A",32
+"Main setting, Symmetric 20%, 1","largest deviation, B",5
+"Main setting, Symmetric 20%, 1","largest deviation, AdaDecay",4
+"Main setting, Symmetric 20%, 1","largest deviation, AWD",5
+"Main setting, Symmetric 20%, 1","largest deviation, SWD",5
+"Main setting, Symmetric 20%, 1","largest deviation, CWD",5
+"Main setting, Symmetric 20%, 3",all published rules,97.6
+"Main setting, Symmetric 20%, 3",all six rules,92.1
+"Main setting, Symmetric 20%, 3","hits, A",94.4
+"Main setting, Symmetric 20%, 3","hits, B",96.4
+"Main setting, Symmetric 20%, 3","hits, AdaDecay",100.0
+"Main setting, Symmetric 20%, 3","hits, AWD",97.6
+"Main setting, Symmetric 20%, 3","hits, SWD",100.0
+"Main setting, Symmetric 20%, 3","hits, CWD",100.0
+"Main setting, Symmetric 20%, 3","largest deviation, A",53
+"Main setting, Symmetric 20%, 3","largest deviation, B",60
+"Main setting, Symmetric 20%, 3","largest deviation, AdaDecay",5
+"Main setting, Symmetric 20%, 3","largest deviation, AWD",38
+"Main setting, Symmetric 20%, 3","largest deviation, SWD",5
+"Main setting, Symmetric 20%, 3","largest deviation, CWD",5
+"Main setting, Class-dependent 20%, 1",all published rules,100.0
+"Main setting, Class-dependent 20%, 1",all six rules,96.4
+"Main setting, Class-dependent 20%, 1","hits, A",96.4
+"Main setting, Class-dependent 20%, 1","hits, B",100.0
+"Main setting, Class-dependent 20%, 1","hits, AdaDecay",100.0
+"Main setting, Class-dependent 20%, 1","hits, AWD",100.0
+"Main setting, Class-dependent 20%, 1","hits, SWD",100.0
+"Main setting, Class-dependent 20%, 1","hits, CWD",100.0
+"Main setting, Class-dependent 20%, 1","largest deviation, A",19
+"Main setting, Class-dependent 20%, 1","largest deviation, B",5
+"Main setting, Class-dependent 20%, 1","largest deviation, AdaDecay",5
+"Main setting, Class-dependent 20%, 1","largest deviation, AWD",5
+"Main setting, Class-dependent 20%, 1","largest deviation, SWD",5
+"Main setting, Class-dependent 20%, 1","largest deviation, CWD",5
+"Main setting, Class-dependent 20%, 3",all published rules,100.0
+"Main setting, Class-dependent 20%, 3",all six rules,96.0
+"Main setting, Class-dependent 20%, 3","hits, A",96.4
+"Main setting, Class-dependent 20%, 3","hits, B",99.6
+"Main setting, Class-dependent 20%, 3","hits, AdaDecay",100.0
+"Main setting, Class-dependent 20%, 3","hits, AWD",100.0
+"Main setting, Class-dependent 20%, 3","hits, SWD",100.0
+"Main setting, Class-dependent 20%, 3","hits, CWD",100.0
+"Main setting, Class-dependent 20%, 3","largest deviation, A",52
+"Main setting, Class-dependent 20%, 3","largest deviation, B",14
+"Main setting, Class-dependent 20%, 3","largest deviation, AdaDecay",5
+"Main setting, Class-dependent 20%, 3","largest deviation, AWD",5
+"Main setting, Class-dependent 20%, 3","largest deviation, SWD",5
+"Main setting, Class-dependent 20%, 3","largest deviation, CWD",5
+"Main setting, Symmetric 10%, 1",all published rules,100.0
+"Main setting, Symmetric 10%, 1",all six rules,98.4
+"Main setting, Symmetric 10%, 1","hits, A",98.4
+"Main setting, Symmetric 10%, 1","hits, B",100.0
+"Main setting, Symmetric 10%, 1","hits, AdaDecay",100.0
+"Main setting, Symmetric 10%, 1","hits, AWD",100.0
+"Main setting, Symmetric 10%, 1","hits, SWD",100.0
+"Main setting, Symmetric 10%, 1","hits, CWD",100.0
+"Main setting, Symmetric 10%, 1","largest deviation, A",29
+"Main setting, Symmetric 10%, 1","largest deviation, B",5
+"Main setting, Symmetric 10%, 1","largest deviation, AdaDecay",4
+"Main setting, Symmetric 10%, 1","largest deviation, AWD",5
+"Main setting, Symmetric 10%, 1","largest deviation, SWD",5
+"Main setting, Symmetric 10%, 1","largest deviation, CWD",5
+"Main setting, Symmetric 10%, 3",all published rules,100.0
+"Main setting, Symmetric 10%, 3",all six rules,93.3
+"Main setting, Symmetric 10%, 3","hits, A",95.6
+"Main setting, Symmetric 10%, 3","hits, B",96.4
+"Main setting, Symmetric 10%, 3","hits, AdaDecay",100.0
+"Main setting, Symmetric 10%, 3","hits, AWD",100.0
+"Main setting, Symmetric 10%, 3","hits, SWD",100.0
+"Main setting, Symmetric 10%, 3","hits, CWD",100.0
+"Main setting, Symmetric 10%, 3","largest deviation, A",31
+"Main setting, Symmetric 10%, 3","largest deviation, B",63
+"Main setting, Symmetric 10%, 3","largest deviation, AdaDecay",5
+"Main setting, Symmetric 10%, 3","largest deviation, AWD",9
+"Main setting, Symmetric 10%, 3","largest deviation, SWD",5
+"Main setting, Symmetric 10%, 3","largest deviation, CWD",5
+"Main setting, Symmetric 40%, 1",all published rules,100.0
+"Main setting, Symmetric 40%, 1",all six rules,89.3
+"Main setting, Symmetric 40%, 1","hits, A",89.3
+"Main setting, Symmetric 40%, 1","hits, B",100.0
+"Main setting, Symmetric 40%, 1","hits, AdaDecay",100.0
+"Main setting, Symmetric 40%, 1","hits, AWD",100.0
+"Main setting, Symmetric 40%, 1","hits, SWD",100.0
+"Main setting, Symmetric 40%, 1","hits, CWD",100.0
+"Main setting, Symmetric 40%, 1","largest deviation, A",45
+"Main setting, Symmetric 40%, 1","largest deviation, B",5
+"Main setting, Symmetric 40%, 1","largest deviation, AdaDecay",5
+"Main setting, Symmetric 40%, 1","largest deviation, AWD",5
+"Main setting, Symmetric 40%, 1","largest deviation, SWD",5
+"Main setting, Symmetric 40%, 1","largest deviation, CWD",5
+"Main setting, Symmetric 40%, 3",all published rules,93.7
+"Main setting, Symmetric 40%, 3",all six rules,77.4
+"Main setting, Symmetric 40%, 3","hits, A",84.1
+"Main setting, Symmetric 40%, 3","hits, B",86.5
+"Main setting, Symmetric 40%, 3","hits, AdaDecay",100.0
+"Main setting, Symmetric 40%, 3","hits, AWD",93.7
+"Main setting, Symmetric 40%, 3","hits, SWD",100.0
+"Main setting, Symmetric 40%, 3","hits, CWD",100.0
+"Main setting, Symmetric 40%, 3","largest deviation, A",40
+"Main setting, Symmetric 40%, 3","largest deviation, B",67
+"Main setting, Symmetric 40%, 3","largest deviation, AdaDecay",5
+"Main setting, Symmetric 40%, 3","largest deviation, AWD",57
+"Main setting, Symmetric 40%, 3","largest deviation, SWD",5
+"Main setting, Symmetric 40%, 3","largest deviation, CWD",5
+"Learning rate 0.001, Clean labels, 1",all published rules,100.0
+"Learning rate 0.001, Clean labels, 1",all six rules,99.2
+"Learning rate 0.001, Clean labels, 1","hits, A",99.2
+"Learning rate 0.001, Clean labels, 1","hits, B",100.0
+"Learning rate 0.001, Clean labels, 1","hits, AdaDecay",100.0
+"Learning rate 0.001, Clean labels, 1","hits, AWD",100.0
+"Learning rate 0.001, Clean labels, 1","hits, SWD",100.0
+"Learning rate 0.001, Clean labels, 1","hits, CWD",100.0
+"Learning rate 0.001, Clean labels, 1","largest deviation, A",21
+"Learning rate 0.001, Clean labels, 1","largest deviation, B",5
+"Learning rate 0.001, Clean labels, 1","largest deviation, AdaDecay",3
+"Learning rate 0.001, Clean labels, 1","largest deviation, AWD",5
+"Learning rate 0.001, Clean labels, 1","largest deviation, SWD",5
+"Learning rate 0.001, Clean labels, 1","largest deviation, CWD",5
+"Learning rate 0.001, Clean labels, 3",all published rules,100.0
+"Learning rate 0.001, Clean labels, 3",all six rules,98.8
+"Learning rate 0.001, Clean labels, 3","hits, A",99.6
+"Learning rate 0.001, Clean labels, 3","hits, B",99.2
+"Learning rate 0.001, Clean labels, 3","hits, AdaDecay",100.0
+"Learning rate 0.001, Clean labels, 3","hits, AWD",100.0
+"Learning rate 0.001, Clean labels, 3","hits, SWD",100.0
+"Learning rate 0.001, Clean labels, 3","hits, CWD",100.0
+"Learning rate 0.001, Clean labels, 3","largest deviation, A",38
+"Learning rate 0.001, Clean labels, 3","largest deviation, B",29
+"Learning rate 0.001, Clean labels, 3","largest deviation, AdaDecay",5
+"Learning rate 0.001, Clean labels, 3","largest deviation, AWD",5
+"Learning rate 0.001, Clean labels, 3","largest deviation, SWD",5
+"Learning rate 0.001, Clean labels, 3","largest deviation, CWD",5
+"Learning rate 0.001, Symmetric 20%, 1",all published rules,100.0
+"Learning rate 0.001, Symmetric 20%, 1",all six rules,98.0
+"Learning rate 0.001, Symmetric 20%, 1","hits, A",98.0
+"Learning rate 0.001, Symmetric 20%, 1","hits, B",100.0
+"Learning rate 0.001, Symmetric 20%, 1","hits, AdaDecay",100.0
+"Learning rate 0.001, Symmetric 20%, 1","hits, AWD",100.0
+"Learning rate 0.001, Symmetric 20%, 1","hits, SWD",100.0
+"Learning rate 0.001, Symmetric 20%, 1","hits, CWD",100.0
+"Learning rate 0.001, Symmetric 20%, 1","largest deviation, A",17
+"Learning rate 0.001, Symmetric 20%, 1","largest deviation, B",5
+"Learning rate 0.001, Symmetric 20%, 1","largest deviation, AdaDecay",4
+"Learning rate 0.001, Symmetric 20%, 1","largest deviation, AWD",5
+"Learning rate 0.001, Symmetric 20%, 1","largest deviation, SWD",5
+"Learning rate 0.001, Symmetric 20%, 1","largest deviation, CWD",5
+"Learning rate 0.001, Symmetric 20%, 3",all published rules,100.0
+"Learning rate 0.001, Symmetric 20%, 3",all six rules,93.7
+"Learning rate 0.001, Symmetric 20%, 3","hits, A",96.4
+"Learning rate 0.001, Symmetric 20%, 3","hits, B",97.2
+"Learning rate 0.001, Symmetric 20%, 3","hits, AdaDecay",100.0
+"Learning rate 0.001, Symmetric 20%, 3","hits, AWD",100.0
+"Learning rate 0.001, Symmetric 20%, 3","hits, SWD",100.0
+"Learning rate 0.001, Symmetric 20%, 3","hits, CWD",100.0
+"Learning rate 0.001, Symmetric 20%, 3","largest deviation, A",31
+"Learning rate 0.001, Symmetric 20%, 3","largest deviation, B",41
+"Learning rate 0.001, Symmetric 20%, 3","largest deviation, AdaDecay",5
+"Learning rate 0.001, Symmetric 20%, 3","largest deviation, AWD",5
+"Learning rate 0.001, Symmetric 20%, 3","largest deviation, SWD",5
+"Learning rate 0.001, Symmetric 20%, 3","largest deviation, CWD",5
+"Network [256, 128], Clean labels, 1",all published rules,96.4
+"Network [256, 128], Clean labels, 1",all six rules,92.5
+"Network [256, 128], Clean labels, 1","hits, A",95.6
+"Network [256, 128], Clean labels, 1","hits, B",100.0
+"Network [256, 128], Clean labels, 1","hits, AdaDecay",100.0
+"Network [256, 128], Clean labels, 1","hits, AWD",96.4
+"Network [256, 128], Clean labels, 1","hits, SWD",100.0
+"Network [256, 128], Clean labels, 1","hits, CWD",100.0
+"Network [256, 128], Clean labels, 1","largest deviation, A",28
+"Network [256, 128], Clean labels, 1","largest deviation, B",7
+"Network [256, 128], Clean labels, 1","largest deviation, AdaDecay",4
+"Network [256, 128], Clean labels, 1","largest deviation, AWD",74
+"Network [256, 128], Clean labels, 1","largest deviation, SWD",5
+"Network [256, 128], Clean labels, 1","largest deviation, CWD",5
+"Network [256, 128], Clean labels, 3",all published rules,92.9
+"Network [256, 128], Clean labels, 3",all six rules,89.7
+"Network [256, 128], Clean labels, 3","hits, A",97.6
+"Network [256, 128], Clean labels, 3","hits, B",96.8
+"Network [256, 128], Clean labels, 3","hits, AdaDecay",100.0
+"Network [256, 128], Clean labels, 3","hits, AWD",92.9
+"Network [256, 128], Clean labels, 3","hits, SWD",100.0
+"Network [256, 128], Clean labels, 3","hits, CWD",100.0
+"Network [256, 128], Clean labels, 3","largest deviation, A",48
+"Network [256, 128], Clean labels, 3","largest deviation, B",44
+"Network [256, 128], Clean labels, 3","largest deviation, AdaDecay",5
+"Network [256, 128], Clean labels, 3","largest deviation, AWD",91
+"Network [256, 128], Clean labels, 3","largest deviation, SWD",5
+"Network [256, 128], Clean labels, 3","largest deviation, CWD",5
+"Network [256, 128], Symmetric 20%, 1",all published rules,100.0
+"Network [256, 128], Symmetric 20%, 1",all six rules,93.7
+"Network [256, 128], Symmetric 20%, 1","hits, A",93.7
+"Network [256, 128], Symmetric 20%, 1","hits, B",100.0
+"Network [256, 128], Symmetric 20%, 1","hits, AdaDecay",100.0
+"Network [256, 128], Symmetric 20%, 1","hits, AWD",100.0
+"Network [256, 128], Symmetric 20%, 1","hits, SWD",100.0
+"Network [256, 128], Symmetric 20%, 1","hits, CWD",100.0
+"Network [256, 128], Symmetric 20%, 1","largest deviation, A",36
+"Network [256, 128], Symmetric 20%, 1","largest deviation, B",5
+"Network [256, 128], Symmetric 20%, 1","largest deviation, AdaDecay",4
+"Network [256, 128], Symmetric 20%, 1","largest deviation, AWD",9
+"Network [256, 128], Symmetric 20%, 1","largest deviation, SWD",5
+"Network [256, 128], Symmetric 20%, 1","largest deviation, CWD",5
+"Network [256, 128], Symmetric 20%, 3",all published rules,96.8
+"Network [256, 128], Symmetric 20%, 3",all six rules,89.3
+"Network [256, 128], Symmetric 20%, 3","hits, A",92.1
+"Network [256, 128], Symmetric 20%, 3","hits, B",97.2
+"Network [256, 128], Symmetric 20%, 3","hits, AdaDecay",100.0
+"Network [256, 128], Symmetric 20%, 3","hits, AWD",96.8
+"Network [256, 128], Symmetric 20%, 3","hits, SWD",100.0
+"Network [256, 128], Symmetric 20%, 3","hits, CWD",100.0
+"Network [256, 128], Symmetric 20%, 3","largest deviation, A",32
+"Network [256, 128], Symmetric 20%, 3","largest deviation, B",43
+"Network [256, 128], Symmetric 20%, 3","largest deviation, AdaDecay",5
+"Network [256, 128], Symmetric 20%, 3","largest deviation, AWD",30
+"Network [256, 128], Symmetric 20%, 3","largest deviation, SWD",5
+"Network [256, 128], Symmetric 20%, 3","largest deviation, CWD",5

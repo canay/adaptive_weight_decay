@@ -1,478 +1,65 @@
 row,column,value
-"Preset settings, Constant","clean, median",1.00
-"Preset settings, Constant","clean, smallest",1.00
-"Preset settings, Constant","clean, largest",1.00
-"Preset settings, Constant","noisy, median",1.00
-"Preset settings, Constant","noisy, smallest",1.00
-"Preset settings, Constant","noisy, largest",1.00
-"Preset settings, Constant","class-dependent, median",1.00
-"Preset settings, Constant","class-dependent, smallest",1.00
-"Preset settings, Constant","class-dependent, largest",1.00
-"Preset settings, Constant","10% symmetric, median",1.00
-"Preset settings, Constant","10% symmetric, smallest",1.00
-"Preset settings, Constant","10% symmetric, largest",1.00
-"Preset settings, Constant","40% symmetric, median",1.00
-"Preset settings, Constant","40% symmetric, smallest",1.00
-"Preset settings, Constant","40% symmetric, largest",1.00
-"Preset settings, A","clean, median",0.61
-"Preset settings, A","clean, smallest",0.12
-"Preset settings, A","clean, largest",2.75
-"Preset settings, A","noisy, median",0.48
-"Preset settings, A","noisy, smallest",0.12
-"Preset settings, A","noisy, largest",3.41
-"Preset settings, A","class-dependent, median",0.51
-"Preset settings, A","class-dependent, smallest",0.11
-"Preset settings, A","class-dependent, largest",3.44
-"Preset settings, A","10% symmetric, median",0.49
-"Preset settings, A","10% symmetric, smallest",0.11
-"Preset settings, A","10% symmetric, largest",3.24
-"Preset settings, A","40% symmetric, median",0.47
-"Preset settings, A","40% symmetric, smallest",0.11
-"Preset settings, A","40% symmetric, largest",3.66
-"Preset settings, B","clean, median",1.57
-"Preset settings, B","clean, smallest",0.12
-"Preset settings, B","clean, largest",5.72
-"Preset settings, B","noisy, median",0.89
-"Preset settings, B","noisy, smallest",0.08
-"Preset settings, B","noisy, largest",4.86
-"Preset settings, B","class-dependent, median",1.02
-"Preset settings, B","class-dependent, smallest",0.09
-"Preset settings, B","class-dependent, largest",5.12
-"Preset settings, B","10% symmetric, median",1.24
-"Preset settings, B","10% symmetric, smallest",0.12
-"Preset settings, B","10% symmetric, largest",5.08
-"Preset settings, B","40% symmetric, median",0.41
-"Preset settings, B","40% symmetric, smallest",0.06
-"Preset settings, B","40% symmetric, largest",4.42
-"Preset settings, AdaDecay","clean, median",0.78
-"Preset settings, AdaDecay","clean, smallest",0.68
-"Preset settings, AdaDecay","clean, largest",0.84
-"Preset settings, AdaDecay","noisy, median",0.79
-"Preset settings, AdaDecay","noisy, smallest",0.67
-"Preset settings, AdaDecay","noisy, largest",0.86
-"Preset settings, AdaDecay","class-dependent, median",0.79
-"Preset settings, AdaDecay","class-dependent, smallest",0.67
-"Preset settings, AdaDecay","class-dependent, largest",0.85
-"Preset settings, AdaDecay","10% symmetric, median",0.79
-"Preset settings, AdaDecay","10% symmetric, smallest",0.68
-"Preset settings, AdaDecay","10% symmetric, largest",0.85
-"Preset settings, AdaDecay","40% symmetric, median",0.79
-"Preset settings, AdaDecay","40% symmetric, smallest",0.66
-"Preset settings, AdaDecay","40% symmetric, largest",0.86
-"Preset settings, AWD","clean, median",0.0009
-"Preset settings, AWD","clean, smallest",0.0002
-"Preset settings, AWD","clean, largest",0.0017
-"Preset settings, AWD","noisy, median",0.0009
-"Preset settings, AWD","noisy, smallest",0.0004
-"Preset settings, AWD","noisy, largest",0.0016
-"Preset settings, AWD","class-dependent, median",0.0009
-"Preset settings, AWD","class-dependent, smallest",0.0004
-"Preset settings, AWD","class-dependent, largest",0.0019
-"Preset settings, AWD","10% symmetric, median",0.0009
-"Preset settings, AWD","10% symmetric, smallest",0.0004
-"Preset settings, AWD","10% symmetric, largest",0.0017
-"Preset settings, AWD","40% symmetric, median",0.0007
-"Preset settings, AWD","40% symmetric, smallest",0.0003
-"Preset settings, AWD","40% symmetric, largest",0.0017
-"Preset settings, SWD","clean, median",0.08
-"Preset settings, SWD","clean, smallest",0.05
-"Preset settings, SWD","clean, largest",0.19
-"Preset settings, SWD","noisy, median",0.11
-"Preset settings, SWD","noisy, smallest",0.05
-"Preset settings, SWD","noisy, largest",0.21
-"Preset settings, SWD","class-dependent, median",0.10
-"Preset settings, SWD","class-dependent, smallest",0.03
-"Preset settings, SWD","class-dependent, largest",0.21
-"Preset settings, SWD","10% symmetric, median",0.09
-"Preset settings, SWD","10% symmetric, smallest",0.05
-"Preset settings, SWD","10% symmetric, largest",0.19
-"Preset settings, SWD","40% symmetric, median",0.15
-"Preset settings, SWD","40% symmetric, smallest",0.05
-"Preset settings, SWD","40% symmetric, largest",0.35
-"Preset settings, CWD","clean, median",0.45
-"Preset settings, CWD","clean, smallest",0.25
-"Preset settings, CWD","clean, largest",0.68
-"Preset settings, CWD","noisy, median",0.46
-"Preset settings, CWD","noisy, smallest",0.38
-"Preset settings, CWD","noisy, largest",0.69
-"Preset settings, CWD","class-dependent, median",0.46
-"Preset settings, CWD","class-dependent, smallest",0.38
-"Preset settings, CWD","class-dependent, largest",0.69
-"Preset settings, CWD","10% symmetric, median",0.46
-"Preset settings, CWD","10% symmetric, smallest",0.37
-"Preset settings, CWD","10% symmetric, largest",0.68
-"Preset settings, CWD","40% symmetric, median",0.47
-"Preset settings, CWD","40% symmetric, smallest",0.39
-"Preset settings, CWD","40% symmetric, largest",0.71
-"Joint search, Constant","clean, median",0.10
-"Joint search, Constant","clean, smallest",0
-"Joint search, Constant","clean, largest",10.0
-"Joint search, Constant","noisy, median",1.00
-"Joint search, Constant","noisy, smallest",0
-"Joint search, Constant","noisy, largest",30.0
-"Joint search, Constant","class-dependent, median",0.30
-"Joint search, Constant","class-dependent, smallest",0
-"Joint search, Constant","class-dependent, largest",10.0
-"Joint search, Constant","10% symmetric, median",0.30
-"Joint search, Constant","10% symmetric, smallest",0
-"Joint search, Constant","10% symmetric, largest",30.0
-"Joint search, Constant","40% symmetric, median",1.00
-"Joint search, Constant","40% symmetric, smallest",0
-"Joint search, Constant","40% symmetric, largest",30.0
-"Joint search, A","clean, median",0.13
-"Joint search, A","clean, smallest",0
-"Joint search, A","clean, largest",4.86
-"Joint search, A","noisy, median",0.31
-"Joint search, A","noisy, smallest",0
-"Joint search, A","noisy, largest",21.6
-"Joint search, A","class-dependent, median",0.35
-"Joint search, A","class-dependent, smallest",0
-"Joint search, A","class-dependent, largest",14.8
-"Joint search, A","10% symmetric, median",0.21
-"Joint search, A","10% symmetric, smallest",0
-"Joint search, A","10% symmetric, largest",13.0
-"Joint search, A","40% symmetric, median",0.40
-"Joint search, A","40% symmetric, smallest",0
-"Joint search, A","40% symmetric, largest",18.6
-"Joint search, B","clean, median",0.14
-"Joint search, B","clean, smallest",0
-"Joint search, B","clean, largest",11.8
-"Joint search, B","noisy, median",0.40
-"Joint search, B","noisy, smallest",0
-"Joint search, B","noisy, largest",25.4
-"Joint search, B","class-dependent, median",0.26
-"Joint search, B","class-dependent, smallest",0
-"Joint search, B","class-dependent, largest",20.8
-"Joint search, B","10% symmetric, median",0.22
-"Joint search, B","10% symmetric, smallest",0
-"Joint search, B","10% symmetric, largest",29.8
-"Joint search, B","40% symmetric, median",0.71
-"Joint search, B","40% symmetric, smallest",0
-"Joint search, B","40% symmetric, largest",19.1
-"Joint search, AdaDecay","clean, median",0.10
-"Joint search, AdaDecay","clean, smallest",0
-"Joint search, AdaDecay","clean, largest",8.17
-"Joint search, AdaDecay","noisy, median",0.95
-"Joint search, AdaDecay","noisy, smallest",0
-"Joint search, AdaDecay","noisy, largest",29.1
-"Joint search, AdaDecay","class-dependent, median",0.78
-"Joint search, AdaDecay","class-dependent, smallest",0
-"Joint search, AdaDecay","class-dependent, largest",9.79
-"Joint search, AdaDecay","10% symmetric, median",0.76
-"Joint search, AdaDecay","10% symmetric, smallest",0
-"Joint search, AdaDecay","10% symmetric, largest",9.78
-"Joint search, AdaDecay","40% symmetric, median",0.97
-"Joint search, AdaDecay","40% symmetric, smallest",0
-"Joint search, AdaDecay","40% symmetric, largest",28.9
-"Joint search, AWD","clean, median",0.04
-"Joint search, AWD","clean, smallest",0
-"Joint search, AWD","clean, largest",14.2
-"Joint search, AWD","noisy, median",0.51
-"Joint search, AWD","noisy, smallest",0
-"Joint search, AWD","noisy, largest",13.2
-"Joint search, AWD","class-dependent, median",0.40
-"Joint search, AWD","class-dependent, smallest",0
-"Joint search, AWD","class-dependent, largest",11.4
-"Joint search, AWD","10% symmetric, median",0.18
-"Joint search, AWD","10% symmetric, smallest",0
-"Joint search, AWD","10% symmetric, largest",9.19
-"Joint search, AWD","40% symmetric, median",1.00
-"Joint search, AWD","40% symmetric, smallest",0
-"Joint search, AWD","40% symmetric, largest",10.9
-"Joint search, SWD","clean, median",0.14
-"Joint search, SWD","clean, smallest",0
-"Joint search, SWD","clean, largest",9.30
-"Joint search, SWD","noisy, median",0.46
-"Joint search, SWD","noisy, smallest",0
-"Joint search, SWD","noisy, largest",23.0
-"Joint search, SWD","class-dependent, median",0.35
-"Joint search, SWD","class-dependent, smallest",0
-"Joint search, SWD","class-dependent, largest",22.6
-"Joint search, SWD","10% symmetric, median",0.32
-"Joint search, SWD","10% symmetric, smallest",0
-"Joint search, SWD","10% symmetric, largest",27.1
-"Joint search, SWD","40% symmetric, median",1.06
-"Joint search, SWD","40% symmetric, smallest",0
-"Joint search, SWD","40% symmetric, largest",28.1
-"Joint search, CWD","clean, median",0.13
-"Joint search, CWD","clean, smallest",0
-"Joint search, CWD","clean, largest",51.3
-"Joint search, CWD","noisy, median",1.20
-"Joint search, CWD","noisy, smallest",0
-"Joint search, CWD","noisy, largest",68.2
-"Joint search, CWD","class-dependent, median",0.57
-"Joint search, CWD","class-dependent, smallest",0
-"Joint search, CWD","class-dependent, largest",45.6
-"Joint search, CWD","10% symmetric, median",0.42
-"Joint search, CWD","10% symmetric, smallest",0
-"Joint search, CWD","10% symmetric, largest",55.9
-"Joint search, CWD","40% symmetric, median",1.20
-"Joint search, CWD","40% symmetric, smallest",0
-"Joint search, CWD","40% symmetric, largest",70.1
-"Joint search, CPR","clean, median",0.17
-"Joint search, CPR","clean, smallest",0
-"Joint search, CPR","clean, largest",3.16
-"Joint search, CPR","noisy, median",0.26
-"Joint search, CPR","noisy, smallest",0
-"Joint search, CPR","noisy, largest",5.92
-"Joint search, CPR","class-dependent, median",0.30
-"Joint search, CPR","class-dependent, smallest",0
-"Joint search, CPR","class-dependent, largest",8.04
-"Joint search, CPR","10% symmetric, median",0.19
-"Joint search, CPR","10% symmetric, smallest",0
-"Joint search, CPR","10% symmetric, largest",7.37
-"Joint search, CPR","40% symmetric, median",0.22
-"Joint search, CPR","40% symmetric, smallest",0
-"Joint search, CPR","40% symmetric, largest",5.29
-"Target level 1, Constant","clean, median",1.00
-"Target level 1, Constant","clean, smallest",1.00
-"Target level 1, Constant","clean, largest",1.00
-"Target level 1, Constant","noisy, median",1.00
-"Target level 1, Constant","noisy, smallest",1.00
-"Target level 1, Constant","noisy, largest",1.00
-"Target level 1, Constant","class-dependent, median",1.00
-"Target level 1, Constant","class-dependent, smallest",1.00
-"Target level 1, Constant","class-dependent, largest",1.00
-"Target level 1, Constant","10% symmetric, median",1.00
-"Target level 1, Constant","10% symmetric, smallest",1.00
-"Target level 1, Constant","10% symmetric, largest",1.00
-"Target level 1, Constant","40% symmetric, median",1.00
-"Target level 1, Constant","40% symmetric, smallest",1.00
-"Target level 1, Constant","40% symmetric, largest",1.00
-"Target level 1, A","clean, median",1.00
-"Target level 1, A","clean, smallest",0.78
-"Target level 1, A","clean, largest",1.20
-"Target level 1, A","noisy, median",1.00
-"Target level 1, A","noisy, smallest",0.68
-"Target level 1, A","noisy, largest",1.26
-"Target level 1, A","class-dependent, median",1.00
-"Target level 1, A","class-dependent, smallest",0.81
-"Target level 1, A","class-dependent, largest",1.18
-"Target level 1, A","10% symmetric, median",1.00
-"Target level 1, A","10% symmetric, smallest",0.71
-"Target level 1, A","10% symmetric, largest",1.23
-"Target level 1, A","40% symmetric, median",1.00
-"Target level 1, A","40% symmetric, smallest",0.55
-"Target level 1, A","40% symmetric, largest",1.29
-"Target level 1, B","clean, median",1.00
-"Target level 1, B","clean, smallest",0.95
-"Target level 1, B","clean, largest",1.05
-"Target level 1, B","noisy, median",1.00
-"Target level 1, B","noisy, smallest",0.95
-"Target level 1, B","noisy, largest",1.05
-"Target level 1, B","class-dependent, median",1.00
-"Target level 1, B","class-dependent, smallest",0.95
-"Target level 1, B","class-dependent, largest",1.05
-"Target level 1, B","10% symmetric, median",1.00
-"Target level 1, B","10% symmetric, smallest",0.95
-"Target level 1, B","10% symmetric, largest",1.05
-"Target level 1, B","40% symmetric, median",1.00
-"Target level 1, B","40% symmetric, smallest",0.95
-"Target level 1, B","40% symmetric, largest",1.05
-"Target level 1, AdaDecay","clean, median",1.00
-"Target level 1, AdaDecay","clean, smallest",0.96
-"Target level 1, AdaDecay","clean, largest",1.03
-"Target level 1, AdaDecay","noisy, median",1.00
-"Target level 1, AdaDecay","noisy, smallest",0.96
-"Target level 1, AdaDecay","noisy, largest",1.04
-"Target level 1, AdaDecay","class-dependent, median",1.00
-"Target level 1, AdaDecay","class-dependent, smallest",0.95
-"Target level 1, AdaDecay","class-dependent, largest",1.04
-"Target level 1, AdaDecay","10% symmetric, median",1.00
-"Target level 1, AdaDecay","10% symmetric, smallest",0.96
-"Target level 1, AdaDecay","10% symmetric, largest",1.03
-"Target level 1, AdaDecay","40% symmetric, median",1.00
-"Target level 1, AdaDecay","40% symmetric, smallest",0.96
-"Target level 1, AdaDecay","40% symmetric, largest",1.05
-"Target level 1, AWD","clean, median",1.00
-"Target level 1, AWD","clean, smallest",0.95
-"Target level 1, AWD","clean, largest",1.05
-"Target level 1, AWD","noisy, median",1.00
-"Target level 1, AWD","noisy, smallest",0.95
-"Target level 1, AWD","noisy, largest",1.05
-"Target level 1, AWD","class-dependent, median",1.00
-"Target level 1, AWD","class-dependent, smallest",0.95
-"Target level 1, AWD","class-dependent, largest",1.05
-"Target level 1, AWD","10% symmetric, median",1.00
-"Target level 1, AWD","10% symmetric, smallest",0.95
-"Target level 1, AWD","10% symmetric, largest",1.05
-"Target level 1, AWD","40% symmetric, median",1.00
-"Target level 1, AWD","40% symmetric, smallest",0.95
-"Target level 1, AWD","40% symmetric, largest",1.05
-"Target level 1, SWD","clean, median",1.00
-"Target level 1, SWD","clean, smallest",0.95
-"Target level 1, SWD","clean, largest",1.05
-"Target level 1, SWD","noisy, median",1.00
-"Target level 1, SWD","noisy, smallest",0.95
-"Target level 1, SWD","noisy, largest",1.05
-"Target level 1, SWD","class-dependent, median",1.00
-"Target level 1, SWD","class-dependent, smallest",0.95
-"Target level 1, SWD","class-dependent, largest",1.05
-"Target level 1, SWD","10% symmetric, median",1.00
-"Target level 1, SWD","10% symmetric, smallest",0.95
-"Target level 1, SWD","10% symmetric, largest",1.05
-"Target level 1, SWD","40% symmetric, median",1.00
-"Target level 1, SWD","40% symmetric, smallest",0.95
-"Target level 1, SWD","40% symmetric, largest",1.05
-"Target level 1, CWD","clean, median",0.99
-"Target level 1, CWD","clean, smallest",0.95
-"Target level 1, CWD","clean, largest",1.05
-"Target level 1, CWD","noisy, median",0.99
-"Target level 1, CWD","noisy, smallest",0.95
-"Target level 1, CWD","noisy, largest",1.05
-"Target level 1, CWD","class-dependent, median",0.99
-"Target level 1, CWD","class-dependent, smallest",0.95
-"Target level 1, CWD","class-dependent, largest",1.04
-"Target level 1, CWD","10% symmetric, median",0.99
-"Target level 1, CWD","10% symmetric, smallest",0.95
-"Target level 1, CWD","10% symmetric, largest",1.05
-"Target level 1, CWD","40% symmetric, median",0.99
-"Target level 1, CWD","40% symmetric, smallest",0.95
-"Target level 1, CWD","40% symmetric, largest",1.05
-"Target level 3, Constant","clean, median",3.00
-"Target level 3, Constant","clean, smallest",3.00
-"Target level 3, Constant","clean, largest",3.00
-"Target level 3, Constant","noisy, median",3.00
-"Target level 3, Constant","noisy, smallest",3.00
-"Target level 3, Constant","noisy, largest",3.00
-"Target level 3, Constant","class-dependent, median",3.00
-"Target level 3, Constant","class-dependent, smallest",3.00
-"Target level 3, Constant","class-dependent, largest",3.00
-"Target level 3, Constant","10% symmetric, median",3.00
-"Target level 3, Constant","10% symmetric, smallest",3.00
-"Target level 3, Constant","10% symmetric, largest",3.00
-"Target level 3, Constant","40% symmetric, median",3.00
-"Target level 3, Constant","40% symmetric, smallest",3.00
-"Target level 3, Constant","40% symmetric, largest",3.00
-"Target level 3, A","clean, median",3.00
-"Target level 3, A","clean, smallest",2.15
-"Target level 3, A","clean, largest",3.75
-"Target level 3, A","noisy, median",2.99
-"Target level 3, A","noisy, smallest",1.42
-"Target level 3, A","noisy, largest",3.63
-"Target level 3, A","class-dependent, median",3.00
-"Target level 3, A","class-dependent, smallest",1.45
-"Target level 3, A","class-dependent, largest",3.33
-"Target level 3, A","10% symmetric, median",3.01
-"Target level 3, A","10% symmetric, smallest",2.07
-"Target level 3, A","10% symmetric, largest",3.46
-"Target level 3, A","40% symmetric, median",3.00
-"Target level 3, A","40% symmetric, smallest",1.79
-"Target level 3, A","40% symmetric, largest",3.86
-"Target level 3, B","clean, median",2.99
-"Target level 3, B","clean, smallest",1.70
-"Target level 3, B","clean, largest",3.21
-"Target level 3, B","noisy, median",2.98
-"Target level 3, B","noisy, smallest",1.22
-"Target level 3, B","noisy, largest",3.15
-"Target level 3, B","class-dependent, median",2.99
-"Target level 3, B","class-dependent, smallest",2.58
-"Target level 3, B","class-dependent, largest",3.14
-"Target level 3, B","10% symmetric, median",2.98
-"Target level 3, B","10% symmetric, smallest",1.13
-"Target level 3, B","10% symmetric, largest",3.14
-"Target level 3, B","40% symmetric, median",2.95
-"Target level 3, B","40% symmetric, smallest",0.99
-"Target level 3, B","40% symmetric, largest",3.14
-"Target level 3, AdaDecay","clean, median",3.01
-"Target level 3, AdaDecay","clean, smallest",2.86
-"Target level 3, AdaDecay","clean, largest",3.15
-"Target level 3, AdaDecay","noisy, median",3.00
-"Target level 3, AdaDecay","noisy, smallest",2.86
-"Target level 3, AdaDecay","noisy, largest",3.15
-"Target level 3, AdaDecay","class-dependent, median",3.01
-"Target level 3, AdaDecay","class-dependent, smallest",2.86
-"Target level 3, AdaDecay","class-dependent, largest",3.15
-"Target level 3, AdaDecay","10% symmetric, median",3.01
-"Target level 3, AdaDecay","10% symmetric, smallest",2.85
-"Target level 3, AdaDecay","10% symmetric, largest",3.13
-"Target level 3, AdaDecay","40% symmetric, median",2.99
-"Target level 3, AdaDecay","40% symmetric, smallest",2.85
-"Target level 3, AdaDecay","40% symmetric, largest",3.15
-"Target level 3, AWD","clean, median",2.96
-"Target level 3, AWD","clean, smallest",2.85
-"Target level 3, AWD","clean, largest",3.15
-"Target level 3, AWD","noisy, median",2.98
-"Target level 3, AWD","noisy, smallest",1.87
-"Target level 3, AWD","noisy, largest",3.15
-"Target level 3, AWD","class-dependent, median",2.98
-"Target level 3, AWD","class-dependent, smallest",2.85
-"Target level 3, AWD","class-dependent, largest",3.14
-"Target level 3, AWD","10% symmetric, median",2.98
-"Target level 3, AWD","10% symmetric, smallest",2.75
-"Target level 3, AWD","10% symmetric, largest",3.15
-"Target level 3, AWD","40% symmetric, median",2.98
-"Target level 3, AWD","40% symmetric, smallest",1.30
-"Target level 3, AWD","40% symmetric, largest",3.15
-"Target level 3, SWD","clean, median",2.99
-"Target level 3, SWD","clean, smallest",2.85
-"Target level 3, SWD","clean, largest",3.15
-"Target level 3, SWD","noisy, median",2.99
-"Target level 3, SWD","noisy, smallest",2.85
-"Target level 3, SWD","noisy, largest",3.15
-"Target level 3, SWD","class-dependent, median",2.98
-"Target level 3, SWD","class-dependent, smallest",2.85
-"Target level 3, SWD","class-dependent, largest",3.15
-"Target level 3, SWD","10% symmetric, median",2.99
-"Target level 3, SWD","10% symmetric, smallest",2.85
-"Target level 3, SWD","10% symmetric, largest",3.15
-"Target level 3, SWD","40% symmetric, median",2.99
-"Target level 3, SWD","40% symmetric, smallest",2.85
-"Target level 3, SWD","40% symmetric, largest",3.15
-"Target level 3, CWD","clean, median",2.99
-"Target level 3, CWD","clean, smallest",2.85
-"Target level 3, CWD","clean, largest",3.15
-"Target level 3, CWD","noisy, median",2.99
-"Target level 3, CWD","noisy, smallest",2.85
-"Target level 3, CWD","noisy, largest",3.15
-"Target level 3, CWD","class-dependent, median",2.98
-"Target level 3, CWD","class-dependent, smallest",2.85
-"Target level 3, CWD","class-dependent, largest",3.15
-"Target level 3, CWD","10% symmetric, median",2.99
-"Target level 3, CWD","10% symmetric, smallest",2.85
-"Target level 3, CWD","10% symmetric, largest",3.14
-"Target level 3, CWD","40% symmetric, median",2.99
-"Target level 3, CWD","40% symmetric, smallest",2.85
-"Target level 3, CWD","40% symmetric, largest",3.15
-"Preset settings with GCE, Constant","clean, median",1.00
-"Preset settings with GCE, Constant","clean, smallest",1.00
-"Preset settings with GCE, Constant","clean, largest",1.00
-"Preset settings with GCE, Constant","noisy, median",1.00
-"Preset settings with GCE, Constant","noisy, smallest",1.00
-"Preset settings with GCE, Constant","noisy, largest",1.00
-"Preset settings with GCE, A","clean, median",0.79
-"Preset settings with GCE, A","clean, smallest",0.13
-"Preset settings with GCE, A","clean, largest",3.31
-"Preset settings with GCE, A","noisy, median",0.60
-"Preset settings with GCE, A","noisy, smallest",0.16
-"Preset settings with GCE, A","noisy, largest",3.12
-"Preset settings with GCE, B","clean, median",1.67
-"Preset settings with GCE, B","clean, smallest",0.24
-"Preset settings with GCE, B","clean, largest",6.04
-"Preset settings with GCE, B","noisy, median",1.26
-"Preset settings with GCE, B","noisy, smallest",0.14
-"Preset settings with GCE, B","noisy, largest",5.35
-"Preset settings with GCE, AdaDecay","clean, median",0.78
-"Preset settings with GCE, AdaDecay","clean, smallest",0.67
-"Preset settings with GCE, AdaDecay","clean, largest",0.84
-"Preset settings with GCE, AdaDecay","noisy, median",0.79
-"Preset settings with GCE, AdaDecay","noisy, smallest",0.67
-"Preset settings with GCE, AdaDecay","noisy, largest",0.84
-"Preset settings with GCE, AWD","clean, median",0.0005
-"Preset settings with GCE, AWD","clean, smallest",0.0001
-"Preset settings with GCE, AWD","clean, largest",0.0008
-"Preset settings with GCE, AWD","noisy, median",0.0005
-"Preset settings with GCE, AWD","noisy, smallest",0.0001
-"Preset settings with GCE, AWD","noisy, largest",0.0009
-"Preset settings with GCE, SWD","clean, median",0.15
-"Preset settings with GCE, SWD","clean, smallest",0.08
-"Preset settings with GCE, SWD","clean, largest",0.38
-"Preset settings with GCE, SWD","noisy, median",0.17
-"Preset settings with GCE, SWD","noisy, smallest",0.10
-"Preset settings with GCE, SWD","noisy, largest",0.40
-"Preset settings with GCE, CWD","clean, median",0.44
-"Preset settings with GCE, CWD","clean, smallest",0.26
-"Preset settings with GCE, CWD","clean, largest",0.66
-"Preset settings with GCE, CWD","noisy, median",0.45
-"Preset settings with GCE, CWD","noisy, smallest",0.35
-"Preset settings with GCE, CWD","noisy, largest",0.68
+No decay,"Fashion-MNIST clean, accuracy",87.11 (0.64)
+No decay,"Fashion-MNIST clean, ECE",0.081
+No decay,"Fashion-MNIST noisy, accuracy",74.23 (1.24)
+No decay,"Fashion-MNIST noisy, ECE",0.172
+No decay,Electricity,69.27
+No decay,"Electricity, corrected scaling",77.50
+No decay,rotating hyperplane,82.97
+No decay,SEA,84.91
+Constant 0.01,Electricity,68.54
+Constant 0.01,"Electricity, corrected scaling",77.49
+Constant 0.01,rotating hyperplane,82.95
+Constant 0.01,SEA,84.91
+Constant 0.1,Electricity,69.27
+Constant 0.1,"Electricity, corrected scaling",77.38
+Constant 0.1,rotating hyperplane,82.89
+Constant 0.1,SEA,84.95
+Constant 1,"Fashion-MNIST clean, accuracy",85.93 (0.69)
+Constant 1,"Fashion-MNIST clean, ECE",0.015
+Constant 1,"Fashion-MNIST noisy, accuracy",77.77 (3.19)
+Constant 1,"Fashion-MNIST noisy, ECE",0.038
+Constant 1,Electricity,69.37
+Constant 1,"Electricity, corrected scaling",76.85
+Constant 1,rotating hyperplane,82.05
+Constant 1,SEA,85.06
+Constant 10,Electricity,65.18
+Constant 10,"Electricity, corrected scaling",71.60
+Constant 10,rotating hyperplane,81.06
+Constant 10,SEA,84.28
+A,"Fashion-MNIST clean, accuracy",83.81 (1.07)
+A,"Fashion-MNIST clean, ECE",0.015
+A,"Fashion-MNIST noisy, accuracy",81.93 (0.81)
+A,"Fashion-MNIST noisy, ECE",0.178
+A,Electricity,68.72
+A,"Electricity, corrected scaling",77.32
+A,rotating hyperplane,82.82
+A,SEA,84.96
+B,"Fashion-MNIST clean, accuracy",82.85 (1.73)
+B,"Fashion-MNIST clean, ECE",0.027
+B,"Fashion-MNIST noisy, accuracy",80.97 (0.86)
+B,"Fashion-MNIST noisy, ECE",0.189
+"AdaDecay, strength 0.0005",Electricity,68.65
+"AdaDecay, strength 0.0005","Electricity, corrected scaling",77.51
+"AdaDecay, strength 0.0005",rotating hyperplane,82.96
+"AdaDecay, strength 0.0005",SEA,84.91
+"AdaDecay, strength 1","Fashion-MNIST clean, accuracy",85.08 (0.54)
+"AdaDecay, strength 1","Fashion-MNIST clean, ECE",0.016
+"AdaDecay, strength 1","Fashion-MNIST noisy, accuracy",77.68 (2.70)
+"AdaDecay, strength 1","Fashion-MNIST noisy, ECE",0.048
+"AdaDecay, strength 1",Electricity,69.51
+"AdaDecay, strength 1","Electricity, corrected scaling",76.81
+"AdaDecay, strength 1",rotating hyperplane,81.85
+"AdaDecay, strength 1",SEA,84.99
+AWD,"Fashion-MNIST clean, accuracy",87.05 (0.78)
+AWD,"Fashion-MNIST clean, ECE",0.084
+AWD,"Fashion-MNIST noisy, accuracy",73.47 (2.25)
+AWD,"Fashion-MNIST noisy, ECE",0.171
+SWD,"Fashion-MNIST clean, accuracy",86.62 (1.06)
+SWD,"Fashion-MNIST clean, ECE",0.073
+SWD,"Fashion-MNIST noisy, accuracy",74.42 (0.93)
+SWD,"Fashion-MNIST noisy, ECE",0.144
+CWD,"Fashion-MNIST clean, accuracy",86.92 (1.16)
+CWD,"Fashion-MNIST clean, ECE",0.042
+CWD,"Fashion-MNIST noisy, accuracy",73.90 (0.25)
+CWD,"Fashion-MNIST noisy, ECE",0.107
