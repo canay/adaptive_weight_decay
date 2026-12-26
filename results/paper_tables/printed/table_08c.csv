@@ -1,0 +1,7 @@
+method and condition,labels,mean,90% t interval,raw p,met,"calibration error, R","calibration error, method"
+"Its own last weights, above 0, noisy",clean,no condition,,,,0.097,0.102
+"Its own last weights, above 0, noisy",noisy,0.63,"[0.42, 0.85]",1.6e-5,yes,0.073,0.081
+"Same with cross-entropy, above 0, noisy",clean,no condition,,,,0.097,0.033
+"Same with cross-entropy, above 0, noisy",noisy,0.83,"[0.23, 1.44]",0.013,yes,0.073,0.143
+"Averaged searched constant, above -0.5, both",clean,-1.24,"[-1.96, -0.52]",0.955,no,0.097,0.029
+"Averaged searched constant, above -0.5, both",noisy,-0.67,"[-1.16, -0.18]",0.717,no,0.073,0.152

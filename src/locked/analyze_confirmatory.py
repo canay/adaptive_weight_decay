@@ -184,7 +184,7 @@ def main() -> None:
         "# Confirmatory Analysis Report",
         "",
         "Date/time: 2026-08-26 14:11 +03:00  ",
-        "Operation ID: `F06-NOVELTY-ACCEPTABILITY-UPGRADE-20260826-01`",
+        "Protocol: `MD/02_design/ANALYSIS_AMENDMENT_20260826.md`",
         "",
         "Verdict: `COMPLETE / CLAIM_GATE_EVALUATED`.",
         "",
@@ -235,7 +235,7 @@ def main() -> None:
         "",
         "## Non-claim boundary",
         "",
-        "This tabular layer does not close the architecture layer, theory proof, validation-tuned cost integration, manuscript revision, or reference-integrity gate.",
+        "This tabular layer does not close the architecture layer, theory proof, validation-tuned cost integration, or reference-integrity gate.",
         "",
     ]
     atomic_text(OUT / "ANALYSIS_REPORT.md", "\n".join(lines))

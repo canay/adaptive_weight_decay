@@ -1,7 +1,6 @@
-# Analysis Amendment — Independence-Safe Claim Gate
+# Analysis Amendment: Independence-Safe Claim Gate
 
 Date/time: 2026-08-26 14:11 +03:00  
-Operation ID: `F06-NOVELTY-ACCEPTABILITY-UPGRADE-20260826-01`
 
 Status: `FROZEN_AFTER_COMPUTE_BEFORE_RESULT_INSPECTION`.  
 Raw result identity seen before this amendment: row count 810, byte count

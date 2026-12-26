@@ -1,0 +1,88 @@
+{
+ "conditions": [
+  "worst"
+ ],
+ "config": {
+  "amp": true,
+  "batch": 128,
+  "blocks": [
+   2,
+   2,
+   2,
+   2
+  ],
+  "channels_last": true,
+  "checkpoint": 10,
+  "classes": 10,
+  "deterministic": true,
+  "epochs": 100,
+  "lr": 0.001,
+  "width": 64
+ },
+ "data": {
+  "classes": 10,
+  "files": {
+   "labels.npz": "1304d8448807575d76a3c3256fd0c501188fa23bab51a2201a4727de916b3df6",
+   "test.npz": "6069ba3b95e5c663edab6dcc182d4adbb237b245ba2f35c77ec9cb64fd497dbc",
+   "train.npz": "f2ee62b8dae45fd8334644490a7e3dbce96fb31cc00d7d6c2978bce06782c848"
+  },
+  "held_out": {
+   "clean": 5000,
+   "random1": 5000,
+   "worst": 4999
+  },
+  "lock_sha256": "6d77de3cb58b26b3fec661c421bebea3b68cc0201cf32eaf64a15363031eaa05",
+  "mean": [
+   0.4913996786152028,
+   0.4821584083946074,
+   0.4465309144454644
+  ],
+  "prepared_at": "2026-12-21T10:57:24+03:00",
+  "sd": [
+   0.24703223246326983,
+   0.2434851280000544,
+   0.26158784172796695
+  ],
+  "sources": {
+   "CIFAR-10_human.pt": "873e69c39cb9b5e97fb6bae2d60bb59b38a5cbc31d2b868f7903dcb2b9dd2310",
+   "cifar-10-python.tar.gz": "6d958be074577803d12ecdefd02955f39262c83c16fe9348329d7fe0b5c001ce"
+  },
+  "test_images": 10000,
+  "train_images": 50000,
+  "wrong_labels": {
+   "clean": 0.0,
+   "random1": 0.17234,
+   "worst": 0.40208
+  }
+ },
+ "environment": {
+  "cpu": "Intel(R) Xeon(R) Gold 6148 CPU @ 2.40GHz",
+  "cuda": "12.6",
+  "cudnn": 91002,
+  "device": "Tesla V100-SXM2-16GB",
+  "image": "39345ea9fc5e7a59df66dbedfd716afcf9fad5f28016557c001117448486c69e",
+  "instructions": "AVX512",
+  "machine": "x86_64",
+  "numpy": "2.3.5",
+  "python": "3.12.12",
+  "system": "Linux",
+  "torch": "2.11.0+cu126"
+ },
+ "image_digest_file": "e31de3e9adeeeae452af929f3fe5aae45de4e899f129a583afb3a5bc0faf33d7",
+ "lock": "6d77de3cb58b26b3fec661c421bebea3b68cc0201cf32eaf64a15363031eaa05",
+ "lock_published": "6d77de3cb58b26b3fec661c421bebea3b68cc0201cf32eaf64a15363031eaa05",
+ "programs": {
+  "cifar_analyze.py": "16dbdf95e990ba8a5b4b268d3d89e3a5e0ba67673dba8bda21ea75f7e084f5d5",
+  "cifar_data.py": "86774927aaec4dba6c234939b95ad0dd7b5e000372fbf287ba8c1c45e0c51be1",
+  "cifar_plan.py": "1cb2de1a3b66188a7d673eadc6b49dab4902fbd610614f35c19eb8832343e749",
+  "cifar_run.py": "ac65afb34e07ff3836d696b1aea4c3b5b966f7c15010b6e3b73b1b881c6b0c8a",
+  "cifar_score.py": "3bd63ba2f8664a7a663ed55b4d03e4a7aec1fa7c046c9d261f3cfb8dc18585af",
+  "cifar_train.py": "871da0f342c380ac30c61f851afe98fa6128e88f9d8c11537de9d7032323dfdc",
+  "core.py": "1fb1d2709e0dc148ab85439dd3cba9c8c6f7b2c2077c112d11c7d16512484366",
+  "data.py": "11f669da78b6c36f20adde01fce0603190b9f9518ff19bc12e2fce0f2ca5a944",
+  "plan.py": "f14cf94da6540855619bb27bf92d928282ef854768cf891b583fba3f9286f942",
+  "tuning.py": "983a0e6e8ea28b09d1bf76858158147a48af906d10e20d0ea8fcd14b84a7807d",
+  "verify.py": "fbe5cd334def33ae04745947633f8b1b04c27428a7e4c9728a5192b670d0b19d"
+ },
+ "role": "main"
+}

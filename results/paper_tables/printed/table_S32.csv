@@ -1,0 +1,124 @@
+row,column,value
+Clean labels,"AdaDecay, tensor 1",1.00
+Clean labels,"AdaDecay, tensor 2",1.07
+Clean labels,"AdaDecay, tensor 3",0.99
+Clean labels,"AdaDecay, tensor 4",1.14
+Clean labels,"AdaDecay, tensor 5",1.10
+Clean labels,"AdaDecay, tensor 6",1.24
+Clean labels,"CWD, tensor 1",1.03
+Clean labels,"CWD, tensor 2",1.03
+Clean labels,"CWD, tensor 3",0.99
+Clean labels,"CWD, tensor 4",1.00
+Clean labels,"CWD, tensor 5",0.74
+Clean labels,"CWD, tensor 6",1.07
+Clean labels,"CPR, tensor 1",0.77
+Clean labels,"CPR, tensor 3",1.19
+Clean labels,"CPR, tensor 5",1.87
+Symmetric 20%,"AdaDecay, tensor 1",1.00
+Symmetric 20%,"AdaDecay, tensor 2",1.07
+Symmetric 20%,"AdaDecay, tensor 3",0.99
+Symmetric 20%,"AdaDecay, tensor 4",1.14
+Symmetric 20%,"AdaDecay, tensor 5",1.11
+Symmetric 20%,"AdaDecay, tensor 6",1.24
+Symmetric 20%,"CWD, tensor 1",1.00
+Symmetric 20%,"CWD, tensor 2",1.00
+Symmetric 20%,"CWD, tensor 3",1.00
+Symmetric 20%,"CWD, tensor 4",0.96
+Symmetric 20%,"CWD, tensor 5",0.84
+Symmetric 20%,"CWD, tensor 6",1.04
+Symmetric 20%,"CPR, tensor 1",0.75
+Symmetric 20%,"CPR, tensor 3",1.21
+Symmetric 20%,"CPR, tensor 5",1.73
+Class-dependent 20%,"AdaDecay, tensor 1",1.00
+Class-dependent 20%,"AdaDecay, tensor 2",1.07
+Class-dependent 20%,"AdaDecay, tensor 3",0.99
+Class-dependent 20%,"AdaDecay, tensor 4",1.14
+Class-dependent 20%,"AdaDecay, tensor 5",1.13
+Class-dependent 20%,"AdaDecay, tensor 6",1.24
+Class-dependent 20%,"CWD, tensor 1",1.00
+Class-dependent 20%,"CWD, tensor 2",0.98
+Class-dependent 20%,"CWD, tensor 3",1.01
+Class-dependent 20%,"CWD, tensor 4",0.95
+Class-dependent 20%,"CWD, tensor 5",0.86
+Class-dependent 20%,"CWD, tensor 6",1.03
+Class-dependent 20%,"CPR, tensor 1",0.73
+Class-dependent 20%,"CPR, tensor 3",1.20
+Class-dependent 20%,"CPR, tensor 5",1.79
+Symmetric 10%,"AdaDecay, tensor 1",1.00
+Symmetric 10%,"AdaDecay, tensor 2",1.08
+Symmetric 10%,"AdaDecay, tensor 3",0.99
+Symmetric 10%,"AdaDecay, tensor 4",1.14
+Symmetric 10%,"AdaDecay, tensor 5",1.13
+Symmetric 10%,"AdaDecay, tensor 6",1.26
+Symmetric 10%,"CWD, tensor 1",1.01
+Symmetric 10%,"CWD, tensor 2",1.00
+Symmetric 10%,"CWD, tensor 3",1.00
+Symmetric 10%,"CWD, tensor 4",0.96
+Symmetric 10%,"CWD, tensor 5",0.83
+Symmetric 10%,"CWD, tensor 6",1.05
+Symmetric 10%,"CPR, tensor 1",0.76
+Symmetric 10%,"CPR, tensor 3",1.22
+Symmetric 10%,"CPR, tensor 5",1.86
+Symmetric 40%,"AdaDecay, tensor 1",1.00
+Symmetric 40%,"AdaDecay, tensor 2",1.07
+Symmetric 40%,"AdaDecay, tensor 3",0.99
+Symmetric 40%,"AdaDecay, tensor 4",1.11
+Symmetric 40%,"AdaDecay, tensor 5",1.09
+Symmetric 40%,"AdaDecay, tensor 6",1.25
+Symmetric 40%,"CWD, tensor 1",0.98
+Symmetric 40%,"CWD, tensor 2",0.96
+Symmetric 40%,"CWD, tensor 3",1.02
+Symmetric 40%,"CWD, tensor 4",0.95
+Symmetric 40%,"CWD, tensor 5",0.94
+Symmetric 40%,"CWD, tensor 6",1.03
+Symmetric 40%,"CPR, tensor 1",0.82
+Symmetric 40%,"CPR, tensor 3",1.18
+Symmetric 40%,"CPR, tensor 5",1.53
+"Rate 0.001, clean labels","AdaDecay, tensor 1",1.00
+"Rate 0.001, clean labels","AdaDecay, tensor 2",1.08
+"Rate 0.001, clean labels","AdaDecay, tensor 3",0.99
+"Rate 0.001, clean labels","AdaDecay, tensor 4",1.14
+"Rate 0.001, clean labels","AdaDecay, tensor 5",1.14
+"Rate 0.001, clean labels","AdaDecay, tensor 6",1.26
+"Rate 0.001, clean labels","CWD, tensor 1",1.04
+"Rate 0.001, clean labels","CWD, tensor 2",1.05
+"Rate 0.001, clean labels","CWD, tensor 3",0.97
+"Rate 0.001, clean labels","CWD, tensor 4",1.04
+"Rate 0.001, clean labels","CWD, tensor 5",0.60
+"Rate 0.001, clean labels","CWD, tensor 6",1.12
+"Rate 0.001, symmetric 20%","AdaDecay, tensor 1",1.00
+"Rate 0.001, symmetric 20%","AdaDecay, tensor 2",1.07
+"Rate 0.001, symmetric 20%","AdaDecay, tensor 3",0.99
+"Rate 0.001, symmetric 20%","AdaDecay, tensor 4",1.12
+"Rate 0.001, symmetric 20%","AdaDecay, tensor 5",1.13
+"Rate 0.001, symmetric 20%","AdaDecay, tensor 6",1.27
+"Rate 0.001, symmetric 20%","CWD, tensor 1",1.02
+"Rate 0.001, symmetric 20%","CWD, tensor 2",1.04
+"Rate 0.001, symmetric 20%","CWD, tensor 3",0.99
+"Rate 0.001, symmetric 20%","CWD, tensor 4",1.02
+"Rate 0.001, symmetric 20%","CWD, tensor 5",0.72
+"Rate 0.001, symmetric 20%","CWD, tensor 6",1.10
+"Wide network, clean labels","AdaDecay, tensor 1",1.01
+"Wide network, clean labels","AdaDecay, tensor 2",1.09
+"Wide network, clean labels","AdaDecay, tensor 3",1.00
+"Wide network, clean labels","AdaDecay, tensor 4",1.17
+"Wide network, clean labels","AdaDecay, tensor 5",1.14
+"Wide network, clean labels","AdaDecay, tensor 6",1.29
+"Wide network, clean labels","CWD, tensor 1",0.99
+"Wide network, clean labels","CWD, tensor 2",0.93
+"Wide network, clean labels","CWD, tensor 3",1.00
+"Wide network, clean labels","CWD, tensor 4",0.97
+"Wide network, clean labels","CWD, tensor 5",0.82
+"Wide network, clean labels","CWD, tensor 6",0.99
+"Wide network, symmetric 20%","AdaDecay, tensor 1",1.03
+"Wide network, symmetric 20%","AdaDecay, tensor 2",1.09
+"Wide network, symmetric 20%","AdaDecay, tensor 3",0.99
+"Wide network, symmetric 20%","AdaDecay, tensor 4",1.15
+"Wide network, symmetric 20%","AdaDecay, tensor 5",1.11
+"Wide network, symmetric 20%","AdaDecay, tensor 6",1.32
+"Wide network, symmetric 20%","CWD, tensor 1",0.92
+"Wide network, symmetric 20%","CWD, tensor 2",0.87
+"Wide network, symmetric 20%","CWD, tensor 3",1.01
+"Wide network, symmetric 20%","CWD, tensor 4",0.95
+"Wide network, symmetric 20%","CWD, tensor 5",0.97
+"Wide network, symmetric 20%","CWD, tensor 6",0.90

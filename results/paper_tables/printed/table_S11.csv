@@ -1,0 +1,121 @@
+row,column,value
+"Cost of the common target, Holm over 16, AdaDecay, target minus preset settings, clean",mean,-1.09
+"Cost of the common target, Holm over 16, AdaDecay, target minus preset settings, clean",95% interval,"[-1.60, -0.63]"
+"Cost of the common target, Holm over 16, AdaDecay, target minus preset settings, clean",positive,3/28
+"Cost of the common target, Holm over 16, AdaDecay, target minus preset settings, clean",raw p,2.3e-5
+"Cost of the common target, Holm over 16, AdaDecay, target minus preset settings, clean",Holm p,0.00032
+"Cost of the common target, Holm over 16, AdaDecay, target minus preset settings, clean",result,shown
+"Cost of the common target, Holm over 16, AdaDecay, target minus preset settings, noisy",mean,-0.42
+"Cost of the common target, Holm over 16, AdaDecay, target minus preset settings, noisy",95% interval,"[-1.08, 0.33]"
+"Cost of the common target, Holm over 16, AdaDecay, target minus preset settings, noisy",positive,9/28
+"Cost of the common target, Holm over 16, AdaDecay, target minus preset settings, noisy",raw p,0.255
+"Cost of the common target, Holm over 16, AdaDecay, target minus preset settings, noisy",Holm p,1.000
+"Cost of the common target, Holm over 16, AdaDecay, target minus preset settings, noisy",result,not shown
+"Cost of the common target, Holm over 16, AdaDecay, target minus search of the strength, clean",mean,-1.70
+"Cost of the common target, Holm over 16, AdaDecay, target minus search of the strength, clean",95% interval,"[-2.54, -0.96]"
+"Cost of the common target, Holm over 16, AdaDecay, target minus search of the strength, clean",positive,5/28
+"Cost of the common target, Holm over 16, AdaDecay, target minus search of the strength, clean",raw p,6.6e-6
+"Cost of the common target, Holm over 16, AdaDecay, target minus search of the strength, clean",Holm p,0.00011
+"Cost of the common target, Holm over 16, AdaDecay, target minus search of the strength, clean",result,shown
+"Cost of the common target, Holm over 16, AdaDecay, target minus search of the strength, noisy",mean,-1.48
+"Cost of the common target, Holm over 16, AdaDecay, target minus search of the strength, noisy",95% interval,"[-2.20, -0.79]"
+"Cost of the common target, Holm over 16, AdaDecay, target minus search of the strength, noisy",positive,6/28
+"Cost of the common target, Holm over 16, AdaDecay, target minus search of the strength, noisy",raw p,0.00024
+"Cost of the common target, Holm over 16, AdaDecay, target minus search of the strength, noisy",Holm p,0.002
+"Cost of the common target, Holm over 16, AdaDecay, target minus search of the strength, noisy",result,shown
+"Cost of the common target, Holm over 16, AWD, target minus preset settings, clean",mean,-0.92
+"Cost of the common target, Holm over 16, AWD, target minus preset settings, clean",95% interval,"[-1.86, 0.01]"
+"Cost of the common target, Holm over 16, AWD, target minus preset settings, clean",positive,9/28
+"Cost of the common target, Holm over 16, AWD, target minus preset settings, clean",raw p,0.066
+"Cost of the common target, Holm over 16, AWD, target minus preset settings, clean",Holm p,0.331
+"Cost of the common target, Holm over 16, AWD, target minus preset settings, clean",result,not shown
+"Cost of the common target, Holm over 16, AWD, target minus preset settings, noisy",mean,0.56
+"Cost of the common target, Holm over 16, AWD, target minus preset settings, noisy",95% interval,"[-0.77, 1.98]"
+"Cost of the common target, Holm over 16, AWD, target minus preset settings, noisy",positive,14/28
+"Cost of the common target, Holm over 16, AWD, target minus preset settings, noisy",raw p,0.439
+"Cost of the common target, Holm over 16, AWD, target minus preset settings, noisy",Holm p,1.000
+"Cost of the common target, Holm over 16, AWD, target minus preset settings, noisy",result,not shown
+"Cost of the common target, Holm over 16, AWD, target minus search of the strength, clean",mean,-1.36
+"Cost of the common target, Holm over 16, AWD, target minus search of the strength, clean",95% interval,"[-2.09, -0.76]"
+"Cost of the common target, Holm over 16, AWD, target minus search of the strength, clean",positive,4/28
+"Cost of the common target, Holm over 16, AWD, target minus search of the strength, clean",raw p,1.6e-5
+"Cost of the common target, Holm over 16, AWD, target minus search of the strength, clean",Holm p,0.00024
+"Cost of the common target, Holm over 16, AWD, target minus search of the strength, clean",result,shown
+"Cost of the common target, Holm over 16, AWD, target minus search of the strength, noisy",mean,-1.59
+"Cost of the common target, Holm over 16, AWD, target minus search of the strength, noisy",95% interval,"[-2.35, -0.89]"
+"Cost of the common target, Holm over 16, AWD, target minus search of the strength, noisy",positive,7/28
+"Cost of the common target, Holm over 16, AWD, target minus search of the strength, noisy",raw p,0.00016
+"Cost of the common target, Holm over 16, AWD, target minus search of the strength, noisy",Holm p,0.002
+"Cost of the common target, Holm over 16, AWD, target minus search of the strength, noisy",result,shown
+"Cost of the common target, Holm over 16, SWD, target minus preset settings, clean",mean,-0.96
+"Cost of the common target, Holm over 16, SWD, target minus preset settings, clean",95% interval,"[-1.75, -0.19]"
+"Cost of the common target, Holm over 16, SWD, target minus preset settings, clean",positive,8/28
+"Cost of the common target, Holm over 16, SWD, target minus preset settings, clean",raw p,0.023
+"Cost of the common target, Holm over 16, SWD, target minus preset settings, clean",Holm p,0.181
+"Cost of the common target, Holm over 16, SWD, target minus preset settings, clean",result,not shown
+"Cost of the common target, Holm over 16, SWD, target minus preset settings, noisy",mean,0.19
+"Cost of the common target, Holm over 16, SWD, target minus preset settings, noisy",95% interval,"[-0.89, 1.32]"
+"Cost of the common target, Holm over 16, SWD, target minus preset settings, noisy",positive,14/28
+"Cost of the common target, Holm over 16, SWD, target minus preset settings, noisy",raw p,0.745
+"Cost of the common target, Holm over 16, SWD, target minus preset settings, noisy",Holm p,1.000
+"Cost of the common target, Holm over 16, SWD, target minus preset settings, noisy",result,not shown
+"Cost of the common target, Holm over 16, SWD, target minus search of the strength, clean",mean,-1.16
+"Cost of the common target, Holm over 16, SWD, target minus search of the strength, clean",95% interval,"[-1.81, -0.59]"
+"Cost of the common target, Holm over 16, SWD, target minus search of the strength, clean",positive,7/28
+"Cost of the common target, Holm over 16, SWD, target minus search of the strength, clean",raw p,0.00021
+"Cost of the common target, Holm over 16, SWD, target minus search of the strength, clean",Holm p,0.002
+"Cost of the common target, Holm over 16, SWD, target minus search of the strength, clean",result,shown
+"Cost of the common target, Holm over 16, SWD, target minus search of the strength, noisy",mean,-1.74
+"Cost of the common target, Holm over 16, SWD, target minus search of the strength, noisy",95% interval,"[-2.52, -1.03]"
+"Cost of the common target, Holm over 16, SWD, target minus search of the strength, noisy",positive,6/28
+"Cost of the common target, Holm over 16, SWD, target minus search of the strength, noisy",raw p,3.5e-5
+"Cost of the common target, Holm over 16, SWD, target minus search of the strength, noisy",Holm p,0.00046
+"Cost of the common target, Holm over 16, SWD, target minus search of the strength, noisy",result,shown
+"Cost of the common target, Holm over 16, CWD, target minus preset settings, clean",mean,-0.36
+"Cost of the common target, Holm over 16, CWD, target minus preset settings, clean",95% interval,"[-0.71, 0.00]"
+"Cost of the common target, Holm over 16, CWD, target minus preset settings, clean",positive,7/28
+"Cost of the common target, Holm over 16, CWD, target minus preset settings, clean",raw p,0.051
+"Cost of the common target, Holm over 16, CWD, target minus preset settings, clean",Holm p,0.310
+"Cost of the common target, Holm over 16, CWD, target minus preset settings, clean",result,not shown
+"Cost of the common target, Holm over 16, CWD, target minus preset settings, noisy",mean,-0.01
+"Cost of the common target, Holm over 16, CWD, target minus preset settings, noisy",95% interval,"[-0.57, 0.57]"
+"Cost of the common target, Holm over 16, CWD, target minus preset settings, noisy",positive,12/28
+"Cost of the common target, Holm over 16, CWD, target minus preset settings, noisy",raw p,0.966
+"Cost of the common target, Holm over 16, CWD, target minus preset settings, noisy",Holm p,1.000
+"Cost of the common target, Holm over 16, CWD, target minus preset settings, noisy",result,not shown
+"Cost of the common target, Holm over 16, CWD, target minus search of the strength, clean",mean,-0.63
+"Cost of the common target, Holm over 16, CWD, target minus search of the strength, clean",95% interval,"[-1.03, -0.30]"
+"Cost of the common target, Holm over 16, CWD, target minus search of the strength, clean",positive,7/28
+"Cost of the common target, Holm over 16, CWD, target minus search of the strength, clean",raw p,0.00037
+"Cost of the common target, Holm over 16, CWD, target minus search of the strength, clean",Holm p,0.003
+"Cost of the common target, Holm over 16, CWD, target minus search of the strength, clean",result,shown
+"Cost of the common target, Holm over 16, CWD, target minus search of the strength, noisy",mean,-0.90
+"Cost of the common target, Holm over 16, CWD, target minus search of the strength, noisy",95% interval,"[-1.86, -0.10]"
+"Cost of the common target, Holm over 16, CWD, target minus search of the strength, noisy",positive,11/28
+"Cost of the common target, Holm over 16, CWD, target minus search of the strength, noisy",raw p,0.044
+"Cost of the common target, Holm over 16, CWD, target minus search of the strength, noisy",Holm p,0.310
+"Cost of the common target, Holm over 16, CWD, target minus search of the strength, noisy",result,not shown
+"Range between the most and the least accurate of the six rules and the constant, Holm over 4, Range at target level 1 minus range at the preset settings, clean",mean,-1.70
+"Range between the most and the least accurate of the six rules and the constant, Holm over 4, Range at target level 1 minus range at the preset settings, clean",95% interval,"[-2.46, -1.08]"
+"Range between the most and the least accurate of the six rules and the constant, Holm over 4, Range at target level 1 minus range at the preset settings, clean",positive,0/28
+"Range between the most and the least accurate of the six rules and the constant, Holm over 4, Range at target level 1 minus range at the preset settings, clean",raw p,7.5e-9
+"Range between the most and the least accurate of the six rules and the constant, Holm over 4, Range at target level 1 minus range at the preset settings, clean",Holm p,3.0e-8
+"Range between the most and the least accurate of the six rules and the constant, Holm over 4, Range at target level 1 minus range at the preset settings, clean",result,shown
+"Range between the most and the least accurate of the six rules and the constant, Holm over 4, Range at target level 1 minus range at the preset settings, noisy",mean,-1.85
+"Range between the most and the least accurate of the six rules and the constant, Holm over 4, Range at target level 1 minus range at the preset settings, noisy",95% interval,"[-2.76, -1.05]"
+"Range between the most and the least accurate of the six rules and the constant, Holm over 4, Range at target level 1 minus range at the preset settings, noisy",positive,3/28
+"Range between the most and the least accurate of the six rules and the constant, Holm over 4, Range at target level 1 minus range at the preset settings, noisy",raw p,1.5e-5
+"Range between the most and the least accurate of the six rules and the constant, Holm over 4, Range at target level 1 minus range at the preset settings, noisy",Holm p,4.5e-5
+"Range between the most and the least accurate of the six rules and the constant, Holm over 4, Range at target level 1 minus range at the preset settings, noisy",result,shown
+"Range between the most and the least accurate of the six rules and the constant, Holm over 4, Range at target level 3 minus range at the preset settings, clean",mean,0.32
+"Range between the most and the least accurate of the six rules and the constant, Holm over 4, Range at target level 3 minus range at the preset settings, clean",95% interval,"[-0.62, 1.43]"
+"Range between the most and the least accurate of the six rules and the constant, Holm over 4, Range at target level 3 minus range at the preset settings, clean",positive,13/28
+"Range between the most and the least accurate of the six rules and the constant, Holm over 4, Range at target level 3 minus range at the preset settings, clean",raw p,0.572
+"Range between the most and the least accurate of the six rules and the constant, Holm over 4, Range at target level 3 minus range at the preset settings, clean",Holm p,0.733
+"Range between the most and the least accurate of the six rules and the constant, Holm over 4, Range at target level 3 minus range at the preset settings, clean",result,not shown
+"Range between the most and the least accurate of the six rules and the constant, Holm over 4, Range at target level 3 minus range at the preset settings, noisy",mean,0.79
+"Range between the most and the least accurate of the six rules and the constant, Holm over 4, Range at target level 3 minus range at the preset settings, noisy",95% interval,"[-0.69, 2.44]"
+"Range between the most and the least accurate of the six rules and the constant, Holm over 4, Range at target level 3 minus range at the preset settings, noisy",positive,17/28
+"Range between the most and the least accurate of the six rules and the constant, Holm over 4, Range at target level 3 minus range at the preset settings, noisy",raw p,0.366
+"Range between the most and the least accurate of the six rules and the constant, Holm over 4, Range at target level 3 minus range at the preset settings, noisy",Holm p,0.733
+"Range between the most and the least accurate of the six rules and the constant, Holm over 4, Range at target level 3 minus range at the preset settings, noisy",result,not shown

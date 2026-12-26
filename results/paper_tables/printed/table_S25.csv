@@ -1,0 +1,117 @@
+row,column,value
+Constant,"Preset settings, 0%",81.45
+Constant,"Preset settings, 10%",80.07
+Constant,"Preset settings, 20%",78.59
+Constant,"Preset settings, 40%",72.38
+Constant,"Joint search, 0%",82.11
+Constant,"Joint search, 10%",80.89
+Constant,"Joint search, 20%",80.06
+Constant,"Joint search, 40%",74.49
+Constant,"Target level 1, 0%",81.45
+Constant,"Target level 1, 10%",80.07
+Constant,"Target level 1, 20%",78.59
+Constant,"Target level 1, 40%",72.38
+Constant,"Target level 3, 0%",80.08
+Constant,"Target level 3, 10%",79.00
+Constant,"Target level 3, 20%",77.97
+Constant,"Target level 3, 40%",72.58
+A,"Preset settings, 0%",81.38
+A,"Preset settings, 10%",80.38
+A,"Preset settings, 20%",79.16
+A,"Preset settings, 40%",72.21
+A,"Joint search, 0%",82.09
+A,"Joint search, 10%",81.16
+A,"Joint search, 20%",79.90
+A,"Joint search, 40%",73.83
+A,"Target level 1, 0%",81.32
+A,"Target level 1, 10%",79.92
+A,"Target level 1, 20%",78.30
+A,"Target level 1, 40%",71.60
+A,"Target level 3, 0%",78.95
+A,"Target level 3, 10%",77.63
+A,"Target level 3, 20%",75.94
+A,"Target level 3, 40%",64.41
+B,"Preset settings, 0%",80.31
+B,"Preset settings, 10%",79.51
+B,"Preset settings, 20%",78.83
+B,"Preset settings, 40%",72.15
+B,"Joint search, 0%",81.95
+B,"Joint search, 10%",81.16
+B,"Joint search, 20%",80.23
+B,"Joint search, 40%",74.11
+B,"Target level 1, 0%",81.39
+B,"Target level 1, 10%",80.08
+B,"Target level 1, 20%",78.74
+B,"Target level 1, 40%",72.76
+B,"Target level 3, 0%",79.89
+B,"Target level 3, 10%",78.92
+B,"Target level 3, 20%",77.97
+B,"Target level 3, 40%",72.86
+AdaDecay,"Preset settings, 0%",81.44
+AdaDecay,"Preset settings, 10%",80.10
+AdaDecay,"Preset settings, 20%",78.53
+AdaDecay,"Preset settings, 40%",72.31
+AdaDecay,"Joint search, 0%",82.08
+AdaDecay,"Joint search, 10%",81.16
+AdaDecay,"Joint search, 20%",80.05
+AdaDecay,"Joint search, 40%",74.79
+AdaDecay,"Target level 1, 0%",81.23
+AdaDecay,"Target level 1, 10%",79.92
+AdaDecay,"Target level 1, 20%",78.54
+AdaDecay,"Target level 1, 40%",72.64
+AdaDecay,"Target level 3, 0%",79.47
+AdaDecay,"Target level 3, 10%",78.54
+AdaDecay,"Target level 3, 20%",77.67
+AdaDecay,"Target level 3, 40%",72.74
+AWD,"Preset settings, 0%",81.64
+AWD,"Preset settings, 10%",79.89
+AWD,"Preset settings, 20%",77.71
+AWD,"Preset settings, 40%",68.51
+AWD,"Joint search, 0%",82.13
+AWD,"Joint search, 10%",81.14
+AWD,"Joint search, 20%",80.08
+AWD,"Joint search, 40%",74.26
+AWD,"Target level 1, 0%",81.39
+AWD,"Target level 1, 10%",80.02
+AWD,"Target level 1, 20%",78.62
+AWD,"Target level 1, 40%",72.70
+AWD,"Target level 3, 0%",80.05
+AWD,"Target level 3, 10%",78.90
+AWD,"Target level 3, 20%",77.91
+AWD,"Target level 3, 40%",72.66
+SWD,"Preset settings, 0%",81.78
+SWD,"Preset settings, 10%",80.22
+SWD,"Preset settings, 20%",78.08
+SWD,"Preset settings, 40%",69.90
+SWD,"Joint search, 0%",82.02
+SWD,"Joint search, 10%",81.17
+SWD,"Joint search, 20%",80.18
+SWD,"Joint search, 40%",73.61
+SWD,"Target level 1, 0%",81.47
+SWD,"Target level 1, 10%",80.09
+SWD,"Target level 1, 20%",78.49
+SWD,"Target level 1, 40%",72.31
+SWD,"Target level 3, 0%",80.18
+SWD,"Target level 3, 10%",79.16
+SWD,"Target level 3, 20%",78.05
+SWD,"Target level 3, 40%",72.41
+CWD,"Preset settings, 0%",81.82
+CWD,"Preset settings, 10%",80.32
+CWD,"Preset settings, 20%",78.42
+CWD,"Preset settings, 40%",71.15
+CWD,"Joint search, 0%",82.10
+CWD,"Joint search, 10%",80.79
+CWD,"Joint search, 20%",79.52
+CWD,"Joint search, 40%",73.48
+CWD,"Target level 1, 0%",81.71
+CWD,"Target level 1, 10%",80.19
+CWD,"Target level 1, 20%",78.54
+CWD,"Target level 1, 40%",72.12
+CWD,"Target level 3, 0%",81.20
+CWD,"Target level 3, 10%",79.67
+CWD,"Target level 3, 20%",78.28
+CWD,"Target level 3, 40%",72.74
+No decay,"Preset settings, 0%",81.64
+No decay,"Preset settings, 10%",79.90
+No decay,"Preset settings, 20%",77.70
+No decay,"Preset settings, 40%",68.44

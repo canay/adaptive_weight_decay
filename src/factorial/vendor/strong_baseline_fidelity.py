@@ -1,8 +1,6 @@
 #!/usr/bin/env python3
 """F06 strong-baseline fidelity smoke.
 
-Operation: F06-NOVELTY-ACCEPTABILITY-UPGRADE-20260826-01
-
 Implements three close-prior update mechanisms in an isolated lineage:
 AWD (Ghiasi et al., NeurIPS 2023, Eq. 7; adapted to Adam's decoupled update),
 SWD/AdamS (Xie et al., NeurIPS 2023, Algorithm 2), and

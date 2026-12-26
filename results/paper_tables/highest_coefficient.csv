@@ -1,0 +1,16 @@
+experiment,rule,runs_clean,runs_noise20,largest_clean,largest_noise20,reach5_clean,reach5_noise20,reach10_clean,reach10_noise20
+"First six-task study, rate 0.001",A,,15,,6.738980103145918,,5,,0
+"First six-task study, rate 0.003",A,15,15,6.54442945536565,5.8315835238851985,5,5,0,0
+"First six-task study, rate 0.01",A,,15,,3.5635429774127,,0,,0
+18-task comparison,A,45,45,6.54442945536565,5.8315835238851985,10,5,0,0
+18-task comparison,B,45,45,9.623946627143393,7.710928378262303,20,5,0,0
+"Fashion-MNIST, second run",A,3,3,1.4685783293134858,2.4183771031050543,0,0,0,0
+"Fashion-MNIST, second run",B,3,3,2.4458029974008517,3.021652288869531,0,0,0,0
+"Equal-budget factorial, full size",A,45,45,4.194524902883548,3.5092594527179295,0,0,0,0
+"Equal-budget factorial, full size",B,45,45,7.58147142491163,5.21715033581514,15,4,0,0
+"Equal-budget factorial, half size",A,45,45,4.194910877761255,3.7210980825075257,0,0,0,0
+"Equal-budget factorial, half size",B,45,45,7.987932205170271,5.958697597851807,17,13,0,0
+"Validation search, chosen settings",A,27,27,2.0,5.868892397289998,0,3,0,0
+"Validation search, chosen settings",B,27,27,4.288707520929566,8.435251199917234,0,9,0,0
+"Validation search, all settings",A,243,243,8.03799292710266,6.345116473927741,12,9,0,0
+"Validation search, all settings",B,243,243,18.652321582747174,12.76601304844144,48,27,10,6

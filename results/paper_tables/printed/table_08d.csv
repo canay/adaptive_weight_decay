@@ -1,0 +1,7 @@
+method,labels,mean,95% interval,raw p,"calibration error, R","calibration error, method"
+Searched constant,clean,-0.74,"[-1.59, -0.03]",0.085,0.097,0.034
+Searched constant,noisy,0.30,"[-0.24, 0.81]",0.292,0.073,0.152
+"Rule A, preset",clean,-0.01,"[-0.45, 0.36]",0.977,0.097,0.043
+"Rule A, preset",noisy,1.19,"[0.74, 1.64]",2.3e-5,0.073,0.141
+"Rule B, preset",clean,1.06,"[0.55, 1.64]",4.0e-5,0.097,0.053
+"Rule B, preset",noisy,1.53,"[1.11, 1.98]",6.0e-8,0.073,0.156

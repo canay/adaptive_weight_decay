@@ -1,0 +1,91 @@
+row,column,value
+Constant,"clean, lost",0
+Constant,"clean, not tried",0
+Constant,"noisy, lost",0
+Constant,"noisy, not tried",0
+Constant,"class-dependent, lost",0
+Constant,"class-dependent, not tried",0
+Constant,"10% symmetric, lost",0
+Constant,"10% symmetric, not tried",0
+Constant,"40% symmetric, lost",0
+Constant,"40% symmetric, not tried",0
+A,"clean, lost",3
+A,"clean, not tried",0
+A,"noisy, lost",2
+A,"noisy, not tried",0
+A,"class-dependent, lost",1
+A,"class-dependent, not tried",0
+A,"10% symmetric, lost",0
+A,"10% symmetric, not tried",0
+A,"40% symmetric, lost",9
+A,"40% symmetric, not tried",0
+B,"clean, lost",0
+B,"clean, not tried",0
+B,"noisy, lost",0
+B,"noisy, not tried",0
+B,"class-dependent, lost",0
+B,"class-dependent, not tried",0
+B,"10% symmetric, lost",0
+B,"10% symmetric, not tried",0
+B,"40% symmetric, lost",0
+B,"40% symmetric, not tried",0
+AdaDecay,"clean, lost",0
+AdaDecay,"clean, not tried",0
+AdaDecay,"noisy, lost",0
+AdaDecay,"noisy, not tried",0
+AdaDecay,"class-dependent, lost",0
+AdaDecay,"class-dependent, not tried",0
+AdaDecay,"10% symmetric, lost",0
+AdaDecay,"10% symmetric, not tried",0
+AdaDecay,"40% symmetric, lost",0
+AdaDecay,"40% symmetric, not tried",0
+AWD,"clean, lost",2
+AWD,"clean, not tried",0
+AWD,"noisy, lost",1
+AWD,"noisy, not tried",0
+AWD,"class-dependent, lost",2
+AWD,"class-dependent, not tried",0
+AWD,"10% symmetric, lost",1
+AWD,"10% symmetric, not tried",0
+AWD,"40% symmetric, lost",7
+AWD,"40% symmetric, not tried",0
+SWD,"clean, lost",0
+SWD,"clean, not tried",0
+SWD,"noisy, lost",0
+SWD,"noisy, not tried",0
+SWD,"class-dependent, lost",0
+SWD,"class-dependent, not tried",0
+SWD,"10% symmetric, lost",0
+SWD,"10% symmetric, not tried",0
+SWD,"40% symmetric, lost",0
+SWD,"40% symmetric, not tried",0
+CWD,"clean, lost",2
+CWD,"clean, not tried",2
+CWD,"noisy, lost",9
+CWD,"noisy, not tried",9
+CWD,"class-dependent, lost",5
+CWD,"class-dependent, not tried",5
+CWD,"10% symmetric, lost",4
+CWD,"10% symmetric, not tried",4
+CWD,"40% symmetric, lost",7
+CWD,"40% symmetric, not tried",7
+CPR,"clean, lost",0
+CPR,"clean, not tried",0
+CPR,"noisy, lost",0
+CPR,"noisy, not tried",0
+CPR,"class-dependent, lost",0
+CPR,"class-dependent, not tried",0
+CPR,"10% symmetric, lost",0
+CPR,"10% symmetric, not tried",0
+CPR,"40% symmetric, lost",0
+CPR,"40% symmetric, not tried",0
+All six rules chose zero decay,"clean, lost",8
+All six rules chose zero decay,"noisy, lost",5
+All six rules chose zero decay,"class-dependent, lost",2
+All six rules chose zero decay,"10% symmetric, lost",7
+All six rules chose zero decay,"40% symmetric, lost",2
+"Different choices among the six rules, mean","clean, lost",4.71
+"Different choices among the six rules, mean","noisy, lost",5.26
+"Different choices among the six rules, mean","class-dependent, lost",5.24
+"Different choices among the six rules, mean","10% symmetric, lost",5.00
+"Different choices among the six rules, mean","40% symmetric, lost",5.67

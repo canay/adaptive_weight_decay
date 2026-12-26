@@ -71,7 +71,7 @@ def main() -> None:
         "# Fashion-MNIST architecture-layer report",
         "",
         "Date/time: 2026-08-26 14:36 +03:00  ",
-        "Operation ID: `F06-NOVELTY-ACCEPTABILITY-UPGRADE-20260826-01`",
+        "Protocol: `MD/02_design/ANALYSIS_AMENDMENT_20260826.md`",
         "",
         "Verdict: `COMPLETE / DESCRIPTIVE_ARCHITECTURE_CHECK`.",
         "",

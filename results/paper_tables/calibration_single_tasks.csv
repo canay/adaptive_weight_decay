@@ -1,0 +1,172 @@
+task,arm,measure,first_program,second_analysis
+"Digits, clean labels",No decay,accuracy,0.967717996289,0.967717996289
+"Digits, clean labels",No decay,over,0.00087604342624,0.00087604342624
+"Digits, clean labels",No decay,scale,5.17140795134,5.17140795134
+"Digits, clean labels",No decay,ece,0.0144847047854,0.0144847047854
+"Digits, clean labels",No decay,ece_cross,0.0155104807531,0.0155104792196
+"Digits, clean labels",No decay,train_correct_rows,1,1
+"Digits, clean labels",No decay,train_gap,0.0322820037106,0.0322820037106
+"Digits, clean labels",Constant 1,accuracy,0.973283858998,0.973283858998
+"Digits, clean labels",Constant 1,over,-0.0310168397766,-0.0310168397766
+"Digits, clean labels",Constant 1,scale,3.23471264803,3.23471264803
+"Digits, clean labels",Constant 1,ece,0.0357895099449,0.0357895099449
+"Digits, clean labels",Constant 1,ece_cross,0.0164995488633,0.0164995534369
+"Digits, clean labels",Constant 1,train_correct_rows,0.998569157393,0.998569157393
+"Digits, clean labels",Constant 1,train_gap,0.0252852983945,0.0252852983945
+"Digits, clean labels",Rule A,accuracy,0.958812615955,0.958812615955
+"Digits, clean labels",Rule A,over,-0.153999119034,-0.153999119034
+"Digits, clean labels",Rule A,scale,1.79314569961,1.79314569961
+"Digits, clean labels",Rule A,ece,0.154528506888,0.154528506888
+"Digits, clean labels",Rule A,ece_cross,0.0168599497782,0.0168599389515
+"Digits, clean labels",Rule A,train_correct_rows,0.977106518283,0.977106518283
+"Digits, clean labels",Rule A,train_gap,0.0182939023275,0.0182939023275
+Digits-S,No decay,accuracy,0.844897959184,0.844897959184
+Digits-S,No decay,over,-0.0525181907705,-0.0525181907705
+Digits-S,No decay,scale,2.89542571363,2.89542571363
+Digits-S,No decay,ece,0.0646205236246,0.0646205236246
+Digits-S,No decay,ece_cross,0.0532541021751,0.0532541066059
+Digits-S,No decay,train_correct_rows,1,1
+Digits-S,No decay,train_memorised,0.577777777778,0.577777777778
+Digits-S,No decay,train_true_label,0.388888888889,0.388888888889
+Digits-S,No decay,train_gap,0.0791020408163,0.0791020408163
+Digits-S,No decay,train_expected_gap,-0.148979591837,-0.148979591837
+Digits-S,Constant 1,accuracy,0.874211502783,0.874211502783
+Digits-S,Constant 1,over,-0.128274983199,-0.128274983199
+Digits-S,Constant 1,scale,2.05044857592,2.05044857592
+Digits-S,Constant 1,ece,0.129330814225,0.129330814225
+Digits-S,Constant 1,ece_cross,0.0360180308374,0.0360180334856
+Digits-S,Constant 1,train_correct_rows,1,1
+Digits-S,Constant 1,train_memorised,0.32,0.32
+Digits-S,Constant 1,train_true_label,0.648888888889,0.648888888889
+Digits-S,Constant 1,train_gap,0.00338849721707,0.00338849721707
+Digits-S,Constant 1,train_expected_gap,-0.154842300557,-0.154842300557
+Digits-S,Rule A,accuracy,0.898330241187,0.898330241187
+Digits-S,Rule A,over,-0.330931156268,-0.330931156268
+Digits-S,Rule A,scale,1.11213724949,1.11213724949
+Digits-S,Rule A,ece,0.330931156268,0.330931156268
+Digits-S,Rule A,ece_cross,0.0282634325673,0.0282634439889
+Digits-S,Rule A,train_correct_rows,0.980975609756,0.980975609756
+Digits-S,Rule A,train_memorised,0.0711111111111,0.0711111111111
+Digits-S,Rule A,train_true_label,0.864444444444,0.864444444444
+Digits-S,Rule A,train_gap,-0.0811302411874,-0.0811302411874
+Digits-S,Rule A,train_expected_gap,-0.159666048237,-0.159666048237
+"Fashion-MNIST, small, 20% label noise",No decay,accuracy,0.73025,0.73025
+"Fashion-MNIST, small, 20% label noise",No decay,over,0.179838902219,0.179838902219
+"Fashion-MNIST, small, 20% label noise",No decay,scale,7.25920088192,7.25920088192
+"Fashion-MNIST, small, 20% label noise",No decay,ece,0.179838902219,0.179838902219
+"Fashion-MNIST, small, 20% label noise",No decay,ece_cross,0.0462077791172,0.0462078012101
+"Fashion-MNIST, small, 20% label noise",No decay,train_correct_rows,0.998046602484,0.998046602484
+"Fashion-MNIST, small, 20% label noise",No decay,train_memorised,0.986361156574,0.986361156574
+"Fashion-MNIST, small, 20% label noise",No decay,train_true_label,0.012547735952,0.012547735952
+"Fashion-MNIST, small, 20% label noise",No decay,train_gap,0.265416666667,0.265416666667
+"Fashion-MNIST, small, 20% label noise",No decay,train_expected_gap,-0.142623240741,-0.142623240741
+"Fashion-MNIST, small, 20% label noise",Constant 1,accuracy,0.775,0.775
+"Fashion-MNIST, small, 20% label noise",Constant 1,over,-0.045985833097,-0.045985833097
+"Fashion-MNIST, small, 20% label noise",Constant 1,scale,2.22609472919,2.22609472919
+"Fashion-MNIST, small, 20% label noise",Constant 1,ece,0.047953001426,0.047953001426
+"Fashion-MNIST, small, 20% label noise",Constant 1,ece_cross,0.0299981513584,0.0299981681787
+"Fashion-MNIST, small, 20% label noise",Constant 1,train_correct_rows,0.945304869541,0.945304869541
+"Fashion-MNIST, small, 20% label noise",Constant 1,train_memorised,0.454991816694,0.454991816694
+"Fashion-MNIST, small, 20% label noise",Constant 1,train_true_label,0.444080741953,0.444080741953
+"Fashion-MNIST, small, 20% label noise",Constant 1,train_gap,0.0704444444444,0.0704444444444
+"Fashion-MNIST, small, 20% label noise",Constant 1,train_expected_gap,-0.15275,-0.15275
+"Fashion-MNIST, small, 20% label noise",Rule A,accuracy,0.823666666667,0.823666666667
+"Fashion-MNIST, small, 20% label noise",Rule A,over,-0.185924034511,-0.185924034511
+"Fashion-MNIST, small, 20% label noise",Rule A,scale,1.31871897742,1.31871897742
+"Fashion-MNIST, small, 20% label noise",Rule A,ece,0.186024099446,0.186024099446
+"Fashion-MNIST, small, 20% label noise",Rule A,ece_cross,0.0174183516519,0.0174183763812
+"Fashion-MNIST, small, 20% label noise",Rule A,train_correct_rows,0.884610018139,0.884610018139
+"Fashion-MNIST, small, 20% label noise",Rule A,train_memorised,0.0425531914894,0.0425531914894
+"Fashion-MNIST, small, 20% label noise",Rule A,train_true_label,0.812329514457,0.812329514457
+"Fashion-MNIST, small, 20% label noise",Rule A,train_gap,-0.110555555556,-0.110555555556
+"Fashion-MNIST, small, 20% label noise",Rule A,train_expected_gap,-0.16376308642,-0.16376308642
+"Fashion-MNIST, small, 20% label noise",Rule B,accuracy,0.810916666667,0.810916666667
+"Fashion-MNIST, small, 20% label noise",Rule B,over,-0.193504083953,-0.193504083953
+"Fashion-MNIST, small, 20% label noise",Rule B,scale,1.27124004145,1.27124004145
+"Fashion-MNIST, small, 20% label noise",Rule B,ece,0.19391635726,0.19391635726
+"Fashion-MNIST, small, 20% label noise",Rule B,ece_cross,0.0191643020954,0.0191643133074
+"Fashion-MNIST, small, 20% label noise",Rule B,train_correct_rows,0.859913492396,0.859913492396
+"Fashion-MNIST, small, 20% label noise",Rule B,train_memorised,0.0365521003819,0.0365521003819
+"Fashion-MNIST, small, 20% label noise",Rule B,train_true_label,0.80250954719,0.80250954719
+"Fashion-MNIST, small, 20% label noise",Rule B,train_gap,-0.118694444444,-0.118694444444
+"Fashion-MNIST, small, 20% label noise",Rule B,train_expected_gap,-0.160877808642,-0.160877808642
+"Adult-S, corrected scaling, not verified",No decay,accuracy,0.7084,0.7084
+"Adult-S, corrected scaling, not verified",No decay,over,0.170547471232,0.170547471232
+"Adult-S, corrected scaling, not verified",No decay,scale,7.45803152726,7.45803152726
+"Adult-S, corrected scaling, not verified",No decay,ece,0.173691934405,0.173691934405
+"Adult-S, corrected scaling, not verified",No decay,ece_cross,0.0946453896077,0.0946453725316
+"Adult-S, corrected scaling, not verified",No decay,train_correct_rows,0.952154903186,0.952154903186
+"Adult-S, corrected scaling, not verified",No decay,train_memorised,0.857644110276,0.857644110276
+"Adult-S, corrected scaling, not verified",No decay,train_true_label,0.142355889724,0.142355889724
+"Adult-S, corrected scaling, not verified",No decay,train_gap,0.2249,0.2249
+"Adult-S, corrected scaling, not verified",No decay,train_expected_gap,-0.0831516,-0.0831516
+"Adult-S, corrected scaling, not verified",Constant 1,accuracy,0.724577777778,0.724577777778
+"Adult-S, corrected scaling, not verified",Constant 1,over,0.0732072465626,0.0732072465626
+"Adult-S, corrected scaling, not verified",Constant 1,scale,3.97529987778,3.97529987778
+"Adult-S, corrected scaling, not verified",Constant 1,ece,0.0767051439708,0.0767051439708
+"Adult-S, corrected scaling, not verified",Constant 1,ece_cross,0.111468463933,0.11146847906
+"Adult-S, corrected scaling, not verified",Constant 1,train_correct_rows,0.915427857589,0.915427857589
+"Adult-S, corrected scaling, not verified",Constant 1,train_memorised,0.701253132832,0.701253132832
+"Adult-S, corrected scaling, not verified",Constant 1,train_true_label,0.298746867168,0.298746867168
+"Adult-S, corrected scaling, not verified",Constant 1,train_gap,0.148122222222,0.148122222222
+"Adult-S, corrected scaling, not verified",Constant 1,train_expected_gap,-0.0896065333333,-0.0896065333333
+"Adult-S, corrected scaling, not verified",Constant 10,accuracy,0.818844444444,0.818844444444
+"Adult-S, corrected scaling, not verified",Constant 10,over,-0.145029180477,-0.145029180477
+"Adult-S, corrected scaling, not verified",Constant 10,scale,0.501738863014,0.501738863014
+"Adult-S, corrected scaling, not verified",Constant 10,ece,0.147133950873,0.147133950873
+"Adult-S, corrected scaling, not verified",Constant 10,ece_cross,0.0171437726414,0.017143780786
+"Adult-S, corrected scaling, not verified",Constant 10,train_correct_rows,0.848094940662,0.848094940662
+"Adult-S, corrected scaling, not verified",Constant 10,train_memorised,0.239598997494,0.239598997494
+"Adult-S, corrected scaling, not verified",Constant 10,train_true_label,0.760401002506,0.760401002506
+"Adult-S, corrected scaling, not verified",Constant 10,train_gap,-0.0921444444444,-0.0921444444444
+"Adult-S, corrected scaling, not verified",Constant 10,train_expected_gap,-0.127218933333,-0.127218933333
+"Adult-S, corrected scaling, not verified",Rule A,accuracy,0.724133333333,0.724133333333
+"Adult-S, corrected scaling, not verified",Rule A,over,0.0720460325933,0.0720460325933
+"Adult-S, corrected scaling, not verified",Rule A,scale,3.19974925951,3.19974925951
+"Adult-S, corrected scaling, not verified",Rule A,ece,0.0760280263893,0.0760280263893
+"Adult-S, corrected scaling, not verified",Rule A,ece_cross,0.0907764670705,0.0907764651854
+"Adult-S, corrected scaling, not verified",Rule A,train_correct_rows,0.912429731418,0.912429731418
+"Adult-S, corrected scaling, not verified",Rule A,train_memorised,0.695238095238,0.695238095238
+"Adult-S, corrected scaling, not verified",Rule A,train_true_label,0.304761904762,0.304761904762
+"Adult-S, corrected scaling, not verified",Rule A,train_gap,0.144966666667,0.144966666667
+"Adult-S, corrected scaling, not verified",Rule A,train_expected_gap,-0.0894292,-0.0894292
+Bank-S,No decay,accuracy,0.767911111111,0.767911111111
+Bank-S,No decay,over,0.129463391172,0.129463391172
+Bank-S,No decay,scale,3.09532732381,3.09532732381
+Bank-S,No decay,ece,0.130678448242,0.130678448242
+Bank-S,No decay,ece_cross,0.0684492734012,0.0684492796178
+Bank-S,No decay,train_correct_rows,0.982386008745,0.982386008745
+Bank-S,No decay,train_memorised,0.813533834586,0.813533834586
+Bank-S,No decay,train_true_label,0.186466165414,0.186466165414
+Bank-S,No decay,train_gap,0.180788888889,0.180788888889
+Bank-S,No decay,train_expected_gap,-0.106896533333,-0.106896533333
+Bank-S,Constant 1,accuracy,0.808666666667,0.808666666667
+Bank-S,Constant 1,over,0.0133033411245,0.0133033411245
+Bank-S,Constant 1,scale,1.32662386779,1.32662386779
+Bank-S,Constant 1,ece,0.0416974559625,0.0416974559625
+Bank-S,Constant 1,ece_cross,0.0603141284398,0.0603141227901
+Bank-S,Constant 1,train_correct_rows,0.962523422861,0.962523422861
+Bank-S,Constant 1,train_memorised,0.568421052632,0.568421052632
+Bank-S,Constant 1,train_true_label,0.431578947368,0.431578947368
+Bank-S,Constant 1,train_gap,0.0752333333333,0.0752333333333
+Bank-S,Constant 1,train_expected_gap,-0.123158,-0.123158
+Bank-S,Constant 10,accuracy,0.885555555556,0.885555555556
+Bank-S,Constant 10,over,-0.173500684292,-0.173500684292
+Bank-S,Constant 10,scale,0.509304828462,0.509304828462
+Bank-S,Constant 10,ece,0.183980559838,0.183980559838
+Bank-S,Constant 10,ece_cross,0.0268657469027,0.0268657612605
+Bank-S,Constant 10,train_correct_rows,0.899063085572,0.899063085572
+Bank-S,Constant 10,train_memorised,0.12380952381,0.12380952381
+Bank-S,Constant 10,train_true_label,0.87619047619,0.87619047619
+Bank-S,Constant 10,train_gap,-0.141155555556,-0.141155555556
+Bank-S,Constant 10,train_expected_gap,-0.153836666667,-0.153836666667
+Bank-S,Rule A,accuracy,0.809911111111,0.809911111111
+Bank-S,Rule A,over,0.00654185212012,0.00654185212012
+Bank-S,Rule A,scale,1.24487360141,1.24487360141
+Bank-S,Rule A,ece,0.0369089367668,0.0369089367668
+Bank-S,Rule A,ece_cross,0.051704209198,0.0517042058439
+Bank-S,Rule A,train_correct_rows,0.959650218613,0.959650218613
+Bank-S,Rule A,train_memorised,0.541854636591,0.541854636591
+Bank-S,Rule A,train_true_label,0.458145363409,0.458145363409
+Bank-S,Rule A,train_gap,0.0663888888889,0.0663888888889
+Bank-S,Rule A,train_expected_gap,-0.123654533333,-0.123654533333

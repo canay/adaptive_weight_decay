@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Please cite this research software and identify the commit used."
+message: "If you use this software or its results, please cite it as below."
 type: software
 title: "Selection-Sensitive Regime Effects in Validation-Free AdamW Weight-Decay Control"
 authors:
@@ -12,7 +12,8 @@ license: MIT
 keywords:
   - AdamW
   - weight decay
-  - validation-free control
-  - selection policy
   - label noise
-  - reproducibility
+  - hyperparameter search
+  - total decay
+  - equivalence testing
+  - calibration

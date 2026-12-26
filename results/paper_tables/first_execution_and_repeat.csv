@@ -1,0 +1,25 @@
+comparison,archive_mean_points,archive_holm_p,repeat_mean_points,repeat_holm_p,repeat_with_new_choices_mean_points,repeat_with_new_choices_holm_p
+"factorial, mean interaction",4.06,,4.05,,,
+"factorial, A minus AdaDecay",0.88,0.344,0.80,0.387,,
+"factorial, A minus AWD",4.45,0.031,4.45,0.031,,
+"factorial, A minus SWD",3.90,0.031,3.84,0.031,,
+"factorial, A minus CWD",3.08,0.031,3.01,0.031,,
+"factorial, B minus AdaDecay",2.84,0.031,2.85,0.031,,
+"factorial, B minus AWD",6.41,0.031,6.50,0.031,,
+"factorial, B minus SWD",5.87,0.031,5.89,0.031,,
+"factorial, B minus CWD",5.04,0.031,5.06,0.031,,
+"factorial, rule A with feedback minus replayed path",0.03,0.930,-0.02,0.563,,
+"factorial, rule B with feedback minus replayed path",-0.02,0.930,0.00,0.922,,
+"search, mean interaction",-0.16,,-0.23,,-0.02,
+"search, A minus AdaDecay",-0.76,1.000,-0.74,1.000,-0.99,0.844
+"search, A minus AWD",-0.11,1.000,-0.13,1.000,0.37,1.000
+"search, A minus SWD",-0.44,1.000,-0.50,1.000,-0.22,1.000
+"search, A minus CWD",0.07,1.000,-0.02,1.000,-0.03,1.000
+"search, B minus AdaDecay",-0.46,1.000,-0.50,1.000,-0.59,0.898
+"search, B minus AWD",0.18,1.000,0.11,1.000,0.78,0.859
+"search, B minus SWD",-0.15,1.000,-0.26,1.000,0.18,1.000
+"search, B minus CWD",0.36,1.000,0.23,1.000,0.37,1.000
+"search, A minus CPR",-0.19,1.000,-0.19,1.000,-0.19,1.000
+"search, A minus constant 1",-0.33,1.000,-0.34,1.000,-0.41,1.000
+"search, B minus CPR",0.11,1.000,0.05,1.000,0.21,1.000
+"search, B minus constant 1",-0.04,1.000,-0.09,1.000,-0.01,1.000

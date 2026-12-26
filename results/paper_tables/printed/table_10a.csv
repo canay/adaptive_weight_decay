@@ -1,0 +1,14 @@
+method,"clean labels, preset","clean labels, target","first human label, preset","first human label, target","worst human label, preset","worst human label, target"
+Constant,94.55,94.55,83.05,84.27,64.32,69.52
+Rule A,94.62,94.51,82.86,83.80,63.64,69.62
+Rule B,94.11,94.65,85.33,84.09,70.34,72.67
+AdaDecay,94.17,94.40,83.14,83.70,64.33,70.28
+AWD,93.40,94.22,83.05,83.76,64.45,65.91
+SWD,94.58,94.52,83.10,83.66,63.89,67.37
+CWD,94.56,94.66,83.60,83.98,65.63,69.21
+"Range, constant and six rules",1.22,0.44,2.47,0.60,6.70,6.76
+Runs on target,,15 of 18,,15 of 18,,14 of 18
+Largest deviation,,73%,,80%,,99%
+No decay,93.61,,82.99,,64.46,
+"Early stopping, no decay",93.52,,85.44,,78.21,
+"GCE, searched constant",93.48,,89.73,,80.42,

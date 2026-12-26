@@ -1,0 +1,89 @@
+row,column,value
+"First: method; second: jointly searched constant with cross-entropy, GCE, searched constant","clean, first",0.108
+"First: method; second: jointly searched constant with cross-entropy, GCE, searched constant","clean, second",0.034
+"First: method; second: jointly searched constant with cross-entropy, GCE, searched constant","clean, difference",0.074
+"First: method; second: jointly searched constant with cross-entropy, GCE, searched constant","clean, 95% interval","[0.050, 0.099]"
+"First: method; second: jointly searched constant with cross-entropy, GCE, searched constant","noisy, first",0.088
+"First: method; second: jointly searched constant with cross-entropy, GCE, searched constant","noisy, second",0.152
+"First: method; second: jointly searched constant with cross-entropy, GCE, searched constant","noisy, difference",-0.064
+"First: method; second: jointly searched constant with cross-entropy, GCE, searched constant","noisy, 95% interval","[-0.107, -0.020]"
+"First: method; second: jointly searched constant with cross-entropy, GCE, constant 1","clean, first",0.102
+"First: method; second: jointly searched constant with cross-entropy, GCE, constant 1","clean, second",0.034
+"First: method; second: jointly searched constant with cross-entropy, GCE, constant 1","clean, difference",0.067
+"First: method; second: jointly searched constant with cross-entropy, GCE, constant 1","clean, 95% interval","[0.045, 0.091]"
+"First: method; second: jointly searched constant with cross-entropy, GCE, constant 1","noisy, first",0.081
+"First: method; second: jointly searched constant with cross-entropy, GCE, constant 1","noisy, second",0.152
+"First: method; second: jointly searched constant with cross-entropy, GCE, constant 1","noisy, difference",-0.072
+"First: method; second: jointly searched constant with cross-entropy, GCE, constant 1","noisy, 95% interval","[-0.118, -0.027]"
+"First: method; second: jointly searched constant with cross-entropy, GCE, constant 3","clean, first",0.090
+"First: method; second: jointly searched constant with cross-entropy, GCE, constant 3","clean, second",0.034
+"First: method; second: jointly searched constant with cross-entropy, GCE, constant 3","clean, difference",0.056
+"First: method; second: jointly searched constant with cross-entropy, GCE, constant 3","clean, 95% interval","[0.038, 0.075]"
+"First: method; second: jointly searched constant with cross-entropy, GCE, constant 3","noisy, first",0.065
+"First: method; second: jointly searched constant with cross-entropy, GCE, constant 3","noisy, second",0.152
+"First: method; second: jointly searched constant with cross-entropy, GCE, constant 3","noisy, difference",-0.087
+"First: method; second: jointly searched constant with cross-entropy, GCE, constant 3","noisy, 95% interval","[-0.126, -0.050]"
+"First: method; second: jointly searched constant with cross-entropy, Early stopping without decay","clean, first",0.030
+"First: method; second: jointly searched constant with cross-entropy, Early stopping without decay","clean, second",0.034
+"First: method; second: jointly searched constant with cross-entropy, Early stopping without decay","clean, difference",-0.004
+"First: method; second: jointly searched constant with cross-entropy, Early stopping without decay","clean, 95% interval","[-0.008, -0.001]"
+"First: method; second: jointly searched constant with cross-entropy, Early stopping without decay","noisy, first",0.133
+"First: method; second: jointly searched constant with cross-entropy, Early stopping without decay","noisy, second",0.152
+"First: method; second: jointly searched constant with cross-entropy, Early stopping without decay","noisy, difference",-0.019
+"First: method; second: jointly searched constant with cross-entropy, Early stopping without decay","noisy, 95% interval","[-0.034, -0.007]"
+"First: R; second: the named network, Its own last weights","clean, first",0.097
+"First: R; second: the named network, Its own last weights","clean, second",0.102
+"First: R; second: the named network, Its own last weights","clean, difference",-0.005
+"First: R; second: the named network, Its own last weights","clean, 95% interval","[-0.008, -0.002]"
+"First: R; second: the named network, Its own last weights","noisy, first",0.073
+"First: R; second: the named network, Its own last weights","noisy, second",0.081
+"First: R; second: the named network, Its own last weights","noisy, difference",-0.008
+"First: R; second: the named network, Its own last weights","noisy, 95% interval","[-0.012, -0.004]"
+"First: R; second: the named network, The same with cross-entropy","clean, first",0.097
+"First: R; second: the named network, The same with cross-entropy","clean, second",0.033
+"First: R; second: the named network, The same with cross-entropy","clean, difference",0.064
+"First: R; second: the named network, The same with cross-entropy","clean, 95% interval","[0.040, 0.089]"
+"First: R; second: the named network, The same with cross-entropy","noisy, first",0.073
+"First: R; second: the named network, The same with cross-entropy","noisy, second",0.143
+"First: R; second: the named network, The same with cross-entropy","noisy, difference",-0.070
+"First: R; second: the named network, The same with cross-entropy","noisy, 95% interval","[-0.111, -0.029]"
+"First: R; second: the named network, Searched constant, averaged weights","clean, first",0.097
+"First: R; second: the named network, Searched constant, averaged weights","clean, second",0.029
+"First: R; second: the named network, Searched constant, averaged weights","clean, difference",0.068
+"First: R; second: the named network, Searched constant, averaged weights","clean, 95% interval","[0.045, 0.092]"
+"First: R; second: the named network, Searched constant, averaged weights","noisy, first",0.073
+"First: R; second: the named network, Searched constant, averaged weights","noisy, second",0.152
+"First: R; second: the named network, Searched constant, averaged weights","noisy, difference",-0.079
+"First: R; second: the named network, Searched constant, averaged weights","noisy, 95% interval","[-0.121, -0.038]"
+"First: R; second: the named network, Searched constant, last weights","clean, first",0.097
+"First: R; second: the named network, Searched constant, last weights","clean, second",0.034
+"First: R; second: the named network, Searched constant, last weights","clean, difference",0.063
+"First: R; second: the named network, Searched constant, last weights","clean, 95% interval","[0.042, 0.085]"
+"First: R; second: the named network, Searched constant, last weights","noisy, first",0.073
+"First: R; second: the named network, Searched constant, last weights","noisy, second",0.152
+"First: R; second: the named network, Searched constant, last weights","noisy, difference",-0.080
+"First: R; second: the named network, Searched constant, last weights","noisy, 95% interval","[-0.124, -0.037]"
+"First: R; second: the named network, Constant 1, last weights","clean, first",0.097
+"First: R; second: the named network, Constant 1, last weights","clean, second",0.035
+"First: R; second: the named network, Constant 1, last weights","clean, difference",0.061
+"First: R; second: the named network, Constant 1, last weights","clean, 95% interval","[0.039, 0.086]"
+"First: R; second: the named network, Constant 1, last weights","noisy, first",0.073
+"First: R; second: the named network, Constant 1, last weights","noisy, second",0.136
+"First: R; second: the named network, Constant 1, last weights","noisy, difference",-0.063
+"First: R; second: the named network, Constant 1, last weights","noisy, 95% interval","[-0.104, -0.023]"
+"First: R; second: the named network, Rule A, preset settings","clean, first",0.097
+"First: R; second: the named network, Rule A, preset settings","clean, second",0.043
+"First: R; second: the named network, Rule A, preset settings","clean, difference",0.054
+"First: R; second: the named network, Rule A, preset settings","clean, 95% interval","[0.029, 0.080]"
+"First: R; second: the named network, Rule A, preset settings","noisy, first",0.073
+"First: R; second: the named network, Rule A, preset settings","noisy, second",0.141
+"First: R; second: the named network, Rule A, preset settings","noisy, difference",-0.068
+"First: R; second: the named network, Rule A, preset settings","noisy, 95% interval","[-0.111, -0.025]"
+"First: R; second: the named network, Rule B, preset settings","clean, first",0.097
+"First: R; second: the named network, Rule B, preset settings","clean, second",0.053
+"First: R; second: the named network, Rule B, preset settings","clean, difference",0.044
+"First: R; second: the named network, Rule B, preset settings","clean, 95% interval","[0.013, 0.075]"
+"First: R; second: the named network, Rule B, preset settings","noisy, first",0.073
+"First: R; second: the named network, Rule B, preset settings","noisy, second",0.156
+"First: R; second: the named network, Rule B, preset settings","noisy, difference",-0.083
+"First: R; second: the named network, Rule B, preset settings","noisy, 95% interval","[-0.132, -0.035]"

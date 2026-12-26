@@ -1,0 +1,14 @@
+experiment,seeds,runs,python,pytorch,numpy
+Main experiment,3+1,"80,314+86,436",3.12.12,2.11.0,2.3.5
+Robustness settings,3,"29,892",3.12.12,2.11.0,2.3.5
+CIFAR-10N,3+1,194+42,3.12.12,2.11.0,2.3.5
+Repeats in one environment,same,"8,587",3.12.12,2.11.0,2.3.5
+Equal-budget factorial,5,"2,520",3.12.3,2.8.0,1.26.4
+Validation search,3+1,"540+4,428",3.12.3,2.12.0,2.4.6
+"18-task comparison, first run",5,"1,080",3.12.12,2.5.1,2.4.6
+"18-task comparison, second run",5,810,3.12.12,2.11.0,2.5.2
+"Fashion-MNIST, first run",3,48,3.12.12,2.5.1,2.4.6
+"Fashion-MNIST, second run",3,48,3.12.12,2.11.0,not recorded
+First six-task study,5,870,3.12.12,2.5.1,2.4.6
+Streams,5,120,3.12.12,2.5.1,2.4.6
+Rate by strength grid,3,"3,564",3.12.3,2.8.0,1.26.4

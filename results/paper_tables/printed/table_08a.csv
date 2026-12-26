@@ -1,0 +1,9 @@
+method,labels,mean,95% interval,Holm p,"calibration error, method","calibration error, searched constant"
+"GCE, searched",clean,-0.28,"[-0.68, 0.09]",0.570,0.108,0.034
+"GCE, searched",noisy,0.56,"[0.15, 0.98]",0.058,0.088,0.152
+"GCE, constant 1",clean,-1.04,"[-1.86, -0.36]",0.028,0.102,0.034
+"GCE, constant 1",noisy,-0.33,"[-0.97, 0.25]",0.623,0.081,0.152
+"GCE, constant 3",clean,-2.34,"[-3.51, -1.31]",0.00023,0.090,0.034
+"GCE, constant 3",noisy,-1.50,"[-2.40, -0.65]",0.012,0.065,0.152
+"Early stopping, no decay",clean,-0.10,"[-0.23, 0.03]",0.570,0.030,0.034
+"Early stopping, no decay",noisy,-0.03,"[-0.35, 0.32]",0.851,0.133,0.152

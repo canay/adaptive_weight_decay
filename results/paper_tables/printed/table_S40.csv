@@ -1,0 +1,11 @@
+row,column,value
+"1, All entries of the three suites",sets left,96
+"2, Not used in the earlier experiments, also not in another encoding",sets left,76
+"3, 1,000 to 100,000 rows",sets left,55
+"4, At most 300 features",sets left,47
+"5, At most 20 classes",sets left,46
+"6, Largest class at most 80%",sets left,37
+"7, No missing values",sets left,36
+"8, One entry per source (splice kept, dna dropped; numerical version kept)",sets left,33
+"9, No criminal records of persons",sets left,32
+"10, Rows are not successive observations of one record",sets left,28

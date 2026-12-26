@@ -1,0 +1,11 @@
+step,rule,sets_left
+1,All entries of the three suites,96
+2,"Not used in the earlier experiments, also not in another encoding",76
+3,"1,000 to 100,000 rows",55
+4,At most 300 features,47
+5,At most 20 classes,46
+6,Largest class at most 80%,37
+7,No missing values,36
+8,"One entry per source (splice kept, dna dropped; numerical version kept)",33
+9,No criminal records of persons,32
+10,Rows are not successive observations of one record,28

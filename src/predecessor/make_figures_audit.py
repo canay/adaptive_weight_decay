@@ -11,8 +11,7 @@ Outputs PNG (600 dpi) and vector PDF into the chosen figure directory.
 
 fig1, fig2 and fig4 set every text at one size, fitted so that it prints at
 the 7 pt floor when the figure is placed at the single-column text width of
-the review copy (author request, 2026-10-27); every data line is three
-quarters of its earlier width (author request, 2026-09-30).
+a page of 390 TeX points.
 """
 from __future__ import annotations
 
@@ -39,7 +38,7 @@ BNICE = {"adadecay_default": "AdaDecay", "adadecay_regime": "AdaDecay(λ=1)",
 # Grayscale-safe encoding for the seven controller starts in fig2.
 TRAJ_STYLES = ["-", "--", "-.", ":", (0, (5, 1)), (0, (3, 1, 1, 1)), (0, (1, 1))]
 TRAJ_MARKERS = ["o", "s", "^", "D", "v", "P", "X"]
-# The review copy places each figure at the text width, 390 TeX points.
+# Each figure is drawn for a text width of 390 TeX points.
 PRINT_WIDTH_IN = 390 / 72.27
 PRINT_PT = 7.0
 

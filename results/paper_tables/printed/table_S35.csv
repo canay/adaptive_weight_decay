@@ -1,0 +1,361 @@
+row,column,value
+"Accuracy, in percent, Adult, clean",none,83.73
+"Accuracy, in percent, Adult, clean",fixed1,84.16
+"Accuracy, in percent, Adult, clean",ctrlA,83.90
+"Accuracy, in percent, Adult, clean",ctrlB,84.65
+"Accuracy, in percent, Adult, clean",adadecay,84.55
+"Accuracy, in percent, Adult, clean",awd,84.75
+"Accuracy, in percent, Adult, clean",swd,84.80
+"Accuracy, in percent, Adult, clean",cwd,84.27
+"Accuracy, in percent, Adult, clean",cpr_native,84.33
+"Accuracy, in percent, Adult, clean",cpr_all,84.22
+"Accuracy, in percent, noisy",none,78.06
+"Accuracy, in percent, noisy",fixed1,82.46
+"Accuracy, in percent, noisy",ctrlA,82.73
+"Accuracy, in percent, noisy",ctrlB,81.26
+"Accuracy, in percent, noisy",adadecay,82.55
+"Accuracy, in percent, noisy",awd,83.42
+"Accuracy, in percent, noisy",swd,82.73
+"Accuracy, in percent, noisy",cwd,82.80
+"Accuracy, in percent, noisy",cpr_native,82.45
+"Accuracy, in percent, noisy",cpr_all,83.24
+"Accuracy, in percent, Bank, clean",none,89.44
+"Accuracy, in percent, Bank, clean",fixed1,90.13
+"Accuracy, in percent, Bank, clean",ctrlA,90.03
+"Accuracy, in percent, Bank, clean",ctrlB,90.12
+"Accuracy, in percent, Bank, clean",adadecay,90.06
+"Accuracy, in percent, Bank, clean",awd,90.19
+"Accuracy, in percent, Bank, clean",swd,90.08
+"Accuracy, in percent, Bank, clean",cwd,90.37
+"Accuracy, in percent, Bank, clean",cpr_native,89.98
+"Accuracy, in percent, Bank, clean",cpr_all,90.07
+"Accuracy, in percent, noisy",none,86.29
+"Accuracy, in percent, noisy",fixed1,89.95
+"Accuracy, in percent, noisy",ctrlA,89.72
+"Accuracy, in percent, noisy",ctrlB,89.98
+"Accuracy, in percent, noisy",adadecay,89.01
+"Accuracy, in percent, noisy",awd,90.03
+"Accuracy, in percent, noisy",swd,90.07
+"Accuracy, in percent, noisy",cwd,90.05
+"Accuracy, in percent, noisy",cpr_native,89.35
+"Accuracy, in percent, noisy",cpr_all,89.30
+"Accuracy, in percent, Digits, clean",none,97.09
+"Accuracy, in percent, Digits, clean",fixed1,97.59
+"Accuracy, in percent, Digits, clean",ctrlA,97.65
+"Accuracy, in percent, Digits, clean",ctrlB,97.40
+"Accuracy, in percent, Digits, clean",adadecay,97.09
+"Accuracy, in percent, Digits, clean",awd,97.40
+"Accuracy, in percent, Digits, clean",swd,97.53
+"Accuracy, in percent, Digits, clean",cwd,97.59
+"Accuracy, in percent, Digits, clean",cpr_native,97.71
+"Accuracy, in percent, Digits, clean",cpr_all,97.53
+"Accuracy, in percent, noisy",none,95.86
+"Accuracy, in percent, noisy",fixed1,95.86
+"Accuracy, in percent, noisy",ctrlA,95.86
+"Accuracy, in percent, noisy",ctrlB,95.86
+"Accuracy, in percent, noisy",adadecay,95.86
+"Accuracy, in percent, noisy",awd,95.86
+"Accuracy, in percent, noisy",swd,95.86
+"Accuracy, in percent, noisy",cwd,95.86
+"Accuracy, in percent, noisy",cpr_native,95.86
+"Accuracy, in percent, noisy",cpr_all,95.86
+"Accuracy, in percent, Phoneme, clean",none,85.38
+"Accuracy, in percent, Phoneme, clean",fixed1,85.50
+"Accuracy, in percent, Phoneme, clean",ctrlA,85.46
+"Accuracy, in percent, Phoneme, clean",ctrlB,85.24
+"Accuracy, in percent, Phoneme, clean",adadecay,85.46
+"Accuracy, in percent, Phoneme, clean",awd,85.56
+"Accuracy, in percent, Phoneme, clean",swd,85.59
+"Accuracy, in percent, Phoneme, clean",cwd,85.50
+"Accuracy, in percent, Phoneme, clean",cpr_native,85.40
+"Accuracy, in percent, Phoneme, clean",cpr_all,85.28
+"Accuracy, in percent, noisy",none,83.20
+"Accuracy, in percent, noisy",fixed1,83.20
+"Accuracy, in percent, noisy",ctrlA,83.20
+"Accuracy, in percent, noisy",ctrlB,83.20
+"Accuracy, in percent, noisy",adadecay,83.20
+"Accuracy, in percent, noisy",awd,83.16
+"Accuracy, in percent, noisy",swd,83.51
+"Accuracy, in percent, noisy",cwd,83.16
+"Accuracy, in percent, noisy",cpr_native,83.20
+"Accuracy, in percent, noisy",cpr_all,83.20
+"Accuracy, in percent, Spambase, clean",none,93.77
+"Accuracy, in percent, Spambase, clean",fixed1,93.82
+"Accuracy, in percent, Spambase, clean",ctrlA,93.82
+"Accuracy, in percent, Spambase, clean",ctrlB,93.74
+"Accuracy, in percent, Spambase, clean",adadecay,93.74
+"Accuracy, in percent, Spambase, clean",awd,93.82
+"Accuracy, in percent, Spambase, clean",swd,93.21
+"Accuracy, in percent, Spambase, clean",cwd,94.06
+"Accuracy, in percent, Spambase, clean",cpr_native,93.57
+"Accuracy, in percent, Spambase, clean",cpr_all,93.60
+"Accuracy, in percent, noisy",none,87.05
+"Accuracy, in percent, noisy",fixed1,90.31
+"Accuracy, in percent, noisy",ctrlA,88.84
+"Accuracy, in percent, noisy",ctrlB,90.97
+"Accuracy, in percent, noisy",adadecay,90.85
+"Accuracy, in percent, noisy",awd,90.36
+"Accuracy, in percent, noisy",swd,90.46
+"Accuracy, in percent, noisy",cwd,88.12
+"Accuracy, in percent, noisy",cpr_native,90.60
+"Accuracy, in percent, noisy",cpr_all,88.82
+"Accuracy, in percent, QSAR, clean",none,85.55
+"Accuracy, in percent, QSAR, clean",fixed1,85.55
+"Accuracy, in percent, QSAR, clean",ctrlA,85.55
+"Accuracy, in percent, QSAR, clean",ctrlB,85.55
+"Accuracy, in percent, QSAR, clean",adadecay,85.55
+"Accuracy, in percent, QSAR, clean",awd,85.55
+"Accuracy, in percent, QSAR, clean",swd,85.55
+"Accuracy, in percent, QSAR, clean",cwd,85.55
+"Accuracy, in percent, QSAR, clean",cpr_native,85.55
+"Accuracy, in percent, QSAR, clean",cpr_all,85.55
+"Accuracy, in percent, noisy",none,81.12
+"Accuracy, in percent, noisy",fixed1,82.59
+"Accuracy, in percent, noisy",ctrlA,81.33
+"Accuracy, in percent, noisy",ctrlB,81.22
+"Accuracy, in percent, noisy",adadecay,82.59
+"Accuracy, in percent, noisy",awd,81.22
+"Accuracy, in percent, noisy",swd,82.49
+"Accuracy, in percent, noisy",cwd,81.22
+"Accuracy, in percent, noisy",cpr_native,81.33
+"Accuracy, in percent, noisy",cpr_all,81.65
+"Accuracy, in percent, Waveform, clean",none,86.04
+"Accuracy, in percent, Waveform, clean",fixed1,86.56
+"Accuracy, in percent, Waveform, clean",ctrlA,86.29
+"Accuracy, in percent, Waveform, clean",ctrlB,85.38
+"Accuracy, in percent, Waveform, clean",adadecay,83.56
+"Accuracy, in percent, Waveform, clean",awd,87.09
+"Accuracy, in percent, Waveform, clean",swd,87.04
+"Accuracy, in percent, Waveform, clean",cwd,85.56
+"Accuracy, in percent, Waveform, clean",cpr_native,86.38
+"Accuracy, in percent, Waveform, clean",cpr_all,86.73
+"Accuracy, in percent, noisy",none,81.84
+"Accuracy, in percent, noisy",fixed1,86.22
+"Accuracy, in percent, noisy",ctrlA,83.40
+"Accuracy, in percent, noisy",ctrlB,85.49
+"Accuracy, in percent, noisy",adadecay,86.04
+"Accuracy, in percent, noisy",awd,84.73
+"Accuracy, in percent, noisy",swd,85.71
+"Accuracy, in percent, noisy",cwd,84.04
+"Accuracy, in percent, noisy",cpr_native,84.18
+"Accuracy, in percent, noisy",cpr_all,84.13
+"Accuracy, in percent, MFeat, clean",none,96.67
+"Accuracy, in percent, MFeat, clean",fixed1,97.17
+"Accuracy, in percent, MFeat, clean",ctrlA,96.89
+"Accuracy, in percent, MFeat, clean",ctrlB,97.17
+"Accuracy, in percent, MFeat, clean",adadecay,97.28
+"Accuracy, in percent, MFeat, clean",awd,97.33
+"Accuracy, in percent, MFeat, clean",swd,97.00
+"Accuracy, in percent, MFeat, clean",cwd,97.17
+"Accuracy, in percent, MFeat, clean",cpr_native,96.72
+"Accuracy, in percent, MFeat, clean",cpr_all,96.72
+"Accuracy, in percent, noisy",none,91.67
+"Accuracy, in percent, noisy",fixed1,92.33
+"Accuracy, in percent, noisy",ctrlA,92.94
+"Accuracy, in percent, noisy",ctrlB,92.06
+"Accuracy, in percent, noisy",adadecay,92.61
+"Accuracy, in percent, noisy",awd,92.22
+"Accuracy, in percent, noisy",swd,93.17
+"Accuracy, in percent, noisy",cwd,92.44
+"Accuracy, in percent, noisy",cpr_native,92.44
+"Accuracy, in percent, noisy",cpr_all,91.17
+"Accuracy, in percent, Satimage, clean",none,90.22
+"Accuracy, in percent, Satimage, clean",fixed1,90.81
+"Accuracy, in percent, Satimage, clean",ctrlA,90.50
+"Accuracy, in percent, Satimage, clean",ctrlB,90.22
+"Accuracy, in percent, Satimage, clean",adadecay,90.65
+"Accuracy, in percent, Satimage, clean",awd,90.22
+"Accuracy, in percent, Satimage, clean",swd,90.22
+"Accuracy, in percent, Satimage, clean",cwd,90.39
+"Accuracy, in percent, Satimage, clean",cpr_native,90.48
+"Accuracy, in percent, Satimage, clean",cpr_all,90.27
+"Accuracy, in percent, noisy",none,89.55
+"Accuracy, in percent, noisy",fixed1,88.80
+"Accuracy, in percent, noisy",ctrlA,89.55
+"Accuracy, in percent, noisy",ctrlB,89.55
+"Accuracy, in percent, noisy",adadecay,89.51
+"Accuracy, in percent, noisy",awd,89.41
+"Accuracy, in percent, noisy",swd,88.46
+"Accuracy, in percent, noisy",cwd,89.61
+"Accuracy, in percent, noisy",cpr_native,89.86
+"Accuracy, in percent, noisy",cpr_all,89.56
+"Calibration error, Adult, clean",none,0.059
+"Calibration error, Adult, clean",fixed1,0.028
+"Calibration error, Adult, clean",ctrlA,0.037
+"Calibration error, Adult, clean",ctrlB,0.015
+"Calibration error, Adult, clean",adadecay,0.028
+"Calibration error, Adult, clean",awd,0.019
+"Calibration error, Adult, clean",swd,0.017
+"Calibration error, Adult, clean",cwd,0.016
+"Calibration error, Adult, clean",cpr_native,0.039
+"Calibration error, Adult, clean",cpr_all,0.019
+"Calibration error, noisy",none,0.084
+"Calibration error, noisy",fixed1,0.124
+"Calibration error, noisy",ctrlA,0.136
+"Calibration error, noisy",ctrlB,0.098
+"Calibration error, noisy",adadecay,0.152
+"Calibration error, noisy",awd,0.169
+"Calibration error, noisy",swd,0.155
+"Calibration error, noisy",cwd,0.130
+"Calibration error, noisy",cpr_native,0.120
+"Calibration error, noisy",cpr_all,0.144
+"Calibration error, Bank, clean",none,0.046
+"Calibration error, Bank, clean",fixed1,0.013
+"Calibration error, Bank, clean",ctrlA,0.023
+"Calibration error, Bank, clean",ctrlB,0.013
+"Calibration error, Bank, clean",adadecay,0.011
+"Calibration error, Bank, clean",awd,0.014
+"Calibration error, Bank, clean",swd,0.013
+"Calibration error, Bank, clean",cwd,0.013
+"Calibration error, Bank, clean",cpr_native,0.021
+"Calibration error, Bank, clean",cpr_all,0.015
+"Calibration error, noisy",none,0.078
+"Calibration error, noisy",fixed1,0.156
+"Calibration error, noisy",ctrlA,0.131
+"Calibration error, noisy",ctrlB,0.146
+"Calibration error, noisy",adadecay,0.125
+"Calibration error, noisy",awd,0.157
+"Calibration error, noisy",swd,0.158
+"Calibration error, noisy",cwd,0.154
+"Calibration error, noisy",cpr_native,0.124
+"Calibration error, noisy",cpr_all,0.132
+"Calibration error, Digits, clean",none,0.015
+"Calibration error, Digits, clean",fixed1,0.013
+"Calibration error, Digits, clean",ctrlA,0.013
+"Calibration error, Digits, clean",ctrlB,0.017
+"Calibration error, Digits, clean",adadecay,0.015
+"Calibration error, Digits, clean",awd,0.015
+"Calibration error, Digits, clean",swd,0.013
+"Calibration error, Digits, clean",cwd,0.013
+"Calibration error, Digits, clean",cpr_native,0.018
+"Calibration error, Digits, clean",cpr_all,0.021
+"Calibration error, noisy",none,0.224
+"Calibration error, noisy",fixed1,0.224
+"Calibration error, noisy",ctrlA,0.224
+"Calibration error, noisy",ctrlB,0.224
+"Calibration error, noisy",adadecay,0.224
+"Calibration error, noisy",awd,0.224
+"Calibration error, noisy",swd,0.224
+"Calibration error, noisy",cwd,0.224
+"Calibration error, noisy",cpr_native,0.224
+"Calibration error, noisy",cpr_all,0.224
+"Calibration error, Phoneme, clean",none,0.028
+"Calibration error, Phoneme, clean",fixed1,0.028
+"Calibration error, Phoneme, clean",ctrlA,0.038
+"Calibration error, Phoneme, clean",ctrlB,0.035
+"Calibration error, Phoneme, clean",adadecay,0.023
+"Calibration error, Phoneme, clean",awd,0.027
+"Calibration error, Phoneme, clean",swd,0.037
+"Calibration error, Phoneme, clean",cwd,0.028
+"Calibration error, Phoneme, clean",cpr_native,0.019
+"Calibration error, Phoneme, clean",cpr_all,0.018
+"Calibration error, noisy",none,0.106
+"Calibration error, noisy",fixed1,0.106
+"Calibration error, noisy",ctrlA,0.106
+"Calibration error, noisy",ctrlB,0.106
+"Calibration error, noisy",adadecay,0.106
+"Calibration error, noisy",awd,0.108
+"Calibration error, noisy",swd,0.105
+"Calibration error, noisy",cwd,0.108
+"Calibration error, noisy",cpr_native,0.106
+"Calibration error, noisy",cpr_all,0.106
+"Calibration error, Spambase, clean",none,0.028
+"Calibration error, Spambase, clean",fixed1,0.025
+"Calibration error, Spambase, clean",ctrlA,0.024
+"Calibration error, Spambase, clean",ctrlB,0.021
+"Calibration error, Spambase, clean",adadecay,0.026
+"Calibration error, Spambase, clean",awd,0.024
+"Calibration error, Spambase, clean",swd,0.046
+"Calibration error, Spambase, clean",cwd,0.028
+"Calibration error, Spambase, clean",cpr_native,0.021
+"Calibration error, Spambase, clean",cpr_all,0.021
+"Calibration error, noisy",none,0.087
+"Calibration error, noisy",fixed1,0.215
+"Calibration error, noisy",ctrlA,0.141
+"Calibration error, noisy",ctrlB,0.191
+"Calibration error, noisy",adadecay,0.222
+"Calibration error, noisy",awd,0.219
+"Calibration error, noisy",swd,0.217
+"Calibration error, noisy",cwd,0.141
+"Calibration error, noisy",cpr_native,0.159
+"Calibration error, noisy",cpr_all,0.144
+"Calibration error, QSAR, clean",none,0.055
+"Calibration error, QSAR, clean",fixed1,0.055
+"Calibration error, QSAR, clean",ctrlA,0.055
+"Calibration error, QSAR, clean",ctrlB,0.055
+"Calibration error, QSAR, clean",adadecay,0.055
+"Calibration error, QSAR, clean",awd,0.055
+"Calibration error, QSAR, clean",swd,0.055
+"Calibration error, QSAR, clean",cwd,0.055
+"Calibration error, QSAR, clean",cpr_native,0.055
+"Calibration error, QSAR, clean",cpr_all,0.055
+"Calibration error, noisy",none,0.069
+"Calibration error, noisy",fixed1,0.130
+"Calibration error, noisy",ctrlA,0.073
+"Calibration error, noisy",ctrlB,0.072
+"Calibration error, noisy",adadecay,0.135
+"Calibration error, noisy",awd,0.070
+"Calibration error, noisy",swd,0.125
+"Calibration error, noisy",cwd,0.070
+"Calibration error, noisy",cpr_native,0.079
+"Calibration error, noisy",cpr_all,0.080
+"Calibration error, Waveform, clean",none,0.049
+"Calibration error, Waveform, clean",fixed1,0.033
+"Calibration error, Waveform, clean",ctrlA,0.021
+"Calibration error, Waveform, clean",ctrlB,0.027
+"Calibration error, Waveform, clean",adadecay,0.169
+"Calibration error, Waveform, clean",awd,0.037
+"Calibration error, Waveform, clean",swd,0.052
+"Calibration error, Waveform, clean",cwd,0.025
+"Calibration error, Waveform, clean",cpr_native,0.023
+"Calibration error, Waveform, clean",cpr_all,0.026
+"Calibration error, noisy",none,0.091
+"Calibration error, noisy",fixed1,0.284
+"Calibration error, noisy",ctrlA,0.137
+"Calibration error, noisy",ctrlB,0.213
+"Calibration error, noisy",adadecay,0.300
+"Calibration error, noisy",awd,0.187
+"Calibration error, noisy",swd,0.224
+"Calibration error, noisy",cwd,0.157
+"Calibration error, noisy",cpr_native,0.154
+"Calibration error, noisy",cpr_all,0.154
+"Calibration error, MFeat, clean",none,0.022
+"Calibration error, MFeat, clean",fixed1,0.016
+"Calibration error, MFeat, clean",ctrlA,0.043
+"Calibration error, MFeat, clean",ctrlB,0.040
+"Calibration error, MFeat, clean",adadecay,0.035
+"Calibration error, MFeat, clean",awd,0.016
+"Calibration error, MFeat, clean",swd,0.014
+"Calibration error, MFeat, clean",cwd,0.013
+"Calibration error, MFeat, clean",cpr_native,0.047
+"Calibration error, MFeat, clean",cpr_all,0.050
+"Calibration error, noisy",none,0.185
+"Calibration error, noisy",fixed1,0.269
+"Calibration error, noisy",ctrlA,0.334
+"Calibration error, noisy",ctrlB,0.417
+"Calibration error, noisy",adadecay,0.230
+"Calibration error, noisy",awd,0.248
+"Calibration error, noisy",swd,0.354
+"Calibration error, noisy",cwd,0.225
+"Calibration error, noisy",cpr_native,0.332
+"Calibration error, noisy",cpr_all,0.397
+"Calibration error, Satimage, clean",none,0.024
+"Calibration error, Satimage, clean",fixed1,0.032
+"Calibration error, Satimage, clean",ctrlA,0.017
+"Calibration error, Satimage, clean",ctrlB,0.024
+"Calibration error, Satimage, clean",adadecay,0.024
+"Calibration error, Satimage, clean",awd,0.024
+"Calibration error, Satimage, clean",swd,0.024
+"Calibration error, Satimage, clean",cwd,0.018
+"Calibration error, Satimage, clean",cpr_native,0.020
+"Calibration error, Satimage, clean",cpr_all,0.020
+"Calibration error, noisy",none,0.175
+"Calibration error, noisy",fixed1,0.174
+"Calibration error, noisy",ctrlA,0.178
+"Calibration error, noisy",ctrlB,0.179
+"Calibration error, noisy",adadecay,0.181
+"Calibration error, noisy",awd,0.171
+"Calibration error, noisy",swd,0.155
+"Calibration error, noisy",cwd,0.173
+"Calibration error, noisy",cpr_native,0.178
+"Calibration error, noisy",cpr_all,0.178

@@ -1,0 +1,36 @@
+{
+ "classes": 10,
+ "files": {
+  "labels.npz": "1304d8448807575d76a3c3256fd0c501188fa23bab51a2201a4727de916b3df6",
+  "test.npz": "6069ba3b95e5c663edab6dcc182d4adbb237b245ba2f35c77ec9cb64fd497dbc",
+  "train.npz": "f2ee62b8dae45fd8334644490a7e3dbce96fb31cc00d7d6c2978bce06782c848"
+ },
+ "held_out": {
+  "clean": 5000,
+  "random1": 5000,
+  "worst": 4999
+ },
+ "lock_sha256": "6d77de3cb58b26b3fec661c421bebea3b68cc0201cf32eaf64a15363031eaa05",
+ "mean": [
+  0.4913996786152028,
+  0.4821584083946074,
+  0.4465309144454644
+ ],
+ "prepared_at": "2026-12-21T10:57:24+03:00",
+ "sd": [
+  0.24703223246326983,
+  0.2434851280000544,
+  0.26158784172796695
+ ],
+ "sources": {
+  "CIFAR-10_human.pt": "873e69c39cb9b5e97fb6bae2d60bb59b38a5cbc31d2b868f7903dcb2b9dd2310",
+  "cifar-10-python.tar.gz": "6d958be074577803d12ecdefd02955f39262c83c16fe9348329d7fe0b5c001ce"
+ },
+ "test_images": 10000,
+ "train_images": 50000,
+ "wrong_labels": {
+  "clean": 0.0,
+  "random1": 0.17234,
+  "worst": 0.40208
+ }
+}

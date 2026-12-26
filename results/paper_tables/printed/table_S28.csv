@@ -1,0 +1,649 @@
+row,column,value
+"Clean labels, Constant",Search of the rate: with ties,9
+"Clean labels, Constant",Search of the rate: rate at low end,47
+"Clean labels, Constant",Search of the rate: rate at high end,20
+"Clean labels, Constant",Search of the rate: clean labels choose other,0
+"Clean labels, Constant",Search of the strength: with ties,24
+"Clean labels, Constant",Search of the strength: strength at low end,20
+"Clean labels, Constant",Search of the strength: strength at high end,0
+"Clean labels, Constant",Search of the strength: clean labels choose other,0
+"Clean labels, Constant",Joint search: with ties,22
+"Clean labels, Constant",Joint search: strength at low end,22
+"Clean labels, Constant",Joint search: strength at high end,0
+"Clean labels, Constant",Joint search: rate at low end,29
+"Clean labels, Constant",Joint search: rate at high end,28
+"Clean labels, Constant",Joint search: clean labels choose other,0
+"Clean labels, Constant","Joint, without zero: with ties",22
+"Clean labels, Constant","Joint, without zero: strength at low end",33
+"Clean labels, Constant","Joint, without zero: strength at high end",0
+"Clean labels, Constant","Joint, without zero: rate at low end",29
+"Clean labels, Constant","Joint, without zero: rate at high end",27
+"Clean labels, Constant","Joint, without zero: clean labels choose other",0
+"Clean labels, A",Search of the rate: with ties,7
+"Clean labels, A",Search of the rate: rate at low end,32
+"Clean labels, A",Search of the rate: rate at high end,24
+"Clean labels, A",Search of the rate: clean labels choose other,0
+"Clean labels, A",Search of the strength: with ties,16
+"Clean labels, A",Search of the strength: strength at low end,28
+"Clean labels, A",Search of the strength: strength at high end,0
+"Clean labels, A",Search of the strength: clean labels choose other,0
+"Clean labels, A",Joint search: with ties,19
+"Clean labels, A",Joint search: strength at low end,24
+"Clean labels, A",Joint search: strength at high end,0
+"Clean labels, A",Joint search: rate at low end,31
+"Clean labels, A",Joint search: rate at high end,32
+"Clean labels, A",Joint search: clean labels choose other,0
+"Clean labels, A","Joint, without zero: with ties",16
+"Clean labels, A","Joint, without zero: strength at low end",40
+"Clean labels, A","Joint, without zero: strength at high end",0
+"Clean labels, A","Joint, without zero: rate at low end",31
+"Clean labels, A","Joint, without zero: rate at high end",32
+"Clean labels, A","Joint, without zero: clean labels choose other",0
+"Clean labels, B",Search of the rate: with ties,5
+"Clean labels, B",Search of the rate: rate at low end,29
+"Clean labels, B",Search of the rate: rate at high end,34
+"Clean labels, B",Search of the rate: clean labels choose other,0
+"Clean labels, B",Search of the strength: with ties,10
+"Clean labels, B",Search of the strength: strength at low end,25
+"Clean labels, B",Search of the strength: strength at high end,1
+"Clean labels, B",Search of the strength: clean labels choose other,0
+"Clean labels, B",Joint search: with ties,16
+"Clean labels, B",Joint search: strength at low end,27
+"Clean labels, B",Joint search: strength at high end,2
+"Clean labels, B",Joint search: rate at low end,28
+"Clean labels, B",Joint search: rate at high end,32
+"Clean labels, B",Joint search: clean labels choose other,0
+"Clean labels, B","Joint, without zero: with ties",9
+"Clean labels, B","Joint, without zero: strength at low end",49
+"Clean labels, B","Joint, without zero: strength at high end",2
+"Clean labels, B","Joint, without zero: rate at low end",26
+"Clean labels, B","Joint, without zero: rate at high end",30
+"Clean labels, B","Joint, without zero: clean labels choose other",0
+"Clean labels, AdaDecay",Search of the rate: with ties,12
+"Clean labels, AdaDecay",Search of the rate: rate at low end,49
+"Clean labels, AdaDecay",Search of the rate: rate at high end,15
+"Clean labels, AdaDecay",Search of the rate: clean labels choose other,0
+"Clean labels, AdaDecay",Search of the strength: with ties,13
+"Clean labels, AdaDecay",Search of the strength: strength at low end,27
+"Clean labels, AdaDecay",Search of the strength: strength at high end,0
+"Clean labels, AdaDecay",Search of the strength: clean labels choose other,0
+"Clean labels, AdaDecay",Joint search: with ties,23
+"Clean labels, AdaDecay",Joint search: strength at low end,36
+"Clean labels, AdaDecay",Joint search: strength at high end,0
+"Clean labels, AdaDecay",Joint search: rate at low end,30
+"Clean labels, AdaDecay",Joint search: rate at high end,23
+"Clean labels, AdaDecay",Joint search: clean labels choose other,0
+"Clean labels, AdaDecay","Joint, without zero: with ties",19
+"Clean labels, AdaDecay","Joint, without zero: strength at low end",54
+"Clean labels, AdaDecay","Joint, without zero: strength at high end",0
+"Clean labels, AdaDecay","Joint, without zero: rate at low end",31
+"Clean labels, AdaDecay","Joint, without zero: rate at high end",20
+"Clean labels, AdaDecay","Joint, without zero: clean labels choose other",0
+"Clean labels, AWD",Search of the rate: with ties,12
+"Clean labels, AWD",Search of the rate: rate at low end,42
+"Clean labels, AWD",Search of the rate: rate at high end,24
+"Clean labels, AWD",Search of the rate: clean labels choose other,0
+"Clean labels, AWD",Search of the strength: with ties,16
+"Clean labels, AWD",Search of the strength: strength at low end,23
+"Clean labels, AWD",Search of the strength: strength at high end,0
+"Clean labels, AWD",Search of the strength: clean labels choose other,0
+"Clean labels, AWD",Joint search: with ties,21
+"Clean labels, AWD",Joint search: strength at low end,24
+"Clean labels, AWD",Joint search: strength at high end,2
+"Clean labels, AWD",Joint search: rate at low end,28
+"Clean labels, AWD",Joint search: rate at high end,31
+"Clean labels, AWD",Joint search: clean labels choose other,0
+"Clean labels, AWD","Joint, without zero: with ties",17
+"Clean labels, AWD","Joint, without zero: strength at low end",34
+"Clean labels, AWD","Joint, without zero: strength at high end",2
+"Clean labels, AWD","Joint, without zero: rate at low end",30
+"Clean labels, AWD","Joint, without zero: rate at high end",32
+"Clean labels, AWD","Joint, without zero: clean labels choose other",0
+"Clean labels, SWD",Search of the rate: with ties,11
+"Clean labels, SWD",Search of the rate: rate at low end,30
+"Clean labels, SWD",Search of the rate: rate at high end,23
+"Clean labels, SWD",Search of the rate: clean labels choose other,0
+"Clean labels, SWD",Search of the strength: with ties,18
+"Clean labels, SWD",Search of the strength: strength at low end,20
+"Clean labels, SWD",Search of the strength: strength at high end,0
+"Clean labels, SWD",Search of the strength: clean labels choose other,0
+"Clean labels, SWD",Joint search: with ties,18
+"Clean labels, SWD",Joint search: strength at low end,21
+"Clean labels, SWD",Joint search: strength at high end,0
+"Clean labels, SWD",Joint search: rate at low end,24
+"Clean labels, SWD",Joint search: rate at high end,32
+"Clean labels, SWD",Joint search: clean labels choose other,0
+"Clean labels, SWD","Joint, without zero: with ties",21
+"Clean labels, SWD","Joint, without zero: strength at low end",34
+"Clean labels, SWD","Joint, without zero: strength at high end",0
+"Clean labels, SWD","Joint, without zero: rate at low end",23
+"Clean labels, SWD","Joint, without zero: rate at high end",29
+"Clean labels, SWD","Joint, without zero: clean labels choose other",0
+"Clean labels, CWD",Search of the rate: with ties,11
+"Clean labels, CWD",Search of the rate: rate at low end,38
+"Clean labels, CWD",Search of the rate: rate at high end,19
+"Clean labels, CWD",Search of the rate: clean labels choose other,0
+"Clean labels, CWD",Search of the strength: with ties,15
+"Clean labels, CWD",Search of the strength: strength at low end,16
+"Clean labels, CWD",Search of the strength: strength at high end,1
+"Clean labels, CWD",Search of the strength: clean labels choose other,0
+"Clean labels, CWD",Joint search: with ties,24
+"Clean labels, CWD",Joint search: strength at low end,17
+"Clean labels, CWD",Joint search: strength at high end,3
+"Clean labels, CWD",Joint search: rate at low end,24
+"Clean labels, CWD",Joint search: rate at high end,35
+"Clean labels, CWD",Joint search: clean labels choose other,0
+"Clean labels, CWD","Joint, without zero: with ties",24
+"Clean labels, CWD","Joint, without zero: strength at low end",27
+"Clean labels, CWD","Joint, without zero: strength at high end",3
+"Clean labels, CWD","Joint, without zero: rate at low end",26
+"Clean labels, CWD","Joint, without zero: rate at high end",32
+"Clean labels, CWD","Joint, without zero: clean labels choose other",0
+"Clean labels, CPR",Search of the strength: with ties,27
+"Clean labels, CPR",Search of the strength: strength at low end,21
+"Clean labels, CPR",Search of the strength: strength at high end,5
+"Clean labels, CPR",Search of the strength: clean labels choose other,0
+"Clean labels, CPR",Joint search: with ties,24
+"Clean labels, CPR",Joint search: strength at low end,19
+"Clean labels, CPR",Joint search: strength at high end,6
+"Clean labels, CPR",Joint search: rate at low end,27
+"Clean labels, CPR",Joint search: rate at high end,39
+"Clean labels, CPR",Joint search: clean labels choose other,0
+"Clean labels, CPR","Joint, without zero: with ties",22
+"Clean labels, CPR","Joint, without zero: strength at low end",26
+"Clean labels, CPR","Joint, without zero: strength at high end",6
+"Clean labels, CPR","Joint, without zero: rate at low end",28
+"Clean labels, CPR","Joint, without zero: rate at high end",37
+"Clean labels, CPR","Joint, without zero: clean labels choose other",0
+"Clean labels, Constant, GCE",Joint search: with ties,19
+"Clean labels, Constant, GCE",Joint search: strength at low end,28
+"Clean labels, Constant, GCE",Joint search: strength at high end,0
+"Clean labels, Constant, GCE",Joint search: rate at low end,27
+"Clean labels, Constant, GCE",Joint search: rate at high end,33
+"Clean labels, Constant, GCE",Joint search: clean labels choose other,0
+"Symmetric 20%, Constant",Search of the rate: with ties,3
+"Symmetric 20%, Constant",Search of the rate: rate at low end,41
+"Symmetric 20%, Constant",Search of the rate: rate at high end,19
+"Symmetric 20%, Constant",Search of the rate: clean labels choose other,10
+"Symmetric 20%, Constant",Search of the strength: with ties,16
+"Symmetric 20%, Constant",Search of the strength: strength at low end,14
+"Symmetric 20%, Constant",Search of the strength: strength at high end,1
+"Symmetric 20%, Constant",Search of the strength: clean labels choose other,28
+"Symmetric 20%, Constant",Joint search: with ties,15
+"Symmetric 20%, Constant",Joint search: strength at low end,10
+"Symmetric 20%, Constant",Joint search: strength at high end,3
+"Symmetric 20%, Constant",Joint search: rate at low end,38
+"Symmetric 20%, Constant",Joint search: rate at high end,22
+"Symmetric 20%, Constant",Joint search: clean labels choose other,34
+"Symmetric 20%, Constant","Joint, without zero: with ties",14
+"Symmetric 20%, Constant","Joint, without zero: strength at low end",18
+"Symmetric 20%, Constant","Joint, without zero: strength at high end",3
+"Symmetric 20%, Constant","Joint, without zero: rate at low end",40
+"Symmetric 20%, Constant","Joint, without zero: rate at high end",22
+"Symmetric 20%, Constant","Joint, without zero: clean labels choose other",32
+"Symmetric 20%, A",Search of the rate: with ties,6
+"Symmetric 20%, A",Search of the rate: rate at low end,28
+"Symmetric 20%, A",Search of the rate: rate at high end,33
+"Symmetric 20%, A",Search of the rate: clean labels choose other,18
+"Symmetric 20%, A",Search of the strength: with ties,8
+"Symmetric 20%, A",Search of the strength: strength at low end,10
+"Symmetric 20%, A",Search of the strength: strength at high end,1
+"Symmetric 20%, A",Search of the strength: clean labels choose other,24
+"Symmetric 20%, A",Joint search: with ties,16
+"Symmetric 20%, A",Joint search: strength at low end,13
+"Symmetric 20%, A",Joint search: strength at high end,2
+"Symmetric 20%, A",Joint search: rate at low end,34
+"Symmetric 20%, A",Joint search: rate at high end,24
+"Symmetric 20%, A",Joint search: clean labels choose other,42
+"Symmetric 20%, A","Joint, without zero: with ties",16
+"Symmetric 20%, A","Joint, without zero: strength at low end",21
+"Symmetric 20%, A","Joint, without zero: strength at high end",2
+"Symmetric 20%, A","Joint, without zero: rate at low end",33
+"Symmetric 20%, A","Joint, without zero: rate at high end",24
+"Symmetric 20%, A","Joint, without zero: clean labels choose other",39
+"Symmetric 20%, B",Search of the rate: with ties,7
+"Symmetric 20%, B",Search of the rate: rate at low end,34
+"Symmetric 20%, B",Search of the rate: rate at high end,21
+"Symmetric 20%, B",Search of the rate: clean labels choose other,18
+"Symmetric 20%, B",Search of the strength: with ties,9
+"Symmetric 20%, B",Search of the strength: strength at low end,12
+"Symmetric 20%, B",Search of the strength: strength at high end,1
+"Symmetric 20%, B",Search of the strength: clean labels choose other,35
+"Symmetric 20%, B",Joint search: with ties,13
+"Symmetric 20%, B",Joint search: strength at low end,16
+"Symmetric 20%, B",Joint search: strength at high end,1
+"Symmetric 20%, B",Joint search: rate at low end,35
+"Symmetric 20%, B",Joint search: rate at high end,24
+"Symmetric 20%, B",Joint search: clean labels choose other,34
+"Symmetric 20%, B","Joint, without zero: with ties",16
+"Symmetric 20%, B","Joint, without zero: strength at low end",20
+"Symmetric 20%, B","Joint, without zero: strength at high end",1
+"Symmetric 20%, B","Joint, without zero: rate at low end",36
+"Symmetric 20%, B","Joint, without zero: rate at high end",23
+"Symmetric 20%, B","Joint, without zero: clean labels choose other",32
+"Symmetric 20%, AdaDecay",Search of the rate: with ties,7
+"Symmetric 20%, AdaDecay",Search of the rate: rate at low end,41
+"Symmetric 20%, AdaDecay",Search of the rate: rate at high end,14
+"Symmetric 20%, AdaDecay",Search of the rate: clean labels choose other,11
+"Symmetric 20%, AdaDecay",Search of the strength: with ties,13
+"Symmetric 20%, AdaDecay",Search of the strength: strength at low end,13
+"Symmetric 20%, AdaDecay",Search of the strength: strength at high end,1
+"Symmetric 20%, AdaDecay",Search of the strength: clean labels choose other,30
+"Symmetric 20%, AdaDecay",Joint search: with ties,16
+"Symmetric 20%, AdaDecay",Joint search: strength at low end,16
+"Symmetric 20%, AdaDecay",Joint search: strength at high end,2
+"Symmetric 20%, AdaDecay",Joint search: rate at low end,41
+"Symmetric 20%, AdaDecay",Joint search: rate at high end,19
+"Symmetric 20%, AdaDecay",Joint search: clean labels choose other,39
+"Symmetric 20%, AdaDecay","Joint, without zero: with ties",18
+"Symmetric 20%, AdaDecay","Joint, without zero: strength at low end",29
+"Symmetric 20%, AdaDecay","Joint, without zero: strength at high end",2
+"Symmetric 20%, AdaDecay","Joint, without zero: rate at low end",43
+"Symmetric 20%, AdaDecay","Joint, without zero: rate at high end",16
+"Symmetric 20%, AdaDecay","Joint, without zero: clean labels choose other",36
+"Symmetric 20%, AWD",Search of the rate: with ties,7
+"Symmetric 20%, AWD",Search of the rate: rate at low end,42
+"Symmetric 20%, AWD",Search of the rate: rate at high end,16
+"Symmetric 20%, AWD",Search of the rate: clean labels choose other,16
+"Symmetric 20%, AWD",Search of the strength: with ties,13
+"Symmetric 20%, AWD",Search of the strength: strength at low end,16
+"Symmetric 20%, AWD",Search of the strength: strength at high end,3
+"Symmetric 20%, AWD",Search of the strength: clean labels choose other,21
+"Symmetric 20%, AWD",Joint search: with ties,23
+"Symmetric 20%, AWD",Joint search: strength at low end,18
+"Symmetric 20%, AWD",Joint search: strength at high end,2
+"Symmetric 20%, AWD",Joint search: rate at low end,43
+"Symmetric 20%, AWD",Joint search: rate at high end,19
+"Symmetric 20%, AWD",Joint search: clean labels choose other,44
+"Symmetric 20%, AWD","Joint, without zero: with ties",23
+"Symmetric 20%, AWD","Joint, without zero: strength at low end",20
+"Symmetric 20%, AWD","Joint, without zero: strength at high end",2
+"Symmetric 20%, AWD","Joint, without zero: rate at low end",43
+"Symmetric 20%, AWD","Joint, without zero: rate at high end",19
+"Symmetric 20%, AWD","Joint, without zero: clean labels choose other",44
+"Symmetric 20%, SWD",Search of the rate: with ties,9
+"Symmetric 20%, SWD",Search of the rate: rate at low end,33
+"Symmetric 20%, SWD",Search of the rate: rate at high end,25
+"Symmetric 20%, SWD",Search of the rate: clean labels choose other,18
+"Symmetric 20%, SWD",Search of the strength: with ties,11
+"Symmetric 20%, SWD",Search of the strength: strength at low end,10
+"Symmetric 20%, SWD",Search of the strength: strength at high end,0
+"Symmetric 20%, SWD",Search of the strength: clean labels choose other,29
+"Symmetric 20%, SWD",Joint search: with ties,20
+"Symmetric 20%, SWD",Joint search: strength at low end,14
+"Symmetric 20%, SWD",Joint search: strength at high end,0
+"Symmetric 20%, SWD",Joint search: rate at low end,29
+"Symmetric 20%, SWD",Joint search: rate at high end,26
+"Symmetric 20%, SWD",Joint search: clean labels choose other,38
+"Symmetric 20%, SWD","Joint, without zero: with ties",22
+"Symmetric 20%, SWD","Joint, without zero: strength at low end",23
+"Symmetric 20%, SWD","Joint, without zero: strength at high end",0
+"Symmetric 20%, SWD","Joint, without zero: rate at low end",30
+"Symmetric 20%, SWD","Joint, without zero: rate at high end",24
+"Symmetric 20%, SWD","Joint, without zero: clean labels choose other",40
+"Symmetric 20%, CWD",Search of the rate: with ties,12
+"Symmetric 20%, CWD",Search of the rate: rate at low end,37
+"Symmetric 20%, CWD",Search of the rate: rate at high end,22
+"Symmetric 20%, CWD",Search of the rate: clean labels choose other,17
+"Symmetric 20%, CWD",Search of the strength: with ties,9
+"Symmetric 20%, CWD",Search of the strength: strength at low end,9
+"Symmetric 20%, CWD",Search of the strength: strength at high end,8
+"Symmetric 20%, CWD",Search of the strength: clean labels choose other,25
+"Symmetric 20%, CWD",Joint search: with ties,11
+"Symmetric 20%, CWD",Joint search: strength at low end,11
+"Symmetric 20%, CWD",Joint search: strength at high end,11
+"Symmetric 20%, CWD",Joint search: rate at low end,30
+"Symmetric 20%, CWD",Joint search: rate at high end,17
+"Symmetric 20%, CWD",Joint search: clean labels choose other,38
+"Symmetric 20%, CWD","Joint, without zero: with ties",10
+"Symmetric 20%, CWD","Joint, without zero: strength at low end",16
+"Symmetric 20%, CWD","Joint, without zero: strength at high end",11
+"Symmetric 20%, CWD","Joint, without zero: rate at low end",31
+"Symmetric 20%, CWD","Joint, without zero: rate at high end",17
+"Symmetric 20%, CWD","Joint, without zero: clean labels choose other",38
+"Symmetric 20%, CPR",Search of the strength: with ties,16
+"Symmetric 20%, CPR",Search of the strength: strength at low end,10
+"Symmetric 20%, CPR",Search of the strength: strength at high end,14
+"Symmetric 20%, CPR",Search of the strength: clean labels choose other,33
+"Symmetric 20%, CPR",Joint search: with ties,20
+"Symmetric 20%, CPR",Joint search: strength at low end,7
+"Symmetric 20%, CPR",Joint search: strength at high end,8
+"Symmetric 20%, CPR",Joint search: rate at low end,21
+"Symmetric 20%, CPR",Joint search: rate at high end,29
+"Symmetric 20%, CPR",Joint search: clean labels choose other,53
+"Symmetric 20%, CPR","Joint, without zero: with ties",18
+"Symmetric 20%, CPR","Joint, without zero: strength at low end",19
+"Symmetric 20%, CPR","Joint, without zero: strength at high end",8
+"Symmetric 20%, CPR","Joint, without zero: rate at low end",21
+"Symmetric 20%, CPR","Joint, without zero: rate at high end",30
+"Symmetric 20%, CPR","Joint, without zero: clean labels choose other",50
+"Symmetric 20%, Constant, GCE",Joint search: with ties,21
+"Symmetric 20%, Constant, GCE",Joint search: strength at low end,17
+"Symmetric 20%, Constant, GCE",Joint search: strength at high end,0
+"Symmetric 20%, Constant, GCE",Joint search: rate at low end,37
+"Symmetric 20%, Constant, GCE",Joint search: rate at high end,22
+"Symmetric 20%, Constant, GCE",Joint search: clean labels choose other,37
+"Class-dependent 20%, Constant",Search of the rate: with ties,7
+"Class-dependent 20%, Constant",Search of the rate: rate at low end,42
+"Class-dependent 20%, Constant",Search of the rate: rate at high end,18
+"Class-dependent 20%, Constant",Search of the rate: clean labels choose other,25
+"Class-dependent 20%, Constant",Search of the strength: with ties,18
+"Class-dependent 20%, Constant",Search of the strength: strength at low end,12
+"Class-dependent 20%, Constant",Search of the strength: strength at high end,0
+"Class-dependent 20%, Constant",Search of the strength: clean labels choose other,45
+"Class-dependent 20%, Constant",Joint search: with ties,20
+"Class-dependent 20%, Constant",Joint search: strength at low end,12
+"Class-dependent 20%, Constant",Joint search: strength at high end,0
+"Class-dependent 20%, Constant",Joint search: rate at low end,34
+"Class-dependent 20%, Constant",Joint search: rate at high end,24
+"Class-dependent 20%, Constant",Joint search: clean labels choose other,58
+"Class-dependent 20%, A",Search of the rate: with ties,7
+"Class-dependent 20%, A",Search of the rate: rate at low end,26
+"Class-dependent 20%, A",Search of the rate: rate at high end,28
+"Class-dependent 20%, A",Search of the rate: clean labels choose other,32
+"Class-dependent 20%, A",Search of the strength: with ties,16
+"Class-dependent 20%, A",Search of the strength: strength at low end,17
+"Class-dependent 20%, A",Search of the strength: strength at high end,0
+"Class-dependent 20%, A",Search of the strength: clean labels choose other,36
+"Class-dependent 20%, A",Joint search: with ties,16
+"Class-dependent 20%, A",Joint search: strength at low end,16
+"Class-dependent 20%, A",Joint search: strength at high end,0
+"Class-dependent 20%, A",Joint search: rate at low end,25
+"Class-dependent 20%, A",Joint search: rate at high end,28
+"Class-dependent 20%, A",Joint search: clean labels choose other,56
+"Class-dependent 20%, B",Search of the rate: with ties,8
+"Class-dependent 20%, B",Search of the rate: rate at low end,35
+"Class-dependent 20%, B",Search of the rate: rate at high end,26
+"Class-dependent 20%, B",Search of the rate: clean labels choose other,36
+"Class-dependent 20%, B",Search of the strength: with ties,13
+"Class-dependent 20%, B",Search of the strength: strength at low end,17
+"Class-dependent 20%, B",Search of the strength: strength at high end,2
+"Class-dependent 20%, B",Search of the strength: clean labels choose other,43
+"Class-dependent 20%, B",Joint search: with ties,17
+"Class-dependent 20%, B",Joint search: strength at low end,14
+"Class-dependent 20%, B",Joint search: strength at high end,1
+"Class-dependent 20%, B",Joint search: rate at low end,32
+"Class-dependent 20%, B",Joint search: rate at high end,24
+"Class-dependent 20%, B",Joint search: clean labels choose other,58
+"Class-dependent 20%, AdaDecay",Search of the rate: with ties,3
+"Class-dependent 20%, AdaDecay",Search of the rate: rate at low end,39
+"Class-dependent 20%, AdaDecay",Search of the rate: rate at high end,24
+"Class-dependent 20%, AdaDecay",Search of the rate: clean labels choose other,34
+"Class-dependent 20%, AdaDecay",Search of the strength: with ties,13
+"Class-dependent 20%, AdaDecay",Search of the strength: strength at low end,18
+"Class-dependent 20%, AdaDecay",Search of the strength: strength at high end,1
+"Class-dependent 20%, AdaDecay",Search of the strength: clean labels choose other,41
+"Class-dependent 20%, AdaDecay",Joint search: with ties,14
+"Class-dependent 20%, AdaDecay",Joint search: strength at low end,21
+"Class-dependent 20%, AdaDecay",Joint search: strength at high end,0
+"Class-dependent 20%, AdaDecay",Joint search: rate at low end,35
+"Class-dependent 20%, AdaDecay",Joint search: rate at high end,20
+"Class-dependent 20%, AdaDecay",Joint search: clean labels choose other,54
+"Class-dependent 20%, AWD",Search of the rate: with ties,5
+"Class-dependent 20%, AWD",Search of the rate: rate at low end,40
+"Class-dependent 20%, AWD",Search of the rate: rate at high end,20
+"Class-dependent 20%, AWD",Search of the rate: clean labels choose other,23
+"Class-dependent 20%, AWD",Search of the strength: with ties,9
+"Class-dependent 20%, AWD",Search of the strength: strength at low end,13
+"Class-dependent 20%, AWD",Search of the strength: strength at high end,4
+"Class-dependent 20%, AWD",Search of the strength: clean labels choose other,45
+"Class-dependent 20%, AWD",Joint search: with ties,14
+"Class-dependent 20%, AWD",Joint search: strength at low end,13
+"Class-dependent 20%, AWD",Joint search: strength at high end,1
+"Class-dependent 20%, AWD",Joint search: rate at low end,33
+"Class-dependent 20%, AWD",Joint search: rate at high end,19
+"Class-dependent 20%, AWD",Joint search: clean labels choose other,61
+"Class-dependent 20%, SWD",Search of the rate: with ties,5
+"Class-dependent 20%, SWD",Search of the rate: rate at low end,35
+"Class-dependent 20%, SWD",Search of the rate: rate at high end,28
+"Class-dependent 20%, SWD",Search of the rate: clean labels choose other,33
+"Class-dependent 20%, SWD",Search of the strength: with ties,14
+"Class-dependent 20%, SWD",Search of the strength: strength at low end,15
+"Class-dependent 20%, SWD",Search of the strength: strength at high end,0
+"Class-dependent 20%, SWD",Search of the strength: clean labels choose other,38
+"Class-dependent 20%, SWD",Joint search: with ties,18
+"Class-dependent 20%, SWD",Joint search: strength at low end,19
+"Class-dependent 20%, SWD",Joint search: strength at high end,0
+"Class-dependent 20%, SWD",Joint search: rate at low end,26
+"Class-dependent 20%, SWD",Joint search: rate at high end,28
+"Class-dependent 20%, SWD",Joint search: clean labels choose other,56
+"Class-dependent 20%, CWD",Search of the rate: with ties,3
+"Class-dependent 20%, CWD",Search of the rate: rate at low end,33
+"Class-dependent 20%, CWD",Search of the rate: rate at high end,23
+"Class-dependent 20%, CWD",Search of the rate: clean labels choose other,24
+"Class-dependent 20%, CWD",Search of the strength: with ties,17
+"Class-dependent 20%, CWD",Search of the strength: strength at low end,14
+"Class-dependent 20%, CWD",Search of the strength: strength at high end,8
+"Class-dependent 20%, CWD",Search of the strength: clean labels choose other,42
+"Class-dependent 20%, CWD",Joint search: with ties,16
+"Class-dependent 20%, CWD",Joint search: strength at low end,12
+"Class-dependent 20%, CWD",Joint search: strength at high end,5
+"Class-dependent 20%, CWD",Joint search: rate at low end,22
+"Class-dependent 20%, CWD",Joint search: rate at high end,27
+"Class-dependent 20%, CWD",Joint search: clean labels choose other,57
+"Class-dependent 20%, CPR",Search of the strength: with ties,18
+"Class-dependent 20%, CPR",Search of the strength: strength at low end,11
+"Class-dependent 20%, CPR",Search of the strength: strength at high end,9
+"Class-dependent 20%, CPR",Search of the strength: clean labels choose other,53
+"Class-dependent 20%, CPR",Joint search: with ties,20
+"Class-dependent 20%, CPR",Joint search: strength at low end,10
+"Class-dependent 20%, CPR",Joint search: strength at high end,8
+"Class-dependent 20%, CPR",Joint search: rate at low end,24
+"Class-dependent 20%, CPR",Joint search: rate at high end,30
+"Class-dependent 20%, CPR",Joint search: clean labels choose other,64
+"Symmetric 10%, Constant",Search of the rate: with ties,6
+"Symmetric 10%, Constant",Search of the rate: rate at low end,39
+"Symmetric 10%, Constant",Search of the rate: rate at high end,15
+"Symmetric 10%, Constant",Search of the rate: clean labels choose other,13
+"Symmetric 10%, Constant",Search of the strength: with ties,16
+"Symmetric 10%, Constant",Search of the strength: strength at low end,15
+"Symmetric 10%, Constant",Search of the strength: strength at high end,0
+"Symmetric 10%, Constant",Search of the strength: clean labels choose other,17
+"Symmetric 10%, Constant",Joint search: with ties,15
+"Symmetric 10%, Constant",Joint search: strength at low end,12
+"Symmetric 10%, Constant",Joint search: strength at high end,2
+"Symmetric 10%, Constant",Joint search: rate at low end,32
+"Symmetric 10%, Constant",Joint search: rate at high end,22
+"Symmetric 10%, Constant",Joint search: clean labels choose other,28
+"Symmetric 10%, A",Search of the rate: with ties,6
+"Symmetric 10%, A",Search of the rate: rate at low end,33
+"Symmetric 10%, A",Search of the rate: rate at high end,18
+"Symmetric 10%, A",Search of the rate: clean labels choose other,16
+"Symmetric 10%, A",Search of the strength: with ties,17
+"Symmetric 10%, A",Search of the strength: strength at low end,19
+"Symmetric 10%, A",Search of the strength: strength at high end,0
+"Symmetric 10%, A",Search of the strength: clean labels choose other,18
+"Symmetric 10%, A",Joint search: with ties,22
+"Symmetric 10%, A",Joint search: strength at low end,23
+"Symmetric 10%, A",Joint search: strength at high end,0
+"Symmetric 10%, A",Joint search: rate at low end,33
+"Symmetric 10%, A",Joint search: rate at high end,16
+"Symmetric 10%, A",Joint search: clean labels choose other,26
+"Symmetric 10%, B",Search of the rate: with ties,4
+"Symmetric 10%, B",Search of the rate: rate at low end,33
+"Symmetric 10%, B",Search of the rate: rate at high end,24
+"Symmetric 10%, B",Search of the rate: clean labels choose other,10
+"Symmetric 10%, B",Search of the strength: with ties,16
+"Symmetric 10%, B",Search of the strength: strength at low end,21
+"Symmetric 10%, B",Search of the strength: strength at high end,0
+"Symmetric 10%, B",Search of the strength: clean labels choose other,24
+"Symmetric 10%, B",Joint search: with ties,17
+"Symmetric 10%, B",Joint search: strength at low end,23
+"Symmetric 10%, B",Joint search: strength at high end,1
+"Symmetric 10%, B",Joint search: rate at low end,30
+"Symmetric 10%, B",Joint search: rate at high end,20
+"Symmetric 10%, B",Joint search: clean labels choose other,29
+"Symmetric 10%, AdaDecay",Search of the rate: with ties,5
+"Symmetric 10%, AdaDecay",Search of the rate: rate at low end,42
+"Symmetric 10%, AdaDecay",Search of the rate: rate at high end,13
+"Symmetric 10%, AdaDecay",Search of the rate: clean labels choose other,8
+"Symmetric 10%, AdaDecay",Search of the strength: with ties,12
+"Symmetric 10%, AdaDecay",Search of the strength: strength at low end,25
+"Symmetric 10%, AdaDecay",Search of the strength: strength at high end,0
+"Symmetric 10%, AdaDecay",Search of the strength: clean labels choose other,18
+"Symmetric 10%, AdaDecay",Joint search: with ties,10
+"Symmetric 10%, AdaDecay",Joint search: strength at low end,27
+"Symmetric 10%, AdaDecay",Joint search: strength at high end,0
+"Symmetric 10%, AdaDecay",Joint search: rate at low end,34
+"Symmetric 10%, AdaDecay",Joint search: rate at high end,18
+"Symmetric 10%, AdaDecay",Joint search: clean labels choose other,34
+"Symmetric 10%, AWD",Search of the rate: with ties,7
+"Symmetric 10%, AWD",Search of the rate: rate at low end,41
+"Symmetric 10%, AWD",Search of the rate: rate at high end,17
+"Symmetric 10%, AWD",Search of the rate: clean labels choose other,15
+"Symmetric 10%, AWD",Search of the strength: with ties,14
+"Symmetric 10%, AWD",Search of the strength: strength at low end,14
+"Symmetric 10%, AWD",Search of the strength: strength at high end,2
+"Symmetric 10%, AWD",Search of the strength: clean labels choose other,18
+"Symmetric 10%, AWD",Joint search: with ties,20
+"Symmetric 10%, AWD",Joint search: strength at low end,14
+"Symmetric 10%, AWD",Joint search: strength at high end,3
+"Symmetric 10%, AWD",Joint search: rate at low end,34
+"Symmetric 10%, AWD",Joint search: rate at high end,17
+"Symmetric 10%, AWD",Joint search: clean labels choose other,33
+"Symmetric 10%, SWD",Search of the rate: with ties,4
+"Symmetric 10%, SWD",Search of the rate: rate at low end,39
+"Symmetric 10%, SWD",Search of the rate: rate at high end,17
+"Symmetric 10%, SWD",Search of the rate: clean labels choose other,17
+"Symmetric 10%, SWD",Search of the strength: with ties,12
+"Symmetric 10%, SWD",Search of the strength: strength at low end,14
+"Symmetric 10%, SWD",Search of the strength: strength at high end,0
+"Symmetric 10%, SWD",Search of the strength: clean labels choose other,15
+"Symmetric 10%, SWD",Joint search: with ties,19
+"Symmetric 10%, SWD",Joint search: strength at low end,15
+"Symmetric 10%, SWD",Joint search: strength at high end,0
+"Symmetric 10%, SWD",Joint search: rate at low end,32
+"Symmetric 10%, SWD",Joint search: rate at high end,23
+"Symmetric 10%, SWD",Joint search: clean labels choose other,33
+"Symmetric 10%, CWD",Search of the rate: with ties,4
+"Symmetric 10%, CWD",Search of the rate: rate at low end,31
+"Symmetric 10%, CWD",Search of the rate: rate at high end,24
+"Symmetric 10%, CWD",Search of the rate: clean labels choose other,23
+"Symmetric 10%, CWD",Search of the strength: with ties,15
+"Symmetric 10%, CWD",Search of the strength: strength at low end,15
+"Symmetric 10%, CWD",Search of the strength: strength at high end,7
+"Symmetric 10%, CWD",Search of the strength: clean labels choose other,34
+"Symmetric 10%, CWD",Joint search: with ties,10
+"Symmetric 10%, CWD",Joint search: strength at low end,13
+"Symmetric 10%, CWD",Joint search: strength at high end,6
+"Symmetric 10%, CWD",Joint search: rate at low end,27
+"Symmetric 10%, CWD",Joint search: rate at high end,29
+"Symmetric 10%, CWD",Joint search: clean labels choose other,32
+"Symmetric 10%, CPR",Search of the strength: with ties,20
+"Symmetric 10%, CPR",Search of the strength: strength at low end,14
+"Symmetric 10%, CPR",Search of the strength: strength at high end,7
+"Symmetric 10%, CPR",Search of the strength: clean labels choose other,24
+"Symmetric 10%, CPR",Joint search: with ties,26
+"Symmetric 10%, CPR",Joint search: strength at low end,14
+"Symmetric 10%, CPR",Joint search: strength at high end,10
+"Symmetric 10%, CPR",Joint search: rate at low end,25
+"Symmetric 10%, CPR",Joint search: rate at high end,31
+"Symmetric 10%, CPR",Joint search: clean labels choose other,39
+"Symmetric 40%, Constant",Search of the rate: with ties,7
+"Symmetric 40%, Constant",Search of the rate: rate at low end,34
+"Symmetric 40%, Constant",Search of the rate: rate at high end,22
+"Symmetric 40%, Constant",Search of the rate: clean labels choose other,30
+"Symmetric 40%, Constant",Search of the strength: with ties,8
+"Symmetric 40%, Constant",Search of the strength: strength at low end,6
+"Symmetric 40%, Constant",Search of the strength: strength at high end,2
+"Symmetric 40%, Constant",Search of the strength: clean labels choose other,47
+"Symmetric 40%, Constant",Joint search: with ties,15
+"Symmetric 40%, Constant",Joint search: strength at low end,6
+"Symmetric 40%, Constant",Joint search: strength at high end,2
+"Symmetric 40%, Constant",Joint search: rate at low end,38
+"Symmetric 40%, Constant",Joint search: rate at high end,18
+"Symmetric 40%, Constant",Joint search: clean labels choose other,60
+"Symmetric 40%, A",Search of the rate: with ties,5
+"Symmetric 40%, A",Search of the rate: rate at low end,29
+"Symmetric 40%, A",Search of the rate: rate at high end,25
+"Symmetric 40%, A",Search of the rate: clean labels choose other,32
+"Symmetric 40%, A",Search of the strength: with ties,6
+"Symmetric 40%, A",Search of the strength: strength at low end,10
+"Symmetric 40%, A",Search of the strength: strength at high end,1
+"Symmetric 40%, A",Search of the strength: clean labels choose other,35
+"Symmetric 40%, A",Joint search: with ties,12
+"Symmetric 40%, A",Joint search: strength at low end,8
+"Symmetric 40%, A",Joint search: strength at high end,1
+"Symmetric 40%, A",Joint search: rate at low end,32
+"Symmetric 40%, A",Joint search: rate at high end,27
+"Symmetric 40%, A",Joint search: clean labels choose other,53
+"Symmetric 40%, B",Search of the rate: with ties,6
+"Symmetric 40%, B",Search of the rate: rate at low end,31
+"Symmetric 40%, B",Search of the rate: rate at high end,29
+"Symmetric 40%, B",Search of the rate: clean labels choose other,34
+"Symmetric 40%, B",Search of the strength: with ties,6
+"Symmetric 40%, B",Search of the strength: strength at low end,8
+"Symmetric 40%, B",Search of the strength: strength at high end,9
+"Symmetric 40%, B",Search of the strength: clean labels choose other,43
+"Symmetric 40%, B",Joint search: with ties,15
+"Symmetric 40%, B",Joint search: strength at low end,7
+"Symmetric 40%, B",Joint search: strength at high end,12
+"Symmetric 40%, B",Joint search: rate at low end,28
+"Symmetric 40%, B",Joint search: rate at high end,24
+"Symmetric 40%, B",Joint search: clean labels choose other,63
+"Symmetric 40%, AdaDecay",Search of the rate: with ties,6
+"Symmetric 40%, AdaDecay",Search of the rate: rate at low end,39
+"Symmetric 40%, AdaDecay",Search of the rate: rate at high end,24
+"Symmetric 40%, AdaDecay",Search of the rate: clean labels choose other,24
+"Symmetric 40%, AdaDecay",Search of the strength: with ties,7
+"Symmetric 40%, AdaDecay",Search of the strength: strength at low end,12
+"Symmetric 40%, AdaDecay",Search of the strength: strength at high end,2
+"Symmetric 40%, AdaDecay",Search of the strength: clean labels choose other,47
+"Symmetric 40%, AdaDecay",Joint search: with ties,9
+"Symmetric 40%, AdaDecay",Joint search: strength at low end,12
+"Symmetric 40%, AdaDecay",Joint search: strength at high end,1
+"Symmetric 40%, AdaDecay",Joint search: rate at low end,42
+"Symmetric 40%, AdaDecay",Joint search: rate at high end,16
+"Symmetric 40%, AdaDecay",Joint search: clean labels choose other,61
+"Symmetric 40%, AWD",Search of the rate: with ties,3
+"Symmetric 40%, AWD",Search of the rate: rate at low end,40
+"Symmetric 40%, AWD",Search of the rate: rate at high end,24
+"Symmetric 40%, AWD",Search of the rate: clean labels choose other,35
+"Symmetric 40%, AWD",Search of the strength: with ties,8
+"Symmetric 40%, AWD",Search of the strength: strength at low end,12
+"Symmetric 40%, AWD",Search of the strength: strength at high end,3
+"Symmetric 40%, AWD",Search of the strength: clean labels choose other,43
+"Symmetric 40%, AWD",Joint search: with ties,18
+"Symmetric 40%, AWD",Joint search: strength at low end,8
+"Symmetric 40%, AWD",Joint search: strength at high end,0
+"Symmetric 40%, AWD",Joint search: rate at low end,38
+"Symmetric 40%, AWD",Joint search: rate at high end,21
+"Symmetric 40%, AWD",Joint search: clean labels choose other,59
+"Symmetric 40%, SWD",Search of the rate: with ties,3
+"Symmetric 40%, SWD",Search of the rate: rate at low end,30
+"Symmetric 40%, SWD",Search of the rate: rate at high end,31
+"Symmetric 40%, SWD",Search of the rate: clean labels choose other,37
+"Symmetric 40%, SWD",Search of the strength: with ties,9
+"Symmetric 40%, SWD",Search of the strength: strength at low end,7
+"Symmetric 40%, SWD",Search of the strength: strength at high end,0
+"Symmetric 40%, SWD",Search of the strength: clean labels choose other,40
+"Symmetric 40%, SWD",Joint search: with ties,12
+"Symmetric 40%, SWD",Joint search: strength at low end,9
+"Symmetric 40%, SWD",Joint search: strength at high end,0
+"Symmetric 40%, SWD",Joint search: rate at low end,40
+"Symmetric 40%, SWD",Joint search: rate at high end,21
+"Symmetric 40%, SWD",Joint search: clean labels choose other,54
+"Symmetric 40%, CWD",Search of the rate: with ties,5
+"Symmetric 40%, CWD",Search of the rate: rate at low end,36
+"Symmetric 40%, CWD",Search of the rate: rate at high end,25
+"Symmetric 40%, CWD",Search of the rate: clean labels choose other,39
+"Symmetric 40%, CWD",Search of the strength: with ties,14
+"Symmetric 40%, CWD",Search of the strength: strength at low end,9
+"Symmetric 40%, CWD",Search of the strength: strength at high end,6
+"Symmetric 40%, CWD",Search of the strength: clean labels choose other,38
+"Symmetric 40%, CWD",Joint search: with ties,17
+"Symmetric 40%, CWD",Joint search: strength at low end,8
+"Symmetric 40%, CWD",Joint search: strength at high end,7
+"Symmetric 40%, CWD",Joint search: rate at low end,35
+"Symmetric 40%, CWD",Joint search: rate at high end,22
+"Symmetric 40%, CWD",Joint search: clean labels choose other,66
+"Symmetric 40%, CPR",Search of the strength: with ties,14
+"Symmetric 40%, CPR",Search of the strength: strength at low end,7
+"Symmetric 40%, CPR",Search of the strength: strength at high end,10
+"Symmetric 40%, CPR",Search of the strength: clean labels choose other,58
+"Symmetric 40%, CPR",Joint search: with ties,18
+"Symmetric 40%, CPR",Joint search: strength at low end,7
+"Symmetric 40%, CPR",Joint search: strength at high end,13
+"Symmetric 40%, CPR",Joint search: rate at low end,18
+"Symmetric 40%, CPR",Joint search: rate at high end,40
+"Symmetric 40%, CPR",Joint search: clean labels choose other,63

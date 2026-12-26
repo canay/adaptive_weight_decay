@@ -1,0 +1,12 @@
+experiment,data_sets,training_rows,label_noise,training_length,batch
+Main experiment,"28 new sets, three splits","700 to 10,503","0, 10, 20, 40%; 20% class-dependent",30 x ceil(n/128),128
+Robustness settings,the same sets and splits,the same,"0, 20%",30 x ceil(n/128),128
+CIFAR-10N,"CIFAR-10 images, human labels","50,000; 45,000 or 45,001 in the search","0, 17.2, 40.2%",100 epochs,128
+Repeats in one environment,as in the repeated experiments,,,,
+Equal-budget factorial,"nine earlier sets, full and half","739 to 10,500; 369 to 5,250","0, 20%",30 x ceil(n/128),128
+Validation search,nine earlier sets,"739 to 10,500; 80% in the search","0, 20%",30 x ceil(n/128),128
+"18-task comparison, both runs","nine earlier sets, full and small","739 to 10,500; 500 to 2,000",0; 20%,30; 40 epochs,256; 128
+"Fashion-MNIST, both runs","one set, full and small","8,000; 3,000",0; 20%,20; 40 epochs,128
+First six-task study,"Adult, Bank, Digits, full and small","1,258 to 10,500; 500 to 2,000",0; 20%,20 (30 for Digits); 40 epochs,256; 128
+Streams,Electricity; rotating hyperplane; SEA,"45,312; 20,000; 20,000",none; 5%; 10%,"3 passes per 1,000 rows",128
+Rate by strength grid,nine earlier sets,"739 to 10,500","0, 20%",30 x ceil(n/128),128

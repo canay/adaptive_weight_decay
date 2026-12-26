@@ -1,0 +1,239 @@
+row,column,value
+"Learning rate 0.003, accuracy in percent, Best constant",Adult,84.55 (0.16)
+"Learning rate 0.003, accuracy in percent, Best constant",Bank,90.40 (0.25)
+"Learning rate 0.003, accuracy in percent, Best constant",Digits,97.33 (0.48)
+"Learning rate 0.003, accuracy in percent, Best constant",Adult-S,81.91 (0.62)
+"Learning rate 0.003, accuracy in percent, Best constant","Adult-S, corrected scaling",81.88
+"Learning rate 0.003, accuracy in percent, Best constant",Bank-S,88.56 (0.33)
+"Learning rate 0.003, accuracy in percent, Best constant",Digits-S,89.05 (0.88)
+"Learning rate 0.003, accuracy in percent, its coefficient",Adult,1
+"Learning rate 0.003, accuracy in percent, its coefficient",Bank,3
+"Learning rate 0.003, accuracy in percent, its coefficient",Digits,1
+"Learning rate 0.003, accuracy in percent, its coefficient",Adult-S,10
+"Learning rate 0.003, accuracy in percent, its coefficient","Adult-S, corrected scaling",10
+"Learning rate 0.003, accuracy in percent, its coefficient",Bank-S,10
+"Learning rate 0.003, accuracy in percent, its coefficient",Digits-S,3
+"Learning rate 0.003, accuracy in percent, Median constant",Adult,84.13 (0.45)
+"Learning rate 0.003, accuracy in percent, Median constant",Bank,89.54 (0.54)
+"Learning rate 0.003, accuracy in percent, Median constant",Digits,96.77 (0.53)
+"Learning rate 0.003, accuracy in percent, Median constant",Adult-S,72.60 (1.79)
+"Learning rate 0.003, accuracy in percent, Median constant","Adult-S, corrected scaling",72.46
+"Learning rate 0.003, accuracy in percent, Median constant",Bank-S,80.70 (2.16)
+"Learning rate 0.003, accuracy in percent, Median constant",Digits-S,84.56 (1.55)
+"Learning rate 0.003, accuracy in percent, its coefficient",Adult,0
+"Learning rate 0.003, accuracy in percent, its coefficient",Bank,0
+"Learning rate 0.003, accuracy in percent, its coefficient",Digits,0
+"Learning rate 0.003, accuracy in percent, its coefficient",Adult-S,1
+"Learning rate 0.003, accuracy in percent, its coefficient","Adult-S, corrected scaling",1
+"Learning rate 0.003, accuracy in percent, its coefficient",Bank-S,1
+"Learning rate 0.003, accuracy in percent, its coefficient",Digits-S,0.01
+"Learning rate 0.003, accuracy in percent, Rule A",Adult,84.36 (0.25)
+"Learning rate 0.003, accuracy in percent, Rule A",Bank,89.93 (0.53)
+"Learning rate 0.003, accuracy in percent, Rule A",Digits,95.88 (0.40)
+"Learning rate 0.003, accuracy in percent, Rule A",Adult-S,72.78 (1.70)
+"Learning rate 0.003, accuracy in percent, Rule A","Adult-S, corrected scaling",72.41
+"Learning rate 0.003, accuracy in percent, Rule A",Bank-S,81.27 (1.73)
+"Learning rate 0.003, accuracy in percent, Rule A",Digits-S,89.87 (0.73)
+"Learning rate 0.003, accuracy in percent, last coefficient",Adult,0.49
+"Learning rate 0.003, accuracy in percent, last coefficient",Bank,0.52
+"Learning rate 0.003, accuracy in percent, last coefficient",Digits,5.46
+"Learning rate 0.003, accuracy in percent, last coefficient",Adult-S,1.12
+"Learning rate 0.003, accuracy in percent, last coefficient",Bank-S,1.08
+"Learning rate 0.003, accuracy in percent, last coefficient",Digits-S,5.63
+"Learning rate 0.003, accuracy in percent, AdaDecay, strength 0.0005",Adult,84.12
+"Learning rate 0.003, accuracy in percent, AdaDecay, strength 0.0005",Bank,89.38
+"Learning rate 0.003, accuracy in percent, AdaDecay, strength 0.0005",Digits,96.81
+"Learning rate 0.003, accuracy in percent, AdaDecay, strength 0.0005",Adult-S,70.92
+"Learning rate 0.003, accuracy in percent, AdaDecay, strength 0.0005","Adult-S, corrected scaling",70.68
+"Learning rate 0.003, accuracy in percent, AdaDecay, strength 0.0005",Bank-S,77.34
+"Learning rate 0.003, accuracy in percent, AdaDecay, strength 0.0005",Digits-S,84.60
+"Learning rate 0.003, accuracy in percent, AdaDecay, strength 1",Adult,84.51
+"Learning rate 0.003, accuracy in percent, AdaDecay, strength 1",Bank,90.16
+"Learning rate 0.003, accuracy in percent, AdaDecay, strength 1",Digits,97.11
+"Learning rate 0.003, accuracy in percent, AdaDecay, strength 1",Adult-S,73.18
+"Learning rate 0.003, accuracy in percent, AdaDecay, strength 1","Adult-S, corrected scaling",73.16
+"Learning rate 0.003, accuracy in percent, AdaDecay, strength 1",Bank-S,81.32
+"Learning rate 0.003, accuracy in percent, AdaDecay, strength 1",Digits-S,87.16
+"Learning rate 0.003, accuracy in percent, AdamP without decay",Adult,83.99
+"Learning rate 0.003, accuracy in percent, AdamP without decay",Bank,89.53
+"Learning rate 0.003, accuracy in percent, AdamP without decay",Digits,96.77
+"Learning rate 0.003, accuracy in percent, AdamP without decay",Adult-S,70.55
+"Learning rate 0.003, accuracy in percent, AdamP without decay","Adult-S, corrected scaling",70.54
+"Learning rate 0.003, accuracy in percent, AdamP without decay",Bank-S,77.42
+"Learning rate 0.003, accuracy in percent, AdamP without decay",Digits-S,84.64
+"Learning rate 0.003, accuracy in percent, Cosine schedule, 1 to 0",Adult,84.06
+"Learning rate 0.003, accuracy in percent, Cosine schedule, 1 to 0",Bank,89.89
+"Learning rate 0.003, accuracy in percent, Cosine schedule, 1 to 0",Digits,97.11
+"Learning rate 0.003, accuracy in percent, Cosine schedule, 1 to 0",Adult-S,71.22
+"Learning rate 0.003, accuracy in percent, Cosine schedule, 1 to 0","Adult-S, corrected scaling",71.14
+"Learning rate 0.003, accuracy in percent, Cosine schedule, 1 to 0",Bank-S,78.13
+"Learning rate 0.003, accuracy in percent, Cosine schedule, 1 to 0",Digits-S,85.68
+"Learning rate 0.003, accuracy in percent, Step schedule, 1, then 0",Adult,84.12
+"Learning rate 0.003, accuracy in percent, Step schedule, 1, then 0",Bank,89.88
+"Learning rate 0.003, accuracy in percent, Step schedule, 1, then 0",Digits,97.14
+"Learning rate 0.003, accuracy in percent, Step schedule, 1, then 0",Adult-S,70.82
+"Learning rate 0.003, accuracy in percent, Step schedule, 1, then 0","Adult-S, corrected scaling",70.80
+"Learning rate 0.003, accuracy in percent, Step schedule, 1, then 0",Bank-S,77.44
+"Learning rate 0.003, accuracy in percent, Step schedule, 1, then 0",Digits-S,85.38
+"Learning rate 0.003, training minus test accuracy, in points, Best constant",Adult,2.97
+"Learning rate 0.003, training minus test accuracy, in points, Best constant",Bank,1.30
+"Learning rate 0.003, training minus test accuracy, in points, Best constant",Digits,2.53
+"Learning rate 0.003, training minus test accuracy, in points, Best constant",Adult-S,-9.30
+"Learning rate 0.003, training minus test accuracy, in points, Best constant","Adult-S, corrected scaling",-9.21
+"Learning rate 0.003, training minus test accuracy, in points, Best constant",Bank-S,-14.12
+"Learning rate 0.003, training minus test accuracy, in points, Best constant",Digits-S,-5.37
+"Learning rate 0.003, training minus test accuracy, in points, Median constant",Adult,5.08
+"Learning rate 0.003, training minus test accuracy, in points, Median constant",Bank,4.75
+"Learning rate 0.003, training minus test accuracy, in points, Median constant",Digits,3.23
+"Learning rate 0.003, training minus test accuracy, in points, Median constant",Adult-S,14.68
+"Learning rate 0.003, training minus test accuracy, in points, Median constant","Adult-S, corrected scaling",14.81
+"Learning rate 0.003, training minus test accuracy, in points, Median constant",Bank-S,7.56
+"Learning rate 0.003, training minus test accuracy, in points, Median constant",Digits-S,7.96
+"Learning rate 0.003, training minus test accuracy, in points, Rule A",Adult,3.79
+"Learning rate 0.003, training minus test accuracy, in points, Rule A",Bank,3.34
+"Learning rate 0.003, training minus test accuracy, in points, Rule A",Digits,1.83
+"Learning rate 0.003, training minus test accuracy, in points, Rule A",Adult-S,14.03
+"Learning rate 0.003, training minus test accuracy, in points, Rule A","Adult-S, corrected scaling",14.50
+"Learning rate 0.003, training minus test accuracy, in points, Rule A",Bank-S,6.21
+"Learning rate 0.003, training minus test accuracy, in points, Rule A",Digits-S,-8.15
+"Learning rate 0.003, calibration error, Best constant",Adult,0.021
+"Learning rate 0.003, calibration error, Best constant",Bank,0.019
+"Learning rate 0.003, calibration error, Best constant",Digits,0.036
+"Learning rate 0.003, calibration error, Best constant",Adult-S,0.148
+"Learning rate 0.003, calibration error, Best constant","Adult-S, corrected scaling",0.147
+"Learning rate 0.003, calibration error, Best constant",Bank-S,0.184
+"Learning rate 0.003, calibration error, Best constant",Digits-S,0.228
+"Learning rate 0.003, calibration error, Median constant",Adult,0.042
+"Learning rate 0.003, calibration error, Median constant",Bank,0.031
+"Learning rate 0.003, calibration error, Median constant",Digits,0.014
+"Learning rate 0.003, calibration error, Median constant",Adult-S,0.076
+"Learning rate 0.003, calibration error, Median constant","Adult-S, corrected scaling",0.077
+"Learning rate 0.003, calibration error, Median constant",Bank-S,0.041
+"Learning rate 0.003, calibration error, Median constant",Digits-S,0.062
+"Learning rate 0.003, calibration error, Rule A",Adult,0.029
+"Learning rate 0.003, calibration error, Rule A",Bank,0.019
+"Learning rate 0.003, calibration error, Rule A",Digits,0.155
+"Learning rate 0.003, calibration error, Rule A",Adult-S,0.073
+"Learning rate 0.003, calibration error, Rule A","Adult-S, corrected scaling",0.076
+"Learning rate 0.003, calibration error, Rule A",Bank-S,0.038
+"Learning rate 0.003, calibration error, Rule A",Digits-S,0.331
+"Learning rate 0.001, accuracy in percent, Best constant",Adult-S,82.00
+"Learning rate 0.001, accuracy in percent, Best constant","Adult-S, corrected scaling",82.03
+"Learning rate 0.001, accuracy in percent, Best constant",Bank-S,89.05
+"Learning rate 0.001, accuracy in percent, Best constant",Digits-S,89.20
+"Learning rate 0.001, accuracy in percent, Median constant",Adult-S,72.92
+"Learning rate 0.001, accuracy in percent, Median constant","Adult-S, corrected scaling",72.88
+"Learning rate 0.001, accuracy in percent, Median constant",Bank-S,81.72
+"Learning rate 0.001, accuracy in percent, Median constant",Digits-S,88.83
+"Learning rate 0.001, accuracy in percent, Rule A",Adult-S,73.65
+"Learning rate 0.001, accuracy in percent, Rule A","Adult-S, corrected scaling",73.64
+"Learning rate 0.001, accuracy in percent, Rule A",Bank-S,82.61
+"Learning rate 0.001, accuracy in percent, Rule A",Digits-S,84.53
+"Learning rate 0.01, accuracy in percent, Best constant",Adult-S,80.12
+"Learning rate 0.01, accuracy in percent, Best constant","Adult-S, corrected scaling",80.12
+"Learning rate 0.01, accuracy in percent, Best constant",Bank-S,88.71
+"Learning rate 0.01, accuracy in percent, Best constant",Digits-S,88.31
+"Learning rate 0.01, accuracy in percent, Median constant",Adult-S,75.22
+"Learning rate 0.01, accuracy in percent, Median constant","Adult-S, corrected scaling",75.01
+"Learning rate 0.01, accuracy in percent, Median constant",Bank-S,85.26
+"Learning rate 0.01, accuracy in percent, Median constant",Digits-S,80.85
+"Learning rate 0.01, accuracy in percent, Rule A",Adult-S,74.93
+"Learning rate 0.01, accuracy in percent, Rule A","Adult-S, corrected scaling",75.04
+"Learning rate 0.01, accuracy in percent, Rule A",Bank-S,83.62
+"Learning rate 0.01, accuracy in percent, Rule A",Digits-S,89.35
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, Best minus median, constants",Adult,0.42
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, Best minus median, constants",Bank,0.86
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, Best minus median, constants",Digits,0.56
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, Best minus median, constants",Adult-S,9.30
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, Best minus median, constants","Adult-S, corrected scaling",9.43
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, Best minus median, constants",Bank-S,7.85
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, Best minus median, constants",Digits-S,4.49
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, Best minus median, starts of A",Adult,0.35
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, Best minus median, starts of A",Bank,0.36
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, Best minus median, starts of A",Digits,0.89
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, Best minus median, starts of A",Adult-S,8.27
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, Best minus median, starts of A","Adult-S, corrected scaling",8.62
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, Best minus median, starts of A",Bank-S,7.39
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, Best minus median, starts of A",Digits-S,0.67
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, Interquartile range, constants",Adult,0.30
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, Interquartile range, constants",Bank,1.10
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, Interquartile range, constants",Digits,4.03
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, Interquartile range, constants",Adult-S,5.12
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, Interquartile range, constants","Adult-S, corrected scaling",5.15
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, Interquartile range, constants",Bank-S,10.08
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, Interquartile range, constants",Digits-S,4.45
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, Interquartile range, starts of A",Adult,0.28
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, Interquartile range, starts of A",Bank,0.72
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, Interquartile range, starts of A",Digits,7.90
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, Interquartile range, starts of A",Adult-S,2.26
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, Interquartile range, starts of A","Adult-S, corrected scaling",2.46
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, Interquartile range, starts of A",Bank-S,4.46
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, Interquartile range, starts of A",Digits-S,6.60
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, without the value 30, constants",Adult,0.35
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, without the value 30, constants",Bank,0.67
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, without the value 30, constants",Digits,0.13
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, without the value 30, constants",Adult-S,4.88
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, without the value 30, constants","Adult-S, corrected scaling",4.84
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, without the value 30, constants",Bank-S,8.08
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, without the value 30, constants",Digits-S,2.28
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, without the value 30, starts of A",Adult,0.13
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, without the value 30, starts of A",Bank,0.09
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, without the value 30, starts of A",Digits,1.65
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, without the value 30, starts of A",Adult-S,1.66
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, without the value 30, starts of A","Adult-S, corrected scaling",1.70
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, without the value 30, starts of A",Bank-S,1.65
+"Learning rate 0.003, spread of the mean accuracies of seven coefficients, in points, without the value 30, starts of A",Digits-S,0.71
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, Best constant, p",Adult,0.3750
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, Best constant, p",Bank,0.0625
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, Best constant, p",Digits,0.0625
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, Best constant, p",Adult-S,0.0625
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, Best constant, p",Bank-S,0.0625
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, Best constant, p",Digits-S,0.0625
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, rank-biserial correlation",Adult,-0.53
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, rank-biserial correlation",Bank,-1.00
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, rank-biserial correlation",Digits,-1.00
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, rank-biserial correlation",Adult-S,-1.00
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, rank-biserial correlation",Bank-S,-1.00
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, rank-biserial correlation",Digits-S,1.00
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, standardized difference",Adult,-0.66
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, standardized difference",Bank,-1.08
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, standardized difference",Digits,-2.11
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, standardized difference",Adult-S,-4.99
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, standardized difference",Bank-S,-4.35
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, standardized difference",Digits-S,3.86
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, Median constant, p",Adult,0.3750
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, Median constant, p",Bank,0.0625
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, Median constant, p",Digits,0.0625
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, Median constant, p",Adult-S,0.4375
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, Median constant, p",Bank-S,0.4375
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, Median constant, p",Digits-S,0.0625
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, rank-biserial correlation",Adult,0.53
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, rank-biserial correlation",Bank,1.00
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, rank-biserial correlation",Digits,-1.00
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, rank-biserial correlation",Adult-S,0.47
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, rank-biserial correlation",Bank-S,0.47
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, rank-biserial correlation",Digits-S,1.00
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, standardized difference",Adult,0.56
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, standardized difference",Bank,2.86
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, standardized difference",Digits,-1.40
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, standardized difference",Adult-S,0.52
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, standardized difference",Bank-S,0.38
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, standardized difference",Digits-S,3.10
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, Constant equal to the start, p",Adult,0.0315
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, Constant equal to the start, p",Bank,0.0757
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, Constant equal to the start, p",Digits,0.00014
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, Constant equal to the start, p",Adult-S,0.0768
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, Constant equal to the start, p",Bank-S,0.0027
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, Constant equal to the start, p",Digits-S,4.9e-5
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, rank-biserial correlation",Adult,0.45
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, rank-biserial correlation",Bank,0.41
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, rank-biserial correlation",Digits,-0.74
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, rank-biserial correlation",Adult-S,0.37
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, rank-biserial correlation",Bank-S,0.63
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, rank-biserial correlation",Digits-S,0.80
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, standardized difference",Adult,0.43
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, standardized difference",Bank,0.34
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, standardized difference",Digits,-0.67
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, standardized difference",Adult-S,0.31
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, standardized difference",Bank-S,0.53
+"Learning rate 0.003, rule A against constants, Wilcoxon signed-rank test, standardized difference",Digits-S,0.93

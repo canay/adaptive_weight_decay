@@ -1,0 +1,7 @@
+Bootstrap: docker
+From: python:3.12.12-slim
+
+%post
+    python -m pip install --no-cache-dir --index-url https://download.pytorch.org/whl/cu126 --extra-index-url https://pypi.org/simple torch==2.11.0+cu126
+    python -m pip install --no-cache-dir numpy==2.3.5 scipy==1.18.0 psutil==7.2.2
+    python -m pip check

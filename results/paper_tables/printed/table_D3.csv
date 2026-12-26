@@ -1,0 +1,19 @@
+task,method,accuracy,confidence minus accuracy,logit scale,ECE,ECE after T,correct rows fitted,wrong label learned,true label predicted,gap,expected gap
+"Digits, clean labels",No decay,96.8,0.1,5.17,0.014,0.016,100.0,,,3.2,
+"Digits, clean labels",Constant 1,97.3,-3.1,3.23,0.036,0.016,99.9,,,2.5,
+"Digits, clean labels",Rule A,95.9,-15.4,1.79,0.155,0.017,97.7,,,1.8,
+Digits-S,No decay,84.5,-5.3,2.90,0.065,0.053,100.0,57.8,38.9,7.9,-14.9
+Digits-S,Constant 1,87.4,-12.8,2.05,0.129,0.036,100.0,32.0,64.9,0.3,-15.5
+Digits-S,Rule A,89.8,-33.1,1.11,0.331,0.028,98.1,7.1,86.4,-8.1,-16.0
+"Fashion-MNIST, small, 20% label noise",No decay,73.0,18.0,7.26,0.180,0.046,99.8,98.6,1.3,26.5,-14.3
+"Fashion-MNIST, small, 20% label noise",Constant 1,77.5,-4.6,2.23,0.048,0.030,94.5,45.5,44.4,7.0,-15.3
+"Fashion-MNIST, small, 20% label noise",Rule A,82.4,-18.6,1.32,0.186,0.017,88.5,4.3,81.2,-11.1,-16.4
+"Fashion-MNIST, small, 20% label noise",Rule B,81.1,-19.4,1.27,0.194,0.019,86.0,3.7,80.3,-11.9,-16.1
+"Adult-S, corrected scaling, not verified",No decay,70.8,17.1,7.46,0.174,0.095,95.2,85.8,14.2,22.5,-8.3
+"Adult-S, corrected scaling, not verified",Constant 1,72.5,7.3,3.98,0.077,0.111,91.5,70.1,29.9,14.8,-9.0
+"Adult-S, corrected scaling, not verified",Constant 10,81.9,-14.5,0.50,0.147,0.017,84.8,24.0,76.0,-9.2,-12.7
+"Adult-S, corrected scaling, not verified",Rule A,72.4,7.2,3.20,0.076,0.091,91.2,69.5,30.5,14.5,-8.9
+Bank-S,No decay,76.8,12.9,3.10,0.131,0.068,98.2,81.4,18.6,18.1,-10.7
+Bank-S,Constant 1,80.9,1.3,1.33,0.042,0.060,96.3,56.8,43.2,7.5,-12.3
+Bank-S,Constant 10,88.6,-17.4,0.51,0.184,0.027,89.9,12.4,87.6,-14.1,-15.4
+Bank-S,Rule A,81.0,0.7,1.24,0.037,0.052,96.0,54.2,45.8,6.6,-12.4

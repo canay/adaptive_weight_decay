@@ -1,0 +1,505 @@
+row,column,value
+"Adult, full","none, online",0.077
+"Adult, full","fixed1, online",0.028
+"Adult, full","ctrlA, online",0.043
+"Adult, full","ctrlB, online",0.019
+"Adult, full","adadecay, online",0.027
+"Adult, full","awd, online",0.078
+"Adult, full","swd, online",0.063
+"Adult, full","cwd, online",0.044
+"Adult, full","ctrlA, replay",0.040
+"Adult, full","ctrlA, reverse",0.048
+"Adult, full","ctrlA, constant",0.044
+"Adult, full","ctrlB, replay",0.019
+"Adult, full","ctrlB, reverse",0.033
+"Adult, full","ctrlB, constant",0.018
+,"none, online",0.050
+,"fixed1, online",0.101
+,"ctrlA, online",0.075
+,"ctrlB, online",0.095
+,"adadecay, online",0.101
+,"awd, online",0.052
+,"swd, online",0.052
+,"cwd, online",0.068
+,"ctrlA, replay",0.076
+,"ctrlA, reverse",0.066
+,"ctrlA, constant",0.073
+,"ctrlB, replay",0.098
+,"ctrlB, reverse",0.072
+,"ctrlB, constant",0.088
+half,"none, online",0.124
+half,"fixed1, online",0.050
+half,"ctrlA, online",0.068
+half,"ctrlB, online",0.029
+half,"adadecay, online",0.048
+half,"awd, online",0.123
+half,"swd, online",0.110
+half,"cwd, online",0.076
+half,"ctrlA, replay",0.067
+half,"ctrlA, reverse",0.081
+half,"ctrlA, constant",0.070
+half,"ctrlB, replay",0.029
+half,"ctrlB, reverse",0.055
+half,"ctrlB, constant",0.032
+,"none, online",0.165
+,"fixed1, online",0.056
+,"ctrlA, online",0.032
+,"ctrlB, online",0.078
+,"adadecay, online",0.056
+,"awd, online",0.159
+,"swd, online",0.139
+,"cwd, online",0.051
+,"ctrlA, replay",0.028
+,"ctrlA, reverse",0.053
+,"ctrlA, constant",0.034
+,"ctrlB, replay",0.081
+,"ctrlB, reverse",0.045
+,"ctrlB, constant",0.071
+"Bank, full","none, online",0.069
+"Bank, full","fixed1, online",0.016
+"Bank, full","ctrlA, online",0.032
+"Bank, full","ctrlB, online",0.013
+"Bank, full","adadecay, online",0.020
+"Bank, full","awd, online",0.068
+"Bank, full","swd, online",0.056
+"Bank, full","cwd, online",0.029
+"Bank, full","ctrlA, replay",0.029
+"Bank, full","ctrlA, reverse",0.041
+"Bank, full","ctrlA, constant",0.033
+"Bank, full","ctrlB, replay",0.013
+"Bank, full","ctrlB, reverse",0.022
+"Bank, full","ctrlB, constant",0.013
+,"none, online",0.060
+,"fixed1, online",0.144
+,"ctrlA, online",0.111
+,"ctrlB, online",0.136
+,"adadecay, online",0.128
+,"awd, online",0.064
+,"swd, online",0.071
+,"cwd, online",0.107
+,"ctrlA, replay",0.111
+,"ctrlA, reverse",0.090
+,"ctrlA, constant",0.105
+,"ctrlB, replay",0.138
+,"ctrlB, reverse",0.117
+,"ctrlB, constant",0.128
+half,"none, online",0.097
+half,"fixed1, online",0.039
+half,"ctrlA, online",0.056
+half,"ctrlB, online",0.020
+half,"adadecay, online",0.044
+half,"awd, online",0.094
+half,"swd, online",0.087
+half,"cwd, online",0.063
+half,"ctrlA, replay",0.055
+half,"ctrlA, reverse",0.072
+half,"ctrlA, constant",0.058
+half,"ctrlB, replay",0.021
+half,"ctrlB, reverse",0.047
+half,"ctrlB, constant",0.020
+,"none, online",0.129
+,"fixed1, online",0.099
+,"ctrlA, online",0.063
+,"ctrlB, online",0.118
+,"adadecay, online",0.081
+,"awd, online",0.127
+,"swd, online",0.104
+,"cwd, online",0.047
+,"ctrlA, replay",0.062
+,"ctrlA, reverse",0.053
+,"ctrlA, constant",0.060
+,"ctrlB, replay",0.115
+,"ctrlB, reverse",0.072
+,"ctrlB, constant",0.102
+"Digits, full","none, online",0.014
+"Digits, full","fixed1, online",0.032
+"Digits, full","ctrlA, online",0.090
+"Digits, full","ctrlB, online",0.165
+"Digits, full","adadecay, online",0.031
+"Digits, full","awd, online",0.015
+"Digits, full","swd, online",0.014
+"Digits, full","cwd, online",0.013
+"Digits, full","ctrlA, replay",0.089
+"Digits, full","ctrlA, reverse",0.027
+"Digits, full","ctrlA, constant",0.083
+"Digits, full","ctrlB, replay",0.167
+"Digits, full","ctrlB, reverse",0.033
+"Digits, full","ctrlB, constant",0.140
+,"none, online",0.145
+,"fixed1, online",0.230
+,"ctrlA, online",0.294
+,"ctrlB, online",0.350
+,"adadecay, online",0.224
+,"awd, online",0.148
+,"swd, online",0.155
+,"cwd, online",0.171
+,"ctrlA, replay",0.295
+,"ctrlA, reverse",0.215
+,"ctrlA, constant",0.284
+,"ctrlB, replay",0.349
+,"ctrlB, reverse",0.219
+,"ctrlB, constant",0.331
+half,"none, online",0.025
+half,"fixed1, online",0.028
+half,"ctrlA, online",0.082
+half,"ctrlB, online",0.160
+half,"adadecay, online",0.027
+half,"awd, online",0.025
+half,"swd, online",0.020
+half,"cwd, online",0.018
+half,"ctrlA, replay",0.082
+half,"ctrlA, reverse",0.020
+half,"ctrlA, constant",0.076
+half,"ctrlB, replay",0.160
+half,"ctrlB, reverse",0.025
+half,"ctrlB, constant",0.138
+,"none, online",0.041
+,"fixed1, online",0.138
+,"ctrlA, online",0.282
+,"ctrlB, online",0.338
+,"adadecay, online",0.126
+,"awd, online",0.039
+,"swd, online",0.045
+,"cwd, online",0.036
+,"ctrlA, replay",0.282
+,"ctrlA, reverse",0.172
+,"ctrlA, constant",0.261
+,"ctrlB, replay",0.338
+,"ctrlB, reverse",0.183
+,"ctrlB, constant",0.314
+"Phoneme, full","none, online",0.022
+"Phoneme, full","fixed1, online",0.028
+"Phoneme, full","ctrlA, online",0.024
+"Phoneme, full","ctrlB, online",0.038
+"Phoneme, full","adadecay, online",0.027
+"Phoneme, full","awd, online",0.023
+"Phoneme, full","swd, online",0.020
+"Phoneme, full","cwd, online",0.020
+"Phoneme, full","ctrlA, replay",0.023
+"Phoneme, full","ctrlA, reverse",0.021
+"Phoneme, full","ctrlA, constant",0.020
+"Phoneme, full","ctrlB, replay",0.040
+"Phoneme, full","ctrlB, reverse",0.026
+"Phoneme, full","ctrlB, constant",0.037
+,"none, online",0.124
+,"fixed1, online",0.121
+,"ctrlA, online",0.128
+,"ctrlB, online",0.124
+,"adadecay, online",0.129
+,"awd, online",0.122
+,"swd, online",0.125
+,"cwd, online",0.130
+,"ctrlA, replay",0.130
+,"ctrlA, reverse",0.125
+,"ctrlA, constant",0.129
+,"ctrlB, replay",0.128
+,"ctrlB, reverse",0.120
+,"ctrlB, constant",0.128
+half,"none, online",0.036
+half,"fixed1, online",0.027
+half,"ctrlA, online",0.022
+half,"ctrlB, online",0.042
+half,"adadecay, online",0.023
+half,"awd, online",0.036
+half,"swd, online",0.027
+half,"cwd, online",0.024
+half,"ctrlA, replay",0.022
+half,"ctrlA, reverse",0.022
+half,"ctrlA, constant",0.022
+half,"ctrlB, replay",0.041
+half,"ctrlB, reverse",0.028
+half,"ctrlB, constant",0.040
+,"none, online",0.108
+,"fixed1, online",0.138
+,"ctrlA, online",0.134
+,"ctrlB, online",0.138
+,"adadecay, online",0.135
+,"awd, online",0.106
+,"swd, online",0.114
+,"cwd, online",0.123
+,"ctrlA, replay",0.133
+,"ctrlA, reverse",0.120
+,"ctrlA, constant",0.127
+,"ctrlB, replay",0.137
+,"ctrlB, reverse",0.122
+,"ctrlB, constant",0.134
+"Spambase, full","none, online",0.044
+"Spambase, full","fixed1, online",0.025
+"Spambase, full","ctrlA, online",0.025
+"Spambase, full","ctrlB, online",0.011
+"Spambase, full","adadecay, online",0.024
+"Spambase, full","awd, online",0.044
+"Spambase, full","swd, online",0.040
+"Spambase, full","cwd, online",0.036
+"Spambase, full","ctrlA, replay",0.028
+"Spambase, full","ctrlA, reverse",0.036
+"Spambase, full","ctrlA, constant",0.028
+"Spambase, full","ctrlB, replay",0.014
+"Spambase, full","ctrlB, reverse",0.026
+"Spambase, full","ctrlB, constant",0.012
+,"none, online",0.046
+,"fixed1, online",0.103
+,"ctrlA, online",0.090
+,"ctrlB, online",0.148
+,"adadecay, online",0.094
+,"awd, online",0.045
+,"swd, online",0.045
+,"cwd, online",0.059
+,"ctrlA, replay",0.089
+,"ctrlA, reverse",0.069
+,"ctrlA, constant",0.080
+,"ctrlB, replay",0.145
+,"ctrlB, reverse",0.098
+,"ctrlB, constant",0.136
+half,"none, online",0.065
+half,"fixed1, online",0.042
+half,"ctrlA, online",0.038
+half,"ctrlB, online",0.015
+half,"adadecay, online",0.046
+half,"awd, online",0.065
+half,"swd, online",0.059
+half,"cwd, online",0.055
+half,"ctrlA, replay",0.041
+half,"ctrlA, reverse",0.050
+half,"ctrlA, constant",0.042
+half,"ctrlB, replay",0.018
+half,"ctrlB, reverse",0.043
+half,"ctrlB, constant",0.017
+,"none, online",0.124
+,"fixed1, online",0.045
+,"ctrlA, online",0.043
+,"ctrlB, online",0.099
+,"adadecay, online",0.040
+,"awd, online",0.135
+,"swd, online",0.114
+,"cwd, online",0.088
+,"ctrlA, replay",0.047
+,"ctrlA, reverse",0.068
+,"ctrlA, constant",0.047
+,"ctrlB, replay",0.097
+,"ctrlB, reverse",0.050
+,"ctrlB, constant",0.084
+"QSAR, full","none, online",0.091
+"QSAR, full","fixed1, online",0.068
+"QSAR, full","ctrlA, online",0.066
+"QSAR, full","ctrlB, online",0.038
+"QSAR, full","adadecay, online",0.072
+"QSAR, full","awd, online",0.083
+"QSAR, full","swd, online",0.085
+"QSAR, full","cwd, online",0.080
+"QSAR, full","ctrlA, replay",0.067
+"QSAR, full","ctrlA, reverse",0.076
+"QSAR, full","ctrlA, constant",0.071
+"QSAR, full","ctrlB, replay",0.039
+"QSAR, full","ctrlB, reverse",0.066
+"QSAR, full","ctrlB, constant",0.040
+,"none, online",0.059
+,"fixed1, online",0.069
+,"ctrlA, online",0.073
+,"ctrlB, online",0.102
+,"adadecay, online",0.071
+,"awd, online",0.059
+,"swd, online",0.057
+,"cwd, online",0.065
+,"ctrlA, replay",0.069
+,"ctrlA, reverse",0.068
+,"ctrlA, constant",0.064
+,"ctrlB, replay",0.105
+,"ctrlB, reverse",0.065
+,"ctrlB, constant",0.090
+half,"none, online",0.115
+half,"fixed1, online",0.095
+half,"ctrlA, online",0.088
+half,"ctrlB, online",0.039
+half,"adadecay, online",0.096
+half,"awd, online",0.116
+half,"swd, online",0.110
+half,"cwd, online",0.112
+half,"ctrlA, replay",0.086
+half,"ctrlA, reverse",0.098
+half,"ctrlA, constant",0.088
+half,"ctrlB, replay",0.038
+half,"ctrlB, reverse",0.083
+half,"ctrlB, constant",0.045
+,"none, online",0.126
+,"fixed1, online",0.098
+,"ctrlA, online",0.076
+,"ctrlB, online",0.069
+,"adadecay, online",0.099
+,"awd, online",0.134
+,"swd, online",0.116
+,"cwd, online",0.134
+,"ctrlA, replay",0.080
+,"ctrlA, reverse",0.114
+,"ctrlA, constant",0.086
+,"ctrlB, replay",0.069
+,"ctrlB, reverse",0.096
+,"ctrlB, constant",0.068
+"Waveform, full","none, online",0.116
+"Waveform, full","fixed1, online",0.036
+"Waveform, full","ctrlA, online",0.025
+"Waveform, full","ctrlB, online",0.025
+"Waveform, full","adadecay, online",0.068
+"Waveform, full","awd, online",0.114
+"Waveform, full","swd, online",0.111
+"Waveform, full","cwd, online",0.092
+"Waveform, full","ctrlA, replay",0.027
+"Waveform, full","ctrlA, reverse",0.062
+"Waveform, full","ctrlA, constant",0.038
+"Waveform, full","ctrlB, replay",0.025
+"Waveform, full","ctrlB, reverse",0.038
+"Waveform, full","ctrlB, constant",0.020
+,"none, online",0.083
+,"fixed1, online",0.083
+,"ctrlA, online",0.076
+,"ctrlB, online",0.142
+,"adadecay, online",0.073
+,"awd, online",0.089
+,"swd, online",0.069
+,"cwd, online",0.046
+,"ctrlA, replay",0.075
+,"ctrlA, reverse",0.043
+,"ctrlA, constant",0.064
+,"ctrlB, replay",0.143
+,"ctrlB, reverse",0.088
+,"ctrlB, constant",0.134
+half,"none, online",0.133
+half,"fixed1, online",0.071
+half,"ctrlA, online",0.039
+half,"ctrlB, online",0.027
+half,"adadecay, online",0.090
+half,"awd, online",0.133
+half,"swd, online",0.127
+half,"cwd, online",0.118
+half,"ctrlA, replay",0.041
+half,"ctrlA, reverse",0.091
+half,"ctrlA, constant",0.052
+half,"ctrlB, replay",0.029
+half,"ctrlB, reverse",0.062
+half,"ctrlB, constant",0.019
+,"none, online",0.233
+,"fixed1, online",0.067
+,"ctrlA, online",0.032
+,"ctrlB, online",0.130
+,"adadecay, online",0.084
+,"awd, online",0.233
+,"swd, online",0.225
+,"cwd, online",0.187
+,"ctrlA, replay",0.035
+,"ctrlA, reverse",0.124
+,"ctrlA, constant",0.045
+,"ctrlB, replay",0.128
+,"ctrlB, reverse",0.044
+,"ctrlB, constant",0.100
+"MFeat, full","none, online",0.015
+"MFeat, full","fixed1, online",0.032
+"MFeat, full","ctrlA, online",0.075
+"MFeat, full","ctrlB, online",0.164
+"MFeat, full","adadecay, online",0.028
+"MFeat, full","awd, online",0.015
+"MFeat, full","swd, online",0.014
+"MFeat, full","cwd, online",0.015
+"MFeat, full","ctrlA, replay",0.077
+"MFeat, full","ctrlA, reverse",0.023
+"MFeat, full","ctrlA, constant",0.071
+"MFeat, full","ctrlB, replay",0.164
+"MFeat, full","ctrlB, reverse",0.025
+"MFeat, full","ctrlB, constant",0.129
+,"none, online",0.043
+,"fixed1, online",0.167
+,"ctrlA, online",0.277
+,"ctrlB, online",0.351
+,"adadecay, online",0.155
+,"awd, online",0.045
+,"swd, online",0.052
+,"cwd, online",0.066
+,"ctrlA, replay",0.278
+,"ctrlA, reverse",0.177
+,"ctrlA, constant",0.258
+,"ctrlB, replay",0.351
+,"ctrlB, reverse",0.195
+,"ctrlB, constant",0.323
+half,"none, online",0.027
+half,"fixed1, online",0.029
+half,"ctrlA, online",0.070
+half,"ctrlB, online",0.157
+half,"adadecay, online",0.028
+half,"awd, online",0.027
+half,"swd, online",0.022
+half,"cwd, online",0.023
+half,"ctrlA, replay",0.072
+half,"ctrlA, reverse",0.022
+half,"ctrlA, constant",0.065
+half,"ctrlB, replay",0.156
+half,"ctrlB, reverse",0.020
+half,"ctrlB, constant",0.128
+,"none, online",0.084
+,"fixed1, online",0.054
+,"ctrlA, online",0.250
+,"ctrlB, online",0.335
+,"adadecay, online",0.044
+,"awd, online",0.084
+,"swd, online",0.072
+,"cwd, online",0.067
+,"ctrlA, replay",0.251
+,"ctrlA, reverse",0.087
+,"ctrlA, constant",0.210
+,"ctrlB, replay",0.335
+,"ctrlB, reverse",0.115
+,"ctrlB, constant",0.289
+"Satimage, full","none, online",0.025
+"Satimage, full","fixed1, online",0.024
+"Satimage, full","ctrlA, online",0.027
+"Satimage, full","ctrlB, online",0.035
+"Satimage, full","adadecay, online",0.021
+"Satimage, full","awd, online",0.022
+"Satimage, full","swd, online",0.021
+"Satimage, full","cwd, online",0.013
+"Satimage, full","ctrlA, replay",0.027
+"Satimage, full","ctrlA, reverse",0.014
+"Satimage, full","ctrlA, constant",0.023
+"Satimage, full","ctrlB, replay",0.035
+"Satimage, full","ctrlB, reverse",0.016
+"Satimage, full","ctrlB, constant",0.029
+,"none, online",0.174
+,"fixed1, online",0.201
+,"ctrlA, online",0.200
+,"ctrlB, online",0.205
+,"adadecay, online",0.201
+,"awd, online",0.173
+,"swd, online",0.179
+,"cwd, online",0.193
+,"ctrlA, replay",0.200
+,"ctrlA, reverse",0.185
+,"ctrlA, constant",0.200
+,"ctrlB, replay",0.204
+,"ctrlB, reverse",0.182
+,"ctrlB, constant",0.202
+half,"none, online",0.048
+half,"fixed1, online",0.022
+half,"ctrlA, online",0.022
+half,"ctrlB, online",0.034
+half,"adadecay, online",0.019
+half,"awd, online",0.048
+half,"swd, online",0.043
+half,"cwd, online",0.027
+half,"ctrlA, replay",0.021
+half,"ctrlA, reverse",0.019
+half,"ctrlA, constant",0.021
+half,"ctrlB, replay",0.031
+half,"ctrlB, reverse",0.022
+half,"ctrlB, constant",0.028
+,"none, online",0.145
+,"fixed1, online",0.196
+,"ctrlA, online",0.192
+,"ctrlB, online",0.206
+,"adadecay, online",0.189
+,"awd, online",0.141
+,"swd, online",0.151
+,"cwd, online",0.169
+,"ctrlA, replay",0.192
+,"ctrlA, reverse",0.169
+,"ctrlA, constant",0.190
+,"ctrlB, replay",0.206
+,"ctrlB, reverse",0.181
+,"ctrlB, constant",0.202

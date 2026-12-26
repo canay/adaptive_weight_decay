@@ -1,0 +1,407 @@
+row,column,value
+"Preset settings, No decay","clean, balanced accuracy",79.97
+"Preset settings, No decay","clean, ECE",0.058
+"Preset settings, No decay","clean, NLL",0.481
+"Preset settings, No decay","clean, confidence",86.8
+"Preset settings, No decay","clean, logit scale",5.46
+"Preset settings, No decay","clean, correct rows",88.2
+"Preset settings, No decay","noisy, balanced accuracy",75.48
+"Preset settings, No decay","noisy, ECE",0.132
+"Preset settings, No decay","noisy, NLL",0.621
+"Preset settings, No decay","noisy, confidence",73.6
+"Preset settings, No decay","noisy, logit scale",1.24
+"Preset settings, No decay","noisy, correct rows",86.6
+"Preset settings, No decay","noisy, wrong label",33.7
+"Preset settings, No decay","noisy, true label",62.5
+"Preset settings, Constant","clean, balanced accuracy",78.82
+"Preset settings, Constant","clean, ECE",0.035
+"Preset settings, Constant","clean, NLL",0.421
+"Preset settings, Constant","clean, confidence",81.6
+"Preset settings, Constant","clean, logit scale",2.35
+"Preset settings, Constant","clean, correct rows",84.4
+"Preset settings, Constant","noisy, balanced accuracy",75.20
+"Preset settings, Constant","noisy, ECE",0.136
+"Preset settings, Constant","noisy, NLL",0.571
+"Preset settings, Constant","noisy, confidence",67.6
+"Preset settings, Constant","noisy, logit scale",0.80
+"Preset settings, Constant","noisy, correct rows",83.0
+"Preset settings, Constant","noisy, wrong label",26.0
+"Preset settings, Constant","noisy, true label",69.6
+"Preset settings, A","clean, balanced accuracy",78.16
+"Preset settings, A","clean, ECE",0.043
+"Preset settings, A","clean, NLL",0.425
+"Preset settings, A","clean, confidence",81.2
+"Preset settings, A","clean, logit scale",2.20
+"Preset settings, A","clean, correct rows",84.7
+"Preset settings, A","noisy, balanced accuracy",75.59
+"Preset settings, A","noisy, ECE",0.141
+"Preset settings, A","noisy, NLL",0.559
+"Preset settings, A","noisy, confidence",67.2
+"Preset settings, A","noisy, logit scale",0.73
+"Preset settings, A","noisy, correct rows",83.8
+"Preset settings, A","noisy, wrong label",23.0
+"Preset settings, A","noisy, true label",72.2
+"Preset settings, B","clean, balanced accuracy",75.87
+"Preset settings, B","clean, ECE",0.053
+"Preset settings, B","clean, NLL",0.458
+"Preset settings, B","clean, confidence",77.5
+"Preset settings, B","clean, logit scale",1.59
+"Preset settings, B","clean, correct rows",82.5
+"Preset settings, B","noisy, balanced accuracy",74.53
+"Preset settings, B","noisy, ECE",0.156
+"Preset settings, B","noisy, NLL",0.588
+"Preset settings, B","noisy, confidence",64.7
+"Preset settings, B","noisy, logit scale",0.66
+"Preset settings, B","noisy, correct rows",82.4
+"Preset settings, B","noisy, wrong label",20.1
+"Preset settings, B","noisy, true label",74.6
+"Preset settings, AdaDecay","clean, balanced accuracy",78.95
+"Preset settings, AdaDecay","clean, ECE",0.035
+"Preset settings, AdaDecay","clean, NLL",0.421
+"Preset settings, AdaDecay","clean, confidence",81.9
+"Preset settings, AdaDecay","clean, logit scale",2.66
+"Preset settings, AdaDecay","clean, correct rows",84.6
+"Preset settings, AdaDecay","noisy, balanced accuracy",75.13
+"Preset settings, AdaDecay","noisy, ECE",0.134
+"Preset settings, AdaDecay","noisy, NLL",0.571
+"Preset settings, AdaDecay","noisy, confidence",68.0
+"Preset settings, AdaDecay","noisy, logit scale",0.82
+"Preset settings, AdaDecay","noisy, correct rows",83.2
+"Preset settings, AdaDecay","noisy, wrong label",26.3
+"Preset settings, AdaDecay","noisy, true label",69.3
+"Preset settings, AWD","clean, balanced accuracy",79.99
+"Preset settings, AWD","clean, ECE",0.058
+"Preset settings, AWD","clean, NLL",0.478
+"Preset settings, AWD","clean, confidence",86.8
+"Preset settings, AWD","clean, logit scale",5.43
+"Preset settings, AWD","clean, correct rows",88.2
+"Preset settings, AWD","noisy, balanced accuracy",75.50
+"Preset settings, AWD","noisy, ECE",0.133
+"Preset settings, AWD","noisy, NLL",0.620
+"Preset settings, AWD","noisy, confidence",73.6
+"Preset settings, AWD","noisy, logit scale",1.24
+"Preset settings, AWD","noisy, correct rows",86.6
+"Preset settings, AWD","noisy, wrong label",33.5
+"Preset settings, AWD","noisy, true label",62.6
+"Preset settings, SWD","clean, balanced accuracy",80.09
+"Preset settings, SWD","clean, ECE",0.051
+"Preset settings, SWD","clean, NLL",0.451
+"Preset settings, SWD","clean, confidence",86.0
+"Preset settings, SWD","clean, logit scale",4.43
+"Preset settings, SWD","clean, correct rows",87.6
+"Preset settings, SWD","noisy, balanced accuracy",75.78
+"Preset settings, SWD","noisy, ECE",0.132
+"Preset settings, SWD","noisy, NLL",0.602
+"Preset settings, SWD","noisy, confidence",72.5
+"Preset settings, SWD","noisy, logit scale",1.15
+"Preset settings, SWD","noisy, correct rows",86.0
+"Preset settings, SWD","noisy, wrong label",31.8
+"Preset settings, SWD","noisy, true label",64.4
+"Preset settings, CWD","clean, balanced accuracy",79.92
+"Preset settings, CWD","clean, ECE",0.040
+"Preset settings, CWD","clean, NLL",0.427
+"Preset settings, CWD","clean, confidence",84.3
+"Preset settings, CWD","clean, logit scale",3.64
+"Preset settings, CWD","clean, correct rows",86.1
+"Preset settings, CWD","noisy, balanced accuracy",75.75
+"Preset settings, CWD","noisy, ECE",0.132
+"Preset settings, CWD","noisy, NLL",0.575
+"Preset settings, CWD","noisy, confidence",70.5
+"Preset settings, CWD","noisy, logit scale",0.98
+"Preset settings, CWD","noisy, correct rows",84.6
+"Preset settings, CWD","noisy, wrong label",28.8
+"Preset settings, CWD","noisy, true label",67.1
+"Joint search, Constant","clean, balanced accuracy",80.43
+"Joint search, Constant","clean, ECE",0.034
+"Joint search, Constant","clean, NLL",0.408
+"Joint search, Constant","clean, confidence",84.1
+"Joint search, Constant","clean, logit scale",4.99
+"Joint search, Constant","clean, correct rows",85.6
+"Joint search, Constant","noisy, balanced accuracy",77.28
+"Joint search, Constant","noisy, ECE",0.152
+"Joint search, Constant","noisy, NLL",0.557
+"Joint search, Constant","noisy, confidence",65.6
+"Joint search, Constant","noisy, logit scale",0.69
+"Joint search, Constant","noisy, correct rows",82.3
+"Joint search, Constant","noisy, wrong label",17.2
+"Joint search, Constant","noisy, true label",78.3
+"Joint search, A","clean, balanced accuracy",80.35
+"Joint search, A","clean, ECE",0.034
+"Joint search, A","clean, NLL",0.411
+"Joint search, A","clean, confidence",84.1
+"Joint search, A","clean, logit scale",4.65
+"Joint search, A","clean, correct rows",85.8
+"Joint search, A","noisy, balanced accuracy",77.03
+"Joint search, A","noisy, ECE",0.148
+"Joint search, A","noisy, NLL",0.549
+"Joint search, A","noisy, confidence",66.2
+"Joint search, A","noisy, logit scale",0.70
+"Joint search, A","noisy, correct rows",82.7
+"Joint search, A","noisy, wrong label",18.1
+"Joint search, A","noisy, true label",77.4
+"Joint search, B","clean, balanced accuracy",80.18
+"Joint search, B","clean, ECE",0.030
+"Joint search, B","clean, NLL",0.402
+"Joint search, B","clean, confidence",83.7
+"Joint search, B","clean, logit scale",4.54
+"Joint search, B","clean, correct rows",85.2
+"Joint search, B","noisy, balanced accuracy",77.56
+"Joint search, B","noisy, ECE",0.149
+"Joint search, B","noisy, NLL",0.547
+"Joint search, B","noisy, confidence",66.3
+"Joint search, B","noisy, logit scale",0.70
+"Joint search, B","noisy, correct rows",82.8
+"Joint search, B","noisy, wrong label",17.7
+"Joint search, B","noisy, true label",77.9
+"Joint search, AdaDecay","clean, balanced accuracy",80.33
+"Joint search, AdaDecay","clean, ECE",0.031
+"Joint search, AdaDecay","clean, NLL",0.404
+"Joint search, AdaDecay","clean, confidence",83.8
+"Joint search, AdaDecay","clean, logit scale",5.01
+"Joint search, AdaDecay","clean, correct rows",85.4
+"Joint search, AdaDecay","noisy, balanced accuracy",77.22
+"Joint search, AdaDecay","noisy, ECE",0.151
+"Joint search, AdaDecay","noisy, NLL",0.553
+"Joint search, AdaDecay","noisy, confidence",65.7
+"Joint search, AdaDecay","noisy, logit scale",0.69
+"Joint search, AdaDecay","noisy, correct rows",82.3
+"Joint search, AdaDecay","noisy, wrong label",17.5
+"Joint search, AdaDecay","noisy, true label",77.9
+"Joint search, AWD","clean, balanced accuracy",80.40
+"Joint search, AWD","clean, ECE",0.034
+"Joint search, AWD","clean, NLL",0.415
+"Joint search, AWD","clean, confidence",83.8
+"Joint search, AWD","clean, logit scale",5.10
+"Joint search, AWD","clean, correct rows",85.6
+"Joint search, AWD","noisy, balanced accuracy",77.59
+"Joint search, AWD","noisy, ECE",0.151
+"Joint search, AWD","noisy, NLL",0.552
+"Joint search, AWD","noisy, confidence",66.0
+"Joint search, AWD","noisy, logit scale",0.70
+"Joint search, AWD","noisy, correct rows",82.8
+"Joint search, AWD","noisy, wrong label",18.3
+"Joint search, AWD","noisy, true label",77.3
+"Joint search, SWD","clean, balanced accuracy",80.26
+"Joint search, SWD","clean, ECE",0.034
+"Joint search, SWD","clean, NLL",0.412
+"Joint search, SWD","clean, confidence",84.1
+"Joint search, SWD","clean, logit scale",4.63
+"Joint search, SWD","clean, correct rows",85.6
+"Joint search, SWD","noisy, balanced accuracy",77.52
+"Joint search, SWD","noisy, ECE",0.148
+"Joint search, SWD","noisy, NLL",0.549
+"Joint search, SWD","noisy, confidence",66.3
+"Joint search, SWD","noisy, logit scale",0.70
+"Joint search, SWD","noisy, correct rows",82.6
+"Joint search, SWD","noisy, wrong label",17.4
+"Joint search, SWD","noisy, true label",78.1
+"Joint search, CWD","clean, balanced accuracy",80.40
+"Joint search, CWD","clean, ECE",0.035
+"Joint search, CWD","clean, NLL",0.424
+"Joint search, CWD","clean, confidence",84.1
+"Joint search, CWD","clean, logit scale",4.84
+"Joint search, CWD","clean, correct rows",85.5
+"Joint search, CWD","noisy, balanced accuracy",77.05
+"Joint search, CWD","noisy, ECE",0.142
+"Joint search, CWD","noisy, NLL",0.553
+"Joint search, CWD","noisy, confidence",67.0
+"Joint search, CWD","noisy, logit scale",0.74
+"Joint search, CWD","noisy, correct rows",82.7
+"Joint search, CWD","noisy, wrong label",19.9
+"Joint search, CWD","noisy, true label",75.5
+"Target level 1, Constant","clean, balanced accuracy",78.82
+"Target level 1, Constant","clean, ECE",0.035
+"Target level 1, Constant","clean, NLL",0.421
+"Target level 1, Constant","clean, confidence",81.6
+"Target level 1, Constant","clean, logit scale",2.35
+"Target level 1, Constant","clean, correct rows",84.4
+"Target level 1, Constant","noisy, balanced accuracy",75.20
+"Target level 1, Constant","noisy, ECE",0.136
+"Target level 1, Constant","noisy, NLL",0.571
+"Target level 1, Constant","noisy, confidence",67.6
+"Target level 1, Constant","noisy, logit scale",0.80
+"Target level 1, Constant","noisy, correct rows",83.0
+"Target level 1, Constant","noisy, wrong label",26.0
+"Target level 1, Constant","noisy, true label",69.6
+"Target level 1, A","clean, balanced accuracy",78.59
+"Target level 1, A","clean, ECE",0.037
+"Target level 1, A","clean, NLL",0.420
+"Target level 1, A","clean, confidence",80.9
+"Target level 1, A","clean, logit scale",2.23
+"Target level 1, A","clean, correct rows",84.1
+"Target level 1, A","noisy, balanced accuracy",74.83
+"Target level 1, A","noisy, ECE",0.143
+"Target level 1, A","noisy, NLL",0.577
+"Target level 1, A","noisy, confidence",66.1
+"Target level 1, A","noisy, logit scale",0.74
+"Target level 1, A","noisy, correct rows",82.4
+"Target level 1, A","noisy, wrong label",25.7
+"Target level 1, A","noisy, true label",69.8
+"Target level 1, B","clean, balanced accuracy",78.68
+"Target level 1, B","clean, ECE",0.037
+"Target level 1, B","clean, NLL",0.421
+"Target level 1, B","clean, confidence",81.0
+"Target level 1, B","clean, logit scale",2.17
+"Target level 1, B","clean, correct rows",84.2
+"Target level 1, B","noisy, balanced accuracy",75.22
+"Target level 1, B","noisy, ECE",0.139
+"Target level 1, B","noisy, NLL",0.568
+"Target level 1, B","noisy, confidence",66.8
+"Target level 1, B","noisy, logit scale",0.75
+"Target level 1, B","noisy, correct rows",82.8
+"Target level 1, B","noisy, wrong label",25.1
+"Target level 1, B","noisy, true label",70.4
+"Target level 1, AdaDecay","clean, balanced accuracy",78.45
+"Target level 1, AdaDecay","clean, ECE",0.035
+"Target level 1, AdaDecay","clean, NLL",0.424
+"Target level 1, AdaDecay","clean, confidence",81.2
+"Target level 1, AdaDecay","clean, logit scale",2.49
+"Target level 1, AdaDecay","clean, correct rows",84.0
+"Target level 1, AdaDecay","noisy, balanced accuracy",74.95
+"Target level 1, AdaDecay","noisy, ECE",0.137
+"Target level 1, AdaDecay","noisy, NLL",0.572
+"Target level 1, AdaDecay","noisy, confidence",67.1
+"Target level 1, AdaDecay","noisy, logit scale",0.78
+"Target level 1, AdaDecay","noisy, correct rows",82.7
+"Target level 1, AdaDecay","noisy, wrong label",25.3
+"Target level 1, AdaDecay","noisy, true label",70.1
+"Target level 1, AWD","clean, balanced accuracy",78.67
+"Target level 1, AWD","clean, ECE",0.035
+"Target level 1, AWD","clean, NLL",0.422
+"Target level 1, AWD","clean, confidence",81.4
+"Target level 1, AWD","clean, logit scale",2.52
+"Target level 1, AWD","clean, correct rows",84.1
+"Target level 1, AWD","noisy, balanced accuracy",75.22
+"Target level 1, AWD","noisy, ECE",0.137
+"Target level 1, AWD","noisy, NLL",0.571
+"Target level 1, AWD","noisy, confidence",67.1
+"Target level 1, AWD","noisy, logit scale",0.79
+"Target level 1, AWD","noisy, correct rows",82.7
+"Target level 1, AWD","noisy, wrong label",25.5
+"Target level 1, AWD","noisy, true label",70.0
+"Target level 1, SWD","clean, balanced accuracy",78.92
+"Target level 1, SWD","clean, ECE",0.038
+"Target level 1, SWD","clean, NLL",0.423
+"Target level 1, SWD","clean, confidence",82.0
+"Target level 1, SWD","clean, logit scale",2.37
+"Target level 1, SWD","clean, correct rows",84.7
+"Target level 1, SWD","noisy, balanced accuracy",75.17
+"Target level 1, SWD","noisy, ECE",0.138
+"Target level 1, SWD","noisy, NLL",0.576
+"Target level 1, SWD","noisy, confidence",68.1
+"Target level 1, SWD","noisy, logit scale",0.83
+"Target level 1, SWD","noisy, correct rows",83.3
+"Target level 1, SWD","noisy, wrong label",26.5
+"Target level 1, SWD","noisy, true label",69.1
+"Target level 1, CWD","clean, balanced accuracy",79.64
+"Target level 1, CWD","clean, ECE",0.034
+"Target level 1, CWD","clean, NLL",0.420
+"Target level 1, CWD","clean, confidence",83.1
+"Target level 1, CWD","clean, logit scale",3.17
+"Target level 1, CWD","clean, correct rows",85.1
+"Target level 1, CWD","noisy, balanced accuracy",75.61
+"Target level 1, CWD","noisy, ECE",0.134
+"Target level 1, CWD","noisy, NLL",0.574
+"Target level 1, CWD","noisy, confidence",69.0
+"Target level 1, CWD","noisy, logit scale",0.89
+"Target level 1, CWD","noisy, correct rows",83.7
+"Target level 1, CWD","noisy, wrong label",26.9
+"Target level 1, CWD","noisy, true label",68.9
+"Target level 3, Constant","clean, balanced accuracy",75.91
+"Target level 3, Constant","clean, ECE",0.050
+"Target level 3, Constant","clean, NLL",0.454
+"Target level 3, Constant","clean, confidence",77.1
+"Target level 3, Constant","clean, logit scale",1.60
+"Target level 3, Constant","clean, correct rows",81.8
+"Target level 3, Constant","noisy, balanced accuracy",73.38
+"Target level 3, Constant","noisy, ECE",0.162
+"Target level 3, Constant","noisy, NLL",0.608
+"Target level 3, Constant","noisy, confidence",62.8
+"Target level 3, Constant","noisy, logit scale",0.62
+"Target level 3, Constant","noisy, correct rows",80.4
+"Target level 3, Constant","noisy, wrong label",20.6
+"Target level 3, Constant","noisy, true label",73.8
+"Target level 3, A","clean, balanced accuracy",74.66
+"Target level 3, A","clean, ECE",0.055
+"Target level 3, A","clean, NLL",0.468
+"Target level 3, A","clean, confidence",75.0
+"Target level 3, A","clean, logit scale",1.45
+"Target level 3, A","clean, correct rows",80.6
+"Target level 3, A","noisy, balanced accuracy",71.04
+"Target level 3, A","noisy, ECE",0.166
+"Target level 3, A","noisy, NLL",0.637
+"Target level 3, A","noisy, confidence",60.1
+"Target level 3, A","noisy, logit scale",0.55
+"Target level 3, A","noisy, correct rows",78.0
+"Target level 3, A","noisy, wrong label",21.2
+"Target level 3, A","noisy, true label",72.6
+"Target level 3, B","clean, balanced accuracy",75.60
+"Target level 3, B","clean, ECE",0.050
+"Target level 3, B","clean, NLL",0.457
+"Target level 3, B","clean, confidence",76.7
+"Target level 3, B","clean, logit scale",1.65
+"Target level 3, B","clean, correct rows",81.6
+"Target level 3, B","noisy, balanced accuracy",73.37
+"Target level 3, B","noisy, ECE",0.166
+"Target level 3, B","noisy, NLL",0.613
+"Target level 3, B","noisy, confidence",62.0
+"Target level 3, B","noisy, logit scale",0.59
+"Target level 3, B","noisy, correct rows",80.2
+"Target level 3, B","noisy, wrong label",19.5
+"Target level 3, B","noisy, true label",74.7
+"Target level 3, AdaDecay","clean, balanced accuracy",75.05
+"Target level 3, AdaDecay","clean, ECE",0.055
+"Target level 3, AdaDecay","clean, NLL",0.469
+"Target level 3, AdaDecay","clean, confidence",75.8
+"Target level 3, AdaDecay","clean, logit scale",1.76
+"Target level 3, AdaDecay","clean, correct rows",81.0
+"Target level 3, AdaDecay","noisy, balanced accuracy",72.86
+"Target level 3, AdaDecay","noisy, ECE",0.165
+"Target level 3, AdaDecay","noisy, NLL",0.617
+"Target level 3, AdaDecay","noisy, confidence",62.0
+"Target level 3, AdaDecay","noisy, logit scale",0.61
+"Target level 3, AdaDecay","noisy, correct rows",79.8
+"Target level 3, AdaDecay","noisy, wrong label",19.8
+"Target level 3, AdaDecay","noisy, true label",74.2
+"Target level 3, AWD","clean, balanced accuracy",75.98
+"Target level 3, AWD","clean, ECE",0.046
+"Target level 3, AWD","clean, NLL",0.450
+"Target level 3, AWD","clean, confidence",77.4
+"Target level 3, AWD","clean, logit scale",1.71
+"Target level 3, AWD","clean, correct rows",81.8
+"Target level 3, AWD","noisy, balanced accuracy",73.25
+"Target level 3, AWD","noisy, ECE",0.163
+"Target level 3, AWD","noisy, NLL",0.611
+"Target level 3, AWD","noisy, confidence",62.3
+"Target level 3, AWD","noisy, logit scale",0.61
+"Target level 3, AWD","noisy, correct rows",80.2
+"Target level 3, AWD","noisy, wrong label",20.5
+"Target level 3, AWD","noisy, true label",73.8
+"Target level 3, SWD","clean, balanced accuracy",76.10
+"Target level 3, SWD","clean, ECE",0.050
+"Target level 3, SWD","clean, NLL",0.454
+"Target level 3, SWD","clean, confidence",77.4
+"Target level 3, SWD","clean, logit scale",1.62
+"Target level 3, SWD","clean, correct rows",82.0
+"Target level 3, SWD","noisy, balanced accuracy",73.52
+"Target level 3, SWD","noisy, ECE",0.160
+"Target level 3, SWD","noisy, NLL",0.605
+"Target level 3, SWD","noisy, confidence",63.4
+"Target level 3, SWD","noisy, logit scale",0.64
+"Target level 3, SWD","noisy, correct rows",80.6
+"Target level 3, SWD","noisy, wrong label",20.9
+"Target level 3, SWD","noisy, true label",73.5
+"Target level 3, CWD","clean, balanced accuracy",78.65
+"Target level 3, CWD","clean, ECE",0.033
+"Target level 3, CWD","clean, NLL",0.423
+"Target level 3, CWD","clean, confidence",81.3
+"Target level 3, CWD","clean, logit scale",2.74
+"Target level 3, CWD","clean, correct rows",83.6
+"Target level 3, CWD","noisy, balanced accuracy",74.75
+"Target level 3, CWD","noisy, ECE",0.141
+"Target level 3, CWD","noisy, NLL",0.584
+"Target level 3, CWD","noisy, confidence",66.4
+"Target level 3, CWD","noisy, logit scale",0.77
+"Target level 3, CWD","noisy, correct rows",81.9
+"Target level 3, CWD","noisy, wrong label",24.6
+"Target level 3, CWD","noisy, true label",70.7

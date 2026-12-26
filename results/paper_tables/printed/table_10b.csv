@@ -1,0 +1,11 @@
+method,"clean labels, preset","clean labels, target","first human label, preset","first human label, target","worst human label, preset","worst human label, target"
+Constant,0.037,0.037,0.094,0.111,0.187,0.036
+Rule A,0.039,0.040,0.108,0.116,0.213,0.071
+Rule B,0.025,0.033,0.010,0.103,0.029,0.044
+AdaDecay,0.040,0.038,0.098,0.116,0.194,0.026
+AWD,0.053,0.045,0.132,0.124,0.275,0.253
+SWD,0.037,0.037,0.112,0.116,0.219,0.070
+CWD,0.039,0.036,0.111,0.114,0.229,0.039
+No decay,0.051,,0.133,,0.274,
+"Early stopping, no decay",0.052,,0.067,,0.199,
+"GCE, searched constant",0.052,,0.079,,0.136,

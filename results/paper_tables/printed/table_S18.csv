@@ -1,0 +1,49 @@
+row,column,value
+No decay,"cross-entropy, noisy",33.7
+No decay,"cross-entropy, clean",9.0
+No decay,"cross-entropy, excess",24.7
+No decay,"GCE, noisy",23.8
+No decay,"GCE, clean",10.0
+No decay,"GCE, excess",13.7
+Constant,"cross-entropy, noisy",26.0
+Constant,"cross-entropy, clean",12.0
+Constant,"cross-entropy, excess",14.0
+Constant,"GCE, noisy",19.8
+Constant,"GCE, clean",12.4
+Constant,"GCE, excess",7.5
+A,"cross-entropy, noisy",23.0
+A,"cross-entropy, clean",11.4
+A,"cross-entropy, excess",11.5
+A,"GCE, noisy",20.0
+A,"GCE, clean",11.9
+A,"GCE, excess",8.1
+B,"cross-entropy, noisy",20.1
+B,"cross-entropy, clean",12.9
+B,"cross-entropy, excess",7.1
+B,"GCE, noisy",18.5
+B,"GCE, clean",13.3
+B,"GCE, excess",5.2
+AdaDecay,"cross-entropy, noisy",26.3
+AdaDecay,"cross-entropy, clean",11.8
+AdaDecay,"cross-entropy, excess",14.4
+AdaDecay,"GCE, noisy",20.1
+AdaDecay,"GCE, clean",12.2
+AdaDecay,"GCE, excess",7.8
+AWD,"cross-entropy, noisy",33.5
+AWD,"cross-entropy, clean",8.9
+AWD,"cross-entropy, excess",24.6
+AWD,"GCE, noisy",23.8
+AWD,"GCE, clean",10.0
+AWD,"GCE, excess",13.7
+SWD,"cross-entropy, noisy",31.8
+SWD,"cross-entropy, clean",9.5
+SWD,"cross-entropy, excess",22.3
+SWD,"GCE, noisy",22.7
+SWD,"GCE, clean",10.6
+SWD,"GCE, excess",12.1
+CWD,"cross-entropy, noisy",28.8
+CWD,"cross-entropy, clean",10.8
+CWD,"cross-entropy, excess",18.0
+CWD,"GCE, noisy",21.4
+CWD,"GCE, clean",11.4
+CWD,"GCE, excess",10.0

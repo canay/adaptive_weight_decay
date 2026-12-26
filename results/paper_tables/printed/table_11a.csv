@@ -1,0 +1,7 @@
+experiment and question,tests,met,mean difference (points),adjusted p
+"18-task comparison, second run: rules A, B, and B+ against AdaDecay, AWD, SWD, and CWD",12,0,+0.59 to +2.34,1.000
+Equal-budget factorial: interaction of A and B with these four rules,8,7,+0.88 to +6.41,0.031 to 0.344
+Equal-budget factorial: a rule with feedback against its own path of another seed,2,0,-0.02 to +0.03,0.930
+Equal-budget factorial: matched constant or reversed path against that path,4,0,-0.70 to -0.03,0.109 to 0.840
+"Validation search: interaction of A and B with these four rules, CPR, and the searched constant",12,0,-0.76 to +0.36,1.000
+"Factorial (full size) minus validation search, constructed afterwards",1,none set,"+3.27 [1.89, 4.99]",0.0039 (not adjusted)

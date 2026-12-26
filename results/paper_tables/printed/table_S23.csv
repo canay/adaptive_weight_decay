@@ -1,0 +1,19 @@
+row,column,value
+"Interaction, search of the learning rate at the preset strength",mean,1.05
+"Interaction, search of the learning rate at the preset strength",95% interval,"[0.40, 1.82]"
+"Interaction, search of the learning rate at the preset strength",positive,18/28
+"Interaction, search of the strength at the learning rate 0.003",mean,0.00
+"Interaction, search of the strength at the learning rate 0.003",95% interval,"[-0.29, 0.27]"
+"Interaction, search of the strength at the learning rate 0.003",positive,12/28
+"Interaction, joint search without the candidate zero",mean,0.17
+"Interaction, joint search without the candidate zero",95% interval,"[-0.01, 0.38]"
+"Interaction, joint search without the candidate zero",positive,17/28
+preset interaction minus this,mean,1.47
+preset interaction minus this,95% interval,"[0.72, 2.34]"
+preset interaction minus this,positive,22/28
+"Accuracy of the six searched rules, without minus with the candidate zero, clean",mean,-0.01
+"Accuracy of the six searched rules, without minus with the candidate zero, clean",95% interval,"[-0.05, 0.04]"
+"Accuracy of the six searched rules, without minus with the candidate zero, clean",positive,12/28
+"The same difference, noisy",mean,0.02
+"The same difference, noisy",95% interval,"[-0.02, 0.07]"
+"The same difference, noisy",positive,10/28

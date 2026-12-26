@@ -1,0 +1,12 @@
+{
+ "lr": 0.001,
+ "batch": 128,
+ "epochs": 100,
+ "classes": 10,
+ "width": 64,
+ "blocks": [2, 2, 2, 2],
+ "amp": true,
+ "channels_last": true,
+ "checkpoint": 10,
+ "deterministic": true
+}

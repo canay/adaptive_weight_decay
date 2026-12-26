@@ -1,0 +1,8 @@
+accuracy points,"clean, mean","clean, 95% interval","clean, Holm p","20% noise, mean","20% noise, 95% interval","20% noise, Holm p"
+"A and B minus the published rules, preset",-0.82,"[-1.68, -0.10]",0.319,0.81,"[-0.05, 1.86]",0.710
+"A and B minus the published rules, joint search",-0.07,"[-0.27, 0.07]",1.000,0.10,"[-0.15, 0.36]",1.000
+"A and B minus the published rules, target",-0.45,"[-0.73, -0.22]",0.00085,-0.53,"[-1.03, -0.06]",0.319
+"A and B, after joint search",1.17,"[0.38, 2.13]",0.069,1.07,"[0.53, 1.64]",0.009
+"A and B, after target tuning",-0.46,"[-0.99, 0.10]",0.710,-1.26,"[-1.99, -0.55]",0.029
+"Published rules, after joint search",0.41,"[0.07, 0.85]",0.301,1.77,"[0.83, 2.92]",0.00013
+"Published rules, after target tuning",-0.83,"[-1.45, -0.23]",0.140,0.08,"[-0.79, 1.00]",1.000

@@ -15,8 +15,8 @@ torch.set_num_threads(1)
 
 ROOT = Path(__file__).resolve().parents[1]
 LOCAL_DATA_DIR = ROOT / "data"
-SHARED_TABULAR_DATA_DIR = ROOT.parent / "SCI-f01-explanation_reliability" / "data"
-SHARED_DIGITS_NPZ = ROOT.parent / "SCI-f05-optimizer_atlas" / "data" / "digits.npz"
+SHARED_TABULAR_DATA_DIR = ROOT.parent / "shared_tabular" / "data"
+SHARED_DIGITS_NPZ = ROOT.parent / "shared_digits" / "data" / "digits.npz"
 DATA_DIR = str(LOCAL_DATA_DIR if (LOCAL_DATA_DIR / "adult.npz").exists() else SHARED_TABULAR_DATA_DIR)
 DIGITS_NPZ = str((LOCAL_DATA_DIR / "digits.npz") if (LOCAL_DATA_DIR / "digits.npz").exists() else SHARED_DIGITS_NPZ)
 

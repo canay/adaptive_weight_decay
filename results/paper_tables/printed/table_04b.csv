@@ -1,0 +1,8 @@
+tested difference,mean,95% interval,positive,Holm p,result
+Preset minus joint search,1.46,"[0.70, 2.36]",21/28,0.00015,smaller
+Preset minus target level 1,1.57,"[0.93, 2.34]",24/28,3.1e-6,smaller
+Preset minus target level 3,1.86,"[1.19, 2.61]",25/28,,
+Less than half left at both levels,,,,0.175,not shown
+Cross-entropy minus GCE,1.34,"[0.61, 2.20]",22/28,0.00029,smaller
+Target level 1 minus level 3,0.29,"[-0.03, 0.60]",18/28,0.175,not shown
+Preset minus amount-matched constants (margin 0.5),0.23,"[0.10, 0.35]",21/28,0.00042,within the margin

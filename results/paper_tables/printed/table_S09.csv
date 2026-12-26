@@ -1,0 +1,145 @@
+row,column,value
+"Preset settings, A against AdaDecay",mean,0.70
+"Preset settings, A against AdaDecay",95% interval,"[0.14, 1.36]"
+"Preset settings, A against AdaDecay",positive,19/28
+"Preset settings, A against AdaDecay",raw p,0.029
+"Preset settings, A against AdaDecay",Holm p,0.348
+"Preset settings, A against AdaDecay",result,not shown
+"Preset settings, A against AWD",mean,1.72
+"Preset settings, A against AWD",95% interval,"[0.98, 2.58]"
+"Preset settings, A against AWD",positive,23/28
+"Preset settings, A against AWD",raw p,2.1e-6
+"Preset settings, A against AWD",Holm p,5.1e-5
+"Preset settings, A against AWD",result,shown
+"Preset settings, A against SWD",mean,1.48
+"Preset settings, A against SWD",95% interval,"[0.77, 2.34]"
+"Preset settings, A against SWD",positive,23/28
+"Preset settings, A against SWD",raw p,1.2e-5
+"Preset settings, A against SWD",Holm p,0.00026
+"Preset settings, A against SWD",result,shown
+"Preset settings, A against CWD",mean,1.18
+"Preset settings, A against CWD",95% interval,"[0.46, 2.06]"
+"Preset settings, A against CWD",positive,21/28
+"Preset settings, A against CWD",raw p,7.6e-5
+"Preset settings, A against CWD",Holm p,0.002
+"Preset settings, A against CWD",result,shown
+"Preset settings, B against AdaDecay",mean,1.43
+"Preset settings, B against AdaDecay",95% interval,"[0.65, 2.33]"
+"Preset settings, B against AdaDecay",positive,21/28
+"Preset settings, B against AdaDecay",raw p,0.00062
+"Preset settings, B against AdaDecay",Holm p,0.011
+"Preset settings, B against AdaDecay",result,shown
+"Preset settings, B against AWD",mean,2.45
+"Preset settings, B against AWD",95% interval,"[1.43, 3.59]"
+"Preset settings, B against AWD",positive,23/28
+"Preset settings, B against AWD",raw p,8.8e-6
+"Preset settings, B against AWD",Holm p,0.00020
+"Preset settings, B against AWD",result,shown
+"Preset settings, B against SWD",mean,2.22
+"Preset settings, B against SWD",95% interval,"[1.20, 3.37]"
+"Preset settings, B against SWD",positive,21/28
+"Preset settings, B against SWD",raw p,3.4e-5
+"Preset settings, B against SWD",Holm p,0.00072
+"Preset settings, B against SWD",result,shown
+"Preset settings, B against CWD",mean,1.91
+"Preset settings, B against CWD",95% interval,"[0.92, 3.08]"
+"Preset settings, B against CWD",positive,21/28
+"Preset settings, B against CWD",raw p,0.00015
+"Preset settings, B against CWD",Holm p,0.003
+"Preset settings, B against CWD",result,shown
+"Joint search, A against AdaDecay",mean,-0.16
+"Joint search, A against AdaDecay",95% interval,"[-0.71, 0.25]"
+"Joint search, A against AdaDecay",positive,14/28
+"Joint search, A against AdaDecay",raw p,0.685
+"Joint search, A against AdaDecay",Holm p,1.000
+"Joint search, A against AdaDecay",result,not shown
+"Joint search, A against AWD",mean,-0.14
+"Joint search, A against AWD",95% interval,"[-0.78, 0.37]"
+"Joint search, A against AWD",positive,13/28
+"Joint search, A against AWD",raw p,0.730
+"Joint search, A against AWD",Holm p,1.000
+"Joint search, A against AWD",result,not shown
+"Joint search, A against SWD",mean,-0.35
+"Joint search, A against SWD",95% interval,"[-0.91, 0.08]"
+"Joint search, A against SWD",positive,12/28
+"Joint search, A against SWD",raw p,0.195
+"Joint search, A against SWD",Holm p,1.000
+"Joint search, A against SWD",result,not shown
+"Joint search, A against CWD",mean,0.39
+"Joint search, A against CWD",95% interval,"[-0.07, 0.92]"
+"Joint search, A against CWD",positive,13/28
+"Joint search, A against CWD",raw p,0.135
+"Joint search, A against CWD",Holm p,1.000
+"Joint search, A against CWD",result,not shown
+"Joint search, B against AdaDecay",mean,0.31
+"Joint search, B against AdaDecay",95% interval,"[0.00, 0.75]"
+"Joint search, B against AdaDecay",positive,19/28
+"Joint search, B against AdaDecay",raw p,0.096
+"Joint search, B against AdaDecay",Holm p,0.860
+"Joint search, B against AdaDecay",result,not shown
+"Joint search, B against AWD",mean,0.33
+"Joint search, B against AWD",95% interval,"[-0.07, 0.82]"
+"Joint search, B against AWD",positive,12/28
+"Joint search, B against AWD",raw p,0.175
+"Joint search, B against AWD",Holm p,1.000
+"Joint search, B against AWD",result,not shown
+"Joint search, B against SWD",mean,0.12
+"Joint search, B against SWD",95% interval,"[-0.19, 0.56]"
+"Joint search, B against SWD",positive,15/28
+"Joint search, B against SWD",raw p,0.722
+"Joint search, B against SWD",Holm p,1.000
+"Joint search, B against SWD",result,not shown
+"Joint search, B against CWD",mean,0.86
+"Joint search, B against CWD",95% interval,"[0.18, 1.73]"
+"Joint search, B against CWD",positive,14/28
+"Joint search, B against CWD",raw p,0.022
+"Joint search, B against CWD",Holm p,0.303
+"Joint search, B against CWD",result,not shown
+"Target, mean of both levels, A against AdaDecay",mean,-0.77
+"Target, mean of both levels, A against AdaDecay",95% interval,"[-1.20, -0.39]"
+"Target, mean of both levels, A against AdaDecay",positive,5/28
+"Target, mean of both levels, A against AdaDecay",raw p,9.0e-5
+"Target, mean of both levels, A against AdaDecay",Holm p,0.002
+"Target, mean of both levels, A against AdaDecay",result,shown
+"Target, mean of both levels, A against AWD",mean,-0.56
+"Target, mean of both levels, A against AWD",95% interval,"[-0.98, -0.18]"
+"Target, mean of both levels, A against AWD",positive,6/28
+"Target, mean of both levels, A against AWD",raw p,0.007
+"Target, mean of both levels, A against AWD",Holm p,0.113
+"Target, mean of both levels, A against AWD",result,not shown
+"Target, mean of both levels, A against SWD",mean,-0.46
+"Target, mean of both levels, A against SWD",95% interval,"[-0.91, -0.04]"
+"Target, mean of both levels, A against SWD",positive,7/28
+"Target, mean of both levels, A against SWD",raw p,0.049
+"Target, mean of both levels, A against SWD",Holm p,0.542
+"Target, mean of both levels, A against SWD",result,not shown
+"Target, mean of both levels, A against CWD",mean,0.03
+"Target, mean of both levels, A against CWD",95% interval,"[-0.63, 0.76]"
+"Target, mean of both levels, A against CWD",positive,13/28
+"Target, mean of both levels, A against CWD",raw p,0.931
+"Target, mean of both levels, A against CWD",Holm p,1.000
+"Target, mean of both levels, A against CWD",result,not shown
+"Target, mean of both levels, B against AdaDecay",mean,-0.05
+"Target, mean of both levels, B against AdaDecay",95% interval,"[-0.23, 0.13]"
+"Target, mean of both levels, B against AdaDecay",positive,13/28
+"Target, mean of both levels, B against AdaDecay",raw p,0.626
+"Target, mean of both levels, B against AdaDecay",Holm p,1.000
+"Target, mean of both levels, B against AdaDecay",result,not shown
+"Target, mean of both levels, B against AWD",mean,0.16
+"Target, mean of both levels, B against AWD",95% interval,"[0.02, 0.34]"
+"Target, mean of both levels, B against AWD",positive,18/28
+"Target, mean of both levels, B against AWD",raw p,0.052
+"Target, mean of both levels, B against AWD",Holm p,0.542
+"Target, mean of both levels, B against AWD",result,not shown
+"Target, mean of both levels, B against SWD",mean,0.27
+"Target, mean of both levels, B against SWD",95% interval,"[0.06, 0.50]"
+"Target, mean of both levels, B against SWD",positive,17/28
+"Target, mean of both levels, B against SWD",raw p,0.025
+"Target, mean of both levels, B against SWD",Holm p,0.325
+"Target, mean of both levels, B against SWD",result,not shown
+"Target, mean of both levels, B against CWD",mean,0.75
+"Target, mean of both levels, B against CWD",95% interval,"[0.19, 1.40]"
+"Target, mean of both levels, B against CWD",positive,17/28
+"Target, mean of both levels, B against CWD",raw p,0.016
+"Target, mean of both levels, B against CWD",Holm p,0.246
+"Target, mean of both levels, B against CWD",result,not shown

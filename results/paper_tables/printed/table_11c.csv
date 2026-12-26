@@ -1,0 +1,5 @@
+stream,rule A minus no decay (points),rule A minus the best constant (points)
+Electricity,-0.55,-0.65
+"Electricity, corrected scaling (not verified)",-0.18,-0.18
+Rotating hyperplane,-0.15,-0.15
+SEA,0.05,-0.09

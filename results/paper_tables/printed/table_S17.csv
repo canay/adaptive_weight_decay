@@ -1,0 +1,33 @@
+row,column,value
+"A and B minus the published rules, accuracy in points, Cross-entropy, clean",mean,-0.82
+"A and B minus the published rules, accuracy in points, Cross-entropy, clean",95% interval,"[-1.68, -0.10]"
+"A and B minus the published rules, accuracy in points, Cross-entropy, clean",positive,9/28
+"A and B minus the published rules, accuracy in points, GCE, clean",mean,-0.86
+"A and B minus the published rules, accuracy in points, GCE, clean",95% interval,"[-1.47, -0.31]"
+"A and B minus the published rules, accuracy in points, GCE, clean",positive,9/28
+"A and B minus the published rules, accuracy in points, Cross-entropy minus GCE, clean",mean,0.04
+"A and B minus the published rules, accuracy in points, Cross-entropy minus GCE, clean",95% interval,"[-0.35, 0.35]"
+"A and B minus the published rules, accuracy in points, Cross-entropy minus GCE, clean",positive,18/28
+"A and B minus the published rules, accuracy in points, Cross-entropy, noisy",mean,0.81
+"A and B minus the published rules, accuracy in points, Cross-entropy, noisy",95% interval,"[-0.05, 1.86]"
+"A and B minus the published rules, accuracy in points, Cross-entropy, noisy",positive,16/28
+"A and B minus the published rules, accuracy in points, GCE, noisy",mean,-0.56
+"A and B minus the published rules, accuracy in points, GCE, noisy",95% interval,"[-1.24, 0.08]"
+"A and B minus the published rules, accuracy in points, GCE, noisy",positive,10/28
+"A and B minus the published rules, accuracy in points, Cross-entropy minus GCE, noisy",mean,1.37
+"A and B minus the published rules, accuracy in points, Cross-entropy minus GCE, noisy",95% interval,"[0.74, 2.12]"
+"A and B minus the published rules, accuracy in points, Cross-entropy minus GCE, noisy",positive,25/28
+"Loss of accuracy through noise in a network without decay, in points, Cross-entropy",mean,3.94
+"Loss of accuracy through noise in a network without decay, in points, Cross-entropy",95% interval,"[2.78, 5.28]"
+"Loss of accuracy through noise in a network without decay, in points, Cross-entropy",positive,28/28
+"Loss of accuracy through noise in a network without decay, in points, GCE",mean,1.51
+"Loss of accuracy through noise in a network without decay, in points, GCE",95% interval,"[0.91, 2.12]"
+"Loss of accuracy through noise in a network without decay, in points, GCE",positive,25/28
+"Interaction as a share of this loss, a ratio, Cross-entropy",mean,0.42
+"Interaction as a share of this loss, a ratio, Cross-entropy",95% interval,"[0.29, 0.52]"
+"Interaction as a share of this loss, a ratio, GCE",mean,0.20
+"Interaction as a share of this loss, a ratio, GCE",95% interval,"[0.08, 0.28]"
+"Total decay with GCE divided by that with cross-entropy, median of 252 pairs of runs, Rule A, clean",mean,1.10
+"Total decay with GCE divided by that with cross-entropy, median of 252 pairs of runs, Rule A, noisy",mean,1.24
+"Total decay with GCE divided by that with cross-entropy, median of 252 pairs of runs, Rule B, clean",mean,1.07
+"Total decay with GCE divided by that with cross-entropy, median of 252 pairs of runs, Rule B, noisy",mean,1.41

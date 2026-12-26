@@ -1,23 +1,17 @@
-# local and build artifacts
+# local and build files
 __pycache__/
 *.pyc
 *.pyo
-*.aux
-*.bbl
-*.blg
 *.log
-*.out
-*.fls
-*.fdb_latexmk
-*.synctex*
 .env
-*.key
-*token*
-
-# internal pipeline state must never be copied here
-MD/_state/
-data_cache/
-reproduced/
 .venv/
-**/inputs/phoneme*.npz
+
+# output of the commands in REPRODUCE.md
+reproduced/
+work/
+protocol_code/LOCK.json
+
+# data that are not redistributed
+data_cache/
 **/dataset_cache/
+**/inputs/phoneme*.npz

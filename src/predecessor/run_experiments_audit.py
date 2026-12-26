@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Audit reruns + close-prior baselines for SCI-f06 (resumable, parallel, one command).
+"""Audit reruns + close-prior baselines for this study (resumable, parallel, one command).
 
 Reuses the authoritative main-stage harness in ``common6.py`` so the fixed-decay grid
 and the norm-growth controller are reproduced from the same data loaders, model

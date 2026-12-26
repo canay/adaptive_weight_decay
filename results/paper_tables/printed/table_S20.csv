@@ -1,0 +1,109 @@
+row,column,value
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, GCE, searched constant, clean",mean,-0.28
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, GCE, searched constant, clean",95% interval,"[-0.68, 0.09]"
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, GCE, searched constant, clean",positive,11/28
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, GCE, searched constant, clean",raw p,0.174
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, GCE, searched constant, clean",Holm p,0.570
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, GCE, searched constant, clean",result,not shown
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, GCE, searched constant, noisy",mean,0.56
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, GCE, searched constant, noisy",95% interval,"[0.15, 0.98]"
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, GCE, searched constant, noisy",positive,20/28
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, GCE, searched constant, noisy",raw p,0.012
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, GCE, searched constant, noisy",Holm p,0.058
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, GCE, searched constant, noisy",result,not shown
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, GCE, constant 1, clean",mean,-1.04
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, GCE, constant 1, clean",95% interval,"[-1.86, -0.36]"
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, GCE, constant 1, clean",positive,9/28
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, GCE, constant 1, clean",raw p,0.005
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, GCE, constant 1, clean",Holm p,0.028
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, GCE, constant 1, clean",result,shown
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, GCE, constant 1, noisy",mean,-0.33
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, GCE, constant 1, noisy",95% interval,"[-0.97, 0.25]"
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, GCE, constant 1, noisy",positive,13/28
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, GCE, constant 1, noisy",raw p,0.312
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, GCE, constant 1, noisy",Holm p,0.623
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, GCE, constant 1, noisy",result,not shown
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, GCE, constant 3, clean",mean,-2.34
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, GCE, constant 3, clean",95% interval,"[-3.51, -1.31]"
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, GCE, constant 3, clean",positive,4/28
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, GCE, constant 3, clean",raw p,2.9e-5
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, GCE, constant 3, clean",Holm p,0.00023
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, GCE, constant 3, clean",result,shown
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, GCE, constant 3, noisy",mean,-1.50
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, GCE, constant 3, noisy",95% interval,"[-2.40, -0.65]"
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, GCE, constant 3, noisy",positive,9/28
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, GCE, constant 3, noisy",raw p,0.002
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, GCE, constant 3, noisy",Holm p,0.012
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, GCE, constant 3, noisy",result,shown
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, Early stopping without decay, clean",mean,-0.10
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, Early stopping without decay, clean",95% interval,"[-0.23, 0.03]"
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, Early stopping without decay, clean",positive,9/28
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, Early stopping without decay, clean",raw p,0.143
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, Early stopping without decay, clean",Holm p,0.570
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, Early stopping without decay, clean",result,not shown
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, Early stopping without decay, noisy",mean,-0.03
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, Early stopping without decay, noisy",95% interval,"[-0.35, 0.32]"
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, Early stopping without decay, noisy",positive,14/28
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, Early stopping without decay, noisy",raw p,0.851
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, Early stopping without decay, noisy",Holm p,0.851
+"Methods minus the jointly searched constant, accuracy in points, Holm over 8, Early stopping without decay, noisy",result,not shown
+"Rule B with the release condition minus rule B, Holm over 4, Accuracy, points, clean",mean,0.24
+"Rule B with the release condition minus rule B, Holm over 4, Accuracy, points, clean",95% interval,"[0.08, 0.42]"
+"Rule B with the release condition minus rule B, Holm over 4, Accuracy, points, clean",positive,15/28
+"Rule B with the release condition minus rule B, Holm over 4, Accuracy, points, clean",raw p,0.007
+"Rule B with the release condition minus rule B, Holm over 4, Accuracy, points, clean",Holm p,0.029
+"Rule B with the release condition minus rule B, Holm over 4, Accuracy, points, clean",result,shown
+"Rule B with the release condition minus rule B, Holm over 4, Accuracy, points, noisy",mean,0.12
+"Rule B with the release condition minus rule B, Holm over 4, Accuracy, points, noisy",95% interval,"[-0.09, 0.34]"
+"Rule B with the release condition minus rule B, Holm over 4, Accuracy, points, noisy",positive,8/28
+"Rule B with the release condition minus rule B, Holm over 4, Accuracy, points, noisy",raw p,0.281
+"Rule B with the release condition minus rule B, Holm over 4, Accuracy, points, noisy",Holm p,0.562
+"Rule B with the release condition minus rule B, Holm over 4, Accuracy, points, noisy",result,not shown
+"Rule B with the release condition minus rule B, Holm over 4, Calibration error, clean",mean,-0.0003
+"Rule B with the release condition minus rule B, Holm over 4, Calibration error, clean",95% interval,"[-0.0024, 0.0019]"
+"Rule B with the release condition minus rule B, Holm over 4, Calibration error, clean",positive,6/28
+"Rule B with the release condition minus rule B, Holm over 4, Calibration error, clean",raw p,0.770
+"Rule B with the release condition minus rule B, Holm over 4, Calibration error, clean",Holm p,0.770
+"Rule B with the release condition minus rule B, Holm over 4, Calibration error, clean",result,not shown
+"Rule B with the release condition minus rule B, Holm over 4, Calibration error, noisy",mean,-0.0030
+"Rule B with the release condition minus rule B, Holm over 4, Calibration error, noisy",95% interval,"[-0.0066, 0.0014]"
+"Rule B with the release condition minus rule B, Holm over 4, Calibration error, noisy",positive,1/28
+"Rule B with the release condition minus rule B, Holm over 4, Calibration error, noisy",raw p,0.168
+"Rule B with the release condition minus rule B, Holm over 4, Calibration error, noisy",Holm p,0.505
+"Rule B with the release condition minus rule B, Holm over 4, Calibration error, noisy",result,not shown
+"A and B minus CPR, all after joint search, accuracy in points, Holm over 6, A minus CPR, clean",mean,-0.10
+"A and B minus CPR, all after joint search, accuracy in points, Holm over 6, A minus CPR, clean",95% interval,"[-0.26, 0.05]"
+"A and B minus CPR, all after joint search, accuracy in points, Holm over 6, A minus CPR, clean",positive,11/28
+"A and B minus CPR, all after joint search, accuracy in points, Holm over 6, A minus CPR, clean",raw p,0.227
+"A and B minus CPR, all after joint search, accuracy in points, Holm over 6, A minus CPR, clean",Holm p,0.769
+"A and B minus CPR, all after joint search, accuracy in points, Holm over 6, A minus CPR, clean",result,not shown
+"A and B minus CPR, all after joint search, accuracy in points, Holm over 6, A minus CPR, noisy",mean,0.06
+"A and B minus CPR, all after joint search, accuracy in points, Holm over 6, A minus CPR, noisy",95% interval,"[-0.62, 0.71]"
+"A and B minus CPR, all after joint search, accuracy in points, Holm over 6, A minus CPR, noisy",positive,13/28
+"A and B minus CPR, all after joint search, accuracy in points, Holm over 6, A minus CPR, noisy",raw p,0.878
+"A and B minus CPR, all after joint search, accuracy in points, Holm over 6, A minus CPR, noisy",Holm p,1.000
+"A and B minus CPR, all after joint search, accuracy in points, Holm over 6, A minus CPR, noisy",result,not shown
+"A and B minus CPR, all after joint search, accuracy in points, Holm over 6, A minus CPR, noisy minus clean",mean,0.16
+"A and B minus CPR, all after joint search, accuracy in points, Holm over 6, A minus CPR, noisy minus clean",95% interval,"[-0.49, 0.81]"
+"A and B minus CPR, all after joint search, accuracy in points, Holm over 6, A minus CPR, noisy minus clean",positive,15/28
+"A and B minus CPR, all after joint search, accuracy in points, Holm over 6, A minus CPR, noisy minus clean",raw p,0.649
+"A and B minus CPR, all after joint search, accuracy in points, Holm over 6, A minus CPR, noisy minus clean",Holm p,1.000
+"A and B minus CPR, all after joint search, accuracy in points, Holm over 6, A minus CPR, noisy minus clean",result,not shown
+"A and B minus CPR, all after joint search, accuracy in points, Holm over 6, B minus CPR, clean",mean,-0.25
+"A and B minus CPR, all after joint search, accuracy in points, Holm over 6, B minus CPR, clean",95% interval,"[-0.65, 0.02]"
+"A and B minus CPR, all after joint search, accuracy in points, Holm over 6, B minus CPR, clean",positive,9/28
+"A and B minus CPR, all after joint search, accuracy in points, Holm over 6, B minus CPR, clean",raw p,0.154
+"A and B minus CPR, all after joint search, accuracy in points, Holm over 6, B minus CPR, clean",Holm p,0.769
+"A and B minus CPR, all after joint search, accuracy in points, Holm over 6, B minus CPR, clean",result,not shown
+"A and B minus CPR, all after joint search, accuracy in points, Holm over 6, B minus CPR, noisy",mean,0.38
+"A and B minus CPR, all after joint search, accuracy in points, Holm over 6, B minus CPR, noisy",95% interval,"[-0.07, 0.93]"
+"A and B minus CPR, all after joint search, accuracy in points, Holm over 6, B minus CPR, noisy",positive,12/28
+"A and B minus CPR, all after joint search, accuracy in points, Holm over 6, B minus CPR, noisy",raw p,0.172
+"A and B minus CPR, all after joint search, accuracy in points, Holm over 6, B minus CPR, noisy",Holm p,0.769
+"A and B minus CPR, all after joint search, accuracy in points, Holm over 6, B minus CPR, noisy",result,not shown
+"A and B minus CPR, all after joint search, accuracy in points, Holm over 6, B minus CPR, noisy minus clean",mean,0.63
+"A and B minus CPR, all after joint search, accuracy in points, Holm over 6, B minus CPR, noisy minus clean",95% interval,"[0.05, 1.32]"
+"A and B minus CPR, all after joint search, accuracy in points, Holm over 6, B minus CPR, noisy minus clean",positive,15/28
+"A and B minus CPR, all after joint search, accuracy in points, Holm over 6, B minus CPR, noisy minus clean",raw p,0.073
+"A and B minus CPR, all after joint search, accuracy in points, Holm over 6, B minus CPR, noisy minus clean",Holm p,0.440
+"A and B minus CPR, all after joint search, accuracy in points, Holm over 6, B minus CPR, noisy minus clean",result,not shown

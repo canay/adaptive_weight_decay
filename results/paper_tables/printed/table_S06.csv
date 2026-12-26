@@ -1,0 +1,196 @@
+row,column,value
+"Class-dependent noise at 20% (28 data sets), Preset settings",mean,1.13
+"Class-dependent noise at 20% (28 data sets), Preset settings",95% interval,"[0.45, 1.96]"
+"Class-dependent noise at 20% (28 data sets), Preset settings",positive,21/28
+"Class-dependent noise at 20% (28 data sets), Preset settings",raw p,0.002
+"Class-dependent noise at 20% (28 data sets), Preset settings",sign test p,0.013
+"Class-dependent noise at 20% (28 data sets), Preset settings",result,established
+"Class-dependent noise at 20% (28 data sets), Joint search",mean,0.31
+"Class-dependent noise at 20% (28 data sets), Joint search",95% interval,"[-0.10, 0.70]"
+"Class-dependent noise at 20% (28 data sets), Joint search",positive,18/28
+"Class-dependent noise at 20% (28 data sets), Joint search",raw p,0.152
+"Class-dependent noise at 20% (28 data sets), Joint search",sign test p,0.185
+"Class-dependent noise at 20% (28 data sets), Target level 1",mean,-0.35
+"Class-dependent noise at 20% (28 data sets), Target level 1",95% interval,"[-0.83, 0.02]"
+"Class-dependent noise at 20% (28 data sets), Target level 1",positive,12/28
+"Class-dependent noise at 20% (28 data sets), Target level 1",raw p,0.114
+"Class-dependent noise at 20% (28 data sets), Target level 1",sign test p,0.572
+"Class-dependent noise at 20% (28 data sets), Target level 1",Holm p,0.228
+"Class-dependent noise at 20% (28 data sets), Target level 3",mean,-0.45
+"Class-dependent noise at 20% (28 data sets), Target level 3",95% interval,"[-1.01, 0.12]"
+"Class-dependent noise at 20% (28 data sets), Target level 3",positive,11/28
+"Class-dependent noise at 20% (28 data sets), Target level 3",raw p,0.131
+"Class-dependent noise at 20% (28 data sets), Target level 3",sign test p,0.345
+"Class-dependent noise at 20% (28 data sets), Target level 3",Holm p,0.228
+"Class-dependent noise at 20% (28 data sets), Preset minus joint search",mean,0.83
+"Class-dependent noise at 20% (28 data sets), Preset minus joint search",95% interval,"[0.02, 1.71]"
+"Class-dependent noise at 20% (28 data sets), Preset minus joint search",positive,17/28
+"Class-dependent noise at 20% (28 data sets), Preset minus joint search",raw p,0.073
+"Class-dependent noise at 20% (28 data sets), Preset minus joint search",sign test p,0.345
+"Class-dependent noise at 20% (28 data sets), Preset minus joint search",Holm p,0.073
+"Class-dependent noise at 20% (28 data sets), Preset minus joint search",result,not shown
+"Class-dependent noise at 20% (28 data sets), Preset minus target level 1",mean,1.48
+"Class-dependent noise at 20% (28 data sets), Preset minus target level 1",95% interval,"[0.79, 2.27]"
+"Class-dependent noise at 20% (28 data sets), Preset minus target level 1",positive,20/28
+"Class-dependent noise at 20% (28 data sets), Preset minus target level 1",raw p,0.00015
+"Class-dependent noise at 20% (28 data sets), Preset minus target level 1",sign test p,0.036
+"Class-dependent noise at 20% (28 data sets), Preset minus target level 3",mean,1.59
+"Class-dependent noise at 20% (28 data sets), Preset minus target level 3",95% interval,"[0.93, 2.26]"
+"Class-dependent noise at 20% (28 data sets), Preset minus target level 3",positive,24/28
+"Class-dependent noise at 20% (28 data sets), Preset minus target level 3",raw p,7.0e-5
+"Class-dependent noise at 20% (28 data sets), Preset minus target level 3",sign test p,0.00018
+"Class-dependent noise at 20% (28 data sets), both target levels together",raw p,0.00015
+"Class-dependent noise at 20% (28 data sets), both target levels together",Holm p,0.00029
+"Class-dependent noise at 20% (28 data sets), both target levels together",result,smaller
+"Class-dependent noise at 20% (28 data sets), the same, Holm over the three kinds of noise",raw p,0.00015
+"Class-dependent noise at 20% (28 data sets), the same, Holm over the three kinds of noise",Holm p,0.00044
+"Class-dependent noise at 20% (28 data sets), the same, Holm over the three kinds of noise",result,smaller
+"Class-dependent noise at 20% (28 data sets), Half of preset minus target level 1",mean,0.91
+"Class-dependent noise at 20% (28 data sets), Half of preset minus target level 1",95% interval,"[0.48, 1.43]"
+"Class-dependent noise at 20% (28 data sets), Half of preset minus target level 1",positive,19/28
+"Class-dependent noise at 20% (28 data sets), Half of preset plus target level 1",mean,0.22
+"Class-dependent noise at 20% (28 data sets), Half of preset plus target level 1",95% interval,"[-0.44, 0.87]"
+"Class-dependent noise at 20% (28 data sets), Half of preset plus target level 1",positive,14/28
+"Class-dependent noise at 20% (28 data sets), Half of preset minus target level 3",mean,1.02
+"Class-dependent noise at 20% (28 data sets), Half of preset minus target level 3",95% interval,"[0.53, 1.49]"
+"Class-dependent noise at 20% (28 data sets), Half of preset minus target level 3",positive,23/28
+"Class-dependent noise at 20% (28 data sets), Half of preset plus target level 3",mean,0.11
+"Class-dependent noise at 20% (28 data sets), Half of preset plus target level 3",95% interval,"[-0.68, 0.97]"
+"Class-dependent noise at 20% (28 data sets), Half of preset plus target level 3",positive,14/28
+"Class-dependent noise at 20% (28 data sets), less than half left at both levels",result,not tested
+"Class-dependent noise at 20% (28 data sets), Target level 1 minus level 3",mean,0.11
+"Class-dependent noise at 20% (28 data sets), Target level 1 minus level 3",95% interval,"[-0.46, 0.65]"
+"Class-dependent noise at 20% (28 data sets), Target level 1 minus level 3",positive,16/28
+"Class-dependent noise at 20% (28 data sets), Target level 1 minus level 3",result,not tested
+"Symmetric noise at 10% (28 data sets), Preset settings",mean,0.64
+"Symmetric noise at 10% (28 data sets), Preset settings",95% interval,"[0.21, 1.13]"
+"Symmetric noise at 10% (28 data sets), Preset settings",positive,20/28
+"Symmetric noise at 10% (28 data sets), Preset settings",raw p,0.008
+"Symmetric noise at 10% (28 data sets), Preset settings",sign test p,0.036
+"Symmetric noise at 10% (28 data sets), Preset settings",result,established
+"Symmetric noise at 10% (28 data sets), Joint search",mean,0.16
+"Symmetric noise at 10% (28 data sets), Joint search",95% interval,"[-0.03, 0.41]"
+"Symmetric noise at 10% (28 data sets), Joint search",positive,12/28
+"Symmetric noise at 10% (28 data sets), Joint search",raw p,0.172
+"Symmetric noise at 10% (28 data sets), Joint search",sign test p,0.701
+"Symmetric noise at 10% (28 data sets), Target level 1",mean,0.04
+"Symmetric noise at 10% (28 data sets), Target level 1",95% interval,"[-0.06, 0.13]"
+"Symmetric noise at 10% (28 data sets), Target level 1",positive,15/28
+"Symmetric noise at 10% (28 data sets), Target level 1",raw p,0.474
+"Symmetric noise at 10% (28 data sets), Target level 1",sign test p,0.851
+"Symmetric noise at 10% (28 data sets), Target level 1",Holm p,0.948
+"Symmetric noise at 10% (28 data sets), Target level 3",mean,0.02
+"Symmetric noise at 10% (28 data sets), Target level 3",95% interval,"[-0.16, 0.19]"
+"Symmetric noise at 10% (28 data sets), Target level 3",positive,16/28
+"Symmetric noise at 10% (28 data sets), Target level 3",raw p,0.859
+"Symmetric noise at 10% (28 data sets), Target level 3",sign test p,0.572
+"Symmetric noise at 10% (28 data sets), Target level 3",Holm p,0.948
+"Symmetric noise at 10% (28 data sets), Preset minus joint search",mean,0.47
+"Symmetric noise at 10% (28 data sets), Preset minus joint search",95% interval,"[0.01, 0.97]"
+"Symmetric noise at 10% (28 data sets), Preset minus joint search",positive,17/28
+"Symmetric noise at 10% (28 data sets), Preset minus joint search",raw p,0.068
+"Symmetric noise at 10% (28 data sets), Preset minus joint search",sign test p,0.345
+"Symmetric noise at 10% (28 data sets), Preset minus joint search",Holm p,0.068
+"Symmetric noise at 10% (28 data sets), Preset minus joint search",result,not shown
+"Symmetric noise at 10% (28 data sets), Preset minus target level 1",mean,0.60
+"Symmetric noise at 10% (28 data sets), Preset minus target level 1",95% interval,"[0.18, 1.08]"
+"Symmetric noise at 10% (28 data sets), Preset minus target level 1",positive,21/28
+"Symmetric noise at 10% (28 data sets), Preset minus target level 1",raw p,0.009
+"Symmetric noise at 10% (28 data sets), Preset minus target level 1",sign test p,0.013
+"Symmetric noise at 10% (28 data sets), Preset minus target level 3",mean,0.62
+"Symmetric noise at 10% (28 data sets), Preset minus target level 3",95% interval,"[0.25, 1.04]"
+"Symmetric noise at 10% (28 data sets), Preset minus target level 3",positive,22/28
+"Symmetric noise at 10% (28 data sets), Preset minus target level 3",raw p,0.002
+"Symmetric noise at 10% (28 data sets), Preset minus target level 3",sign test p,0.004
+"Symmetric noise at 10% (28 data sets), both target levels together",raw p,0.009
+"Symmetric noise at 10% (28 data sets), both target levels together",Holm p,0.019
+"Symmetric noise at 10% (28 data sets), both target levels together",result,smaller
+"Symmetric noise at 10% (28 data sets), the same, Holm over the three kinds of noise",raw p,0.009
+"Symmetric noise at 10% (28 data sets), the same, Holm over the three kinds of noise",Holm p,0.009
+"Symmetric noise at 10% (28 data sets), the same, Holm over the three kinds of noise",result,smaller
+"Symmetric noise at 10% (28 data sets), Half of preset minus target level 1",mean,0.28
+"Symmetric noise at 10% (28 data sets), Half of preset minus target level 1",95% interval,"[0.07, 0.53]"
+"Symmetric noise at 10% (28 data sets), Half of preset minus target level 1",positive,20/28
+"Symmetric noise at 10% (28 data sets), Half of preset plus target level 1",mean,0.35
+"Symmetric noise at 10% (28 data sets), Half of preset plus target level 1",95% interval,"[0.10, 0.64]"
+"Symmetric noise at 10% (28 data sets), Half of preset plus target level 1",positive,18/28
+"Symmetric noise at 10% (28 data sets), Half of preset minus target level 3",mean,0.30
+"Symmetric noise at 10% (28 data sets), Half of preset minus target level 3",95% interval,"[0.11, 0.52]"
+"Symmetric noise at 10% (28 data sets), Half of preset minus target level 3",positive,21/28
+"Symmetric noise at 10% (28 data sets), Half of preset plus target level 3",mean,0.33
+"Symmetric noise at 10% (28 data sets), Half of preset plus target level 3",95% interval,"[0.00, 0.71]"
+"Symmetric noise at 10% (28 data sets), Half of preset plus target level 3",positive,16/28
+"Symmetric noise at 10% (28 data sets), less than half left at both levels",result,not tested
+"Symmetric noise at 10% (28 data sets), Target level 1 minus level 3",mean,0.02
+"Symmetric noise at 10% (28 data sets), Target level 1 minus level 3",95% interval,"[-0.13, 0.18]"
+"Symmetric noise at 10% (28 data sets), Target level 1 minus level 3",positive,12/28
+"Symmetric noise at 10% (28 data sets), Target level 1 minus level 3",result,not tested
+"Symmetric noise at 40% (28 data sets), Preset settings",mean,2.54
+"Symmetric noise at 40% (28 data sets), Preset settings",95% interval,"[1.11, 4.32]"
+"Symmetric noise at 40% (28 data sets), Preset settings",positive,22/28
+"Symmetric noise at 40% (28 data sets), Preset settings",raw p,0.00023
+"Symmetric noise at 40% (28 data sets), Preset settings",sign test p,0.004
+"Symmetric noise at 40% (28 data sets), Preset settings",result,established
+"Symmetric noise at 40% (28 data sets), Joint search",mean,0.00
+"Symmetric noise at 40% (28 data sets), Joint search",95% interval,"[-0.86, 0.71]"
+"Symmetric noise at 40% (28 data sets), Joint search",positive,16/28
+"Symmetric noise at 40% (28 data sets), Joint search",raw p,0.995
+"Symmetric noise at 40% (28 data sets), Joint search",sign test p,0.572
+"Symmetric noise at 40% (28 data sets), Target level 1",mean,-0.17
+"Symmetric noise at 40% (28 data sets), Target level 1",95% interval,"[-0.80, 0.39]"
+"Symmetric noise at 40% (28 data sets), Target level 1",positive,15/28
+"Symmetric noise at 40% (28 data sets), Target level 1",raw p,0.600
+"Symmetric noise at 40% (28 data sets), Target level 1",sign test p,0.851
+"Symmetric noise at 40% (28 data sets), Target level 1",Holm p,0.600
+"Symmetric noise at 40% (28 data sets), Target level 3",mean,-3.19
+"Symmetric noise at 40% (28 data sets), Target level 3",95% interval,"[-5.37, -1.15]"
+"Symmetric noise at 40% (28 data sets), Target level 3",positive,9/28
+"Symmetric noise at 40% (28 data sets), Target level 3",raw p,0.006
+"Symmetric noise at 40% (28 data sets), Target level 3",sign test p,0.087
+"Symmetric noise at 40% (28 data sets), Target level 3",Holm p,0.013
+"Symmetric noise at 40% (28 data sets), Target level 3",result,negative
+"Symmetric noise at 40% (28 data sets), Preset minus joint search",mean,2.54
+"Symmetric noise at 40% (28 data sets), Preset minus joint search",95% interval,"[1.12, 4.23]"
+"Symmetric noise at 40% (28 data sets), Preset minus joint search",positive,20/28
+"Symmetric noise at 40% (28 data sets), Preset minus joint search",raw p,0.00052
+"Symmetric noise at 40% (28 data sets), Preset minus joint search",sign test p,0.036
+"Symmetric noise at 40% (28 data sets), Preset minus joint search",Holm p,0.00052
+"Symmetric noise at 40% (28 data sets), Preset minus joint search",result,smaller
+"Symmetric noise at 40% (28 data sets), Preset minus target level 1",mean,2.71
+"Symmetric noise at 40% (28 data sets), Preset minus target level 1",95% interval,"[1.37, 4.28]"
+"Symmetric noise at 40% (28 data sets), Preset minus target level 1",positive,21/28
+"Symmetric noise at 40% (28 data sets), Preset minus target level 1",raw p,0.00017
+"Symmetric noise at 40% (28 data sets), Preset minus target level 1",sign test p,0.013
+"Symmetric noise at 40% (28 data sets), Preset minus target level 3",mean,5.73
+"Symmetric noise at 40% (28 data sets), Preset minus target level 3",95% interval,"[3.64, 7.90]"
+"Symmetric noise at 40% (28 data sets), Preset minus target level 3",positive,25/28
+"Symmetric noise at 40% (28 data sets), Preset minus target level 3",raw p,7.0e-6
+"Symmetric noise at 40% (28 data sets), Preset minus target level 3",sign test p,2.7e-5
+"Symmetric noise at 40% (28 data sets), both target levels together",raw p,0.00017
+"Symmetric noise at 40% (28 data sets), both target levels together",Holm p,0.00034
+"Symmetric noise at 40% (28 data sets), both target levels together",result,smaller
+"Symmetric noise at 40% (28 data sets), the same, Holm over the three kinds of noise",raw p,0.00017
+"Symmetric noise at 40% (28 data sets), the same, Holm over the three kinds of noise",Holm p,0.00044
+"Symmetric noise at 40% (28 data sets), the same, Holm over the three kinds of noise",result,smaller
+"Symmetric noise at 40% (28 data sets), Half of preset minus target level 1",mean,1.44
+"Symmetric noise at 40% (28 data sets), Half of preset minus target level 1",95% interval,"[0.71, 2.24]"
+"Symmetric noise at 40% (28 data sets), Half of preset minus target level 1",positive,18/28
+"Symmetric noise at 40% (28 data sets), Half of preset plus target level 1",mean,1.10
+"Symmetric noise at 40% (28 data sets), Half of preset plus target level 1",95% interval,"[-0.02, 2.35]"
+"Symmetric noise at 40% (28 data sets), Half of preset plus target level 1",positive,19/28
+"Symmetric noise at 40% (28 data sets), Half of preset minus target level 3",mean,4.46
+"Symmetric noise at 40% (28 data sets), Half of preset minus target level 3",95% interval,"[2.56, 6.50]"
+"Symmetric noise at 40% (28 data sets), Half of preset minus target level 3",positive,25/28
+"Symmetric noise at 40% (28 data sets), Half of preset plus target level 3",mean,-1.92
+"Symmetric noise at 40% (28 data sets), Half of preset plus target level 3",95% interval,"[-4.44, 0.61]"
+"Symmetric noise at 40% (28 data sets), Half of preset plus target level 3",positive,14/28
+"Symmetric noise at 40% (28 data sets), less than half left at both levels",raw p,1.000
+"Symmetric noise at 40% (28 data sets), less than half left at both levels",Holm p,1.000
+"Symmetric noise at 40% (28 data sets), less than half left at both levels",result,not shown
+"Symmetric noise at 40% (28 data sets), Target level 1 minus level 3",mean,3.02
+"Symmetric noise at 40% (28 data sets), Target level 1 minus level 3",95% interval,"[0.98, 5.19]"
+"Symmetric noise at 40% (28 data sets), Target level 1 minus level 3",positive,19/28
+"Symmetric noise at 40% (28 data sets), Target level 1 minus level 3",raw p,0.009
+"Symmetric noise at 40% (28 data sets), Target level 1 minus level 3",sign test p,0.087
+"Symmetric noise at 40% (28 data sets), Target level 1 minus level 3",Holm p,0.017
+"Symmetric noise at 40% (28 data sets), Target level 1 minus level 3",result,differ

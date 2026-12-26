@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Rebuild all statistics for SCI-f06 from the clean audit rerun.
+"""Rebuild all statistics for this study from the clean audit rerun.
 
 Reads results/audit_rerun_<stamp>/raw_runs.csv and recomputes every quantity the
 manuscript reports, plus the audit-required additions:

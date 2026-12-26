@@ -1,0 +1,8 @@
+rule,signal or mechanism,strength multiplies,preset strength,strength in the source,"delivered decay, clean","delivered decay, 20% noise"
+Constant,none,the coefficient,1,n/a,1.00,1.00
+Rule A,weight-norm growth in a training window,the coefficient it computes,1,this study,0.61,0.48
+Rule B,loss progress in a training window,the coefficient it computes,1,this study,1.57,0.89
+AdaDecay,gradient size relative to the tensor,"factor per weight, slope 4",1,0.0005,0.78,0.79
+AWD,gradient norm over weight norm,this ratio,0.022,0.022,0.00090,0.00085
+SWD,mean second moment of Adam,its inverse square root,0.0005,0.0005,0.08,0.11
+CWD,same sign of weight and Adam momentum,the decay of these weights,1,none,0.45,0.46

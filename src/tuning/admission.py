@@ -2,7 +2,7 @@
 from core import *
 
 EVIDENCE_NAMES = ['PROSPECTIVE_FIELD_PREFLIGHT.json','DURABILITY_PLAN_PREFLIGHT.json',
-                  'INPUT_QA.json','TEST_REPORT.json','SMOKE_GATE.json','REVIEW_RECEIPT.json']
+                  'INPUT_QA.json','TEST_REPORT.json','SMOKE_GATE.json','CHECK_RECEIPT.json']
 
 def require(condition,message):
     if not condition:raise RuntimeError(message)
@@ -27,14 +27,14 @@ def evidence(root,cfg,frozen,environment):
     require(0<smoke['conservative_eta_seconds']<cfg['watchdog_seconds'],'ETA_NOT_ADMITTED')
     for rel,h in smoke['evidence_files'].items():
         require(sha(root/rel)==h,'SMOKE_EVIDENCE_DRIFT '+rel)
-    review=records['REVIEW_RECEIPT.json']
-    require(review['freeze_sha256']==frozen and review['candidate_sha256']==ch,'REVIEW_SOURCE_DRIFT')
-    require(review['unresolved_blocking_findings']==0 and review['permission_denials']==[], 'REVIEW_UNRESOLVED')
-    require(review['fresh_session'] is True and review['no_session_persistence'] is True,'REVIEW_SESSION_CONTRACT')
-    require(review['guard_verify_output_pass'] is True,'REVIEW_GUARD_NOT_PASS')
-    for rel,h in review['evidence_files'].items():
-        require(sha(root/rel)==h,'REVIEW_ARTIFACT_DRIFT '+rel)
-    require(len(review['evidence_files'])>=3,'REVIEW_ARTIFACTS_INCOMPLETE')
+    receipt=records['CHECK_RECEIPT.json']
+    require(receipt['freeze_sha256']==frozen and receipt['candidate_sha256']==ch,'CHECK_SOURCE_DRIFT')
+    require(receipt['unresolved_blocking_findings']==0 and receipt['refused_steps']==[], 'CHECK_UNRESOLVED')
+    require(receipt['separate_run'] is True and receipt['no_stored_state'] is True,'CHECK_RUN_CONTRACT')
+    require(receipt['output_check_pass'] is True,'CHECK_GUARD_NOT_PASS')
+    for rel,h in receipt['evidence_files'].items():
+        require(sha(root/rel)==h,'CHECK_ARTIFACT_DRIFT '+rel)
+    require(len(receipt['evidence_files'])>=3,'CHECK_ARTIFACTS_INCOMPLETE')
     return {name:sha(root/name) for name in EVIDENCE_NAMES},ch
 
 def verify_admission(root,cfg,frozen,environment):

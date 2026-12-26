@@ -1,117 +1,664 @@
 {
-  "scope": "analysis-first public research snapshot",
-  "manuscript_included": false,
-  "private_editorial_records_included": false,
-  "raw_phoneme_redistributed": false,
-  "raw_fashion_mnist_redistributed": false,
-  "result_metrics_modified": false,
-  "analysis_source_repairs": [
-    {
-      "file": "src/predecessor/analyze_q1.py",
-      "reason": "Restrict paired comparisons to the frozen 18-tabular-variant scope; exclude mixed-archive CNN rows",
-      "original_sha256": "b37c7c755336886a7ef58067bdca54ca4c56b029bc8f485856951d7a1839034d",
-      "public_sha256": "bf64da5661bde7585ba5d2b6cf611dd03e0ced3d1e3e5cdc231fb710494b88d7"
-    }
-  ],
-  "metadata_redactions": [
-    {
-      "file": "results/tuning/SELECTION.json",
-      "removed_field": "environment.host",
-      "original_sha256": "28d8b7dac1bc58987604be2223c1205c7b0dac270b1ae0d1a1898c69dc11da7f",
-      "public_sha256": "c9def6641c5fdc6e58283352879ed71168ac4c216119f8c99c7194701dd59732"
-    },
-    {
-      "file": "config/factorial.json",
-      "date": "2026-10-30",
-      "change": "tool-named run identifier replaced with a neutral identifier",
-      "original_sha256": "86db281b2092ee5698ca0486568c213e930401918d959ebd54cbdbdf9096aa2d",
-      "public_sha256": "d843b5412698ddb6b21c471a3d77fbf20d2791b3e776068ee7f7f34bf85e8f3f"
-    },
-    {
-      "file": "config/tuning.json",
-      "date": "2026-10-30",
-      "change": "tool-named run identifier replaced with a neutral identifier",
-      "original_sha256": "b9e71fc1108b9cb6d448b323a38c17f799d6689a249f561ff53efa07cbf45f90",
-      "public_sha256": "2e8ea366b7c45abe10147ee9f7f37bfbabca8a4ef6507725c730df7e4781ae1b"
-    },
-    {
-      "file": "results/tuning/decision.json",
-      "date": "2026-10-30",
-      "change": "tool-named run identifier replaced with a neutral identifier",
-      "original_sha256": "079b59374f0b59acba7e439d759919d628c2d5a042e2a6940a76e2099c4271e9",
-      "public_sha256": "2c549b5c74ca91f24dcbef86d0530cc91e1cadf665f131a2b3d6c5b6c9d71afe"
-    },
-    {
-      "file": "src/cnn/run_fashion.py",
-      "date": "2026-10-30",
-      "change": "tool-named predecessor run folder replaced with a neutral identifier",
-      "original_sha256": "4cca84d13ccd65bd3f19007d526bf4245e579e9ef24ab536a36d831f8481b721",
-      "public_sha256": "2d13b9c683701575d381b6f3566ae6b027d6b356e88e3f8b00860ab9c4d40e8d"
-    },
-    {
-      "file": "src/locked/run_confirmatory.py",
-      "date": "2026-10-30",
-      "change": "tool-named predecessor run folder replaced with a neutral identifier",
-      "original_sha256": "5ef2a4466d52edf5d5aac7f402f40950b289cd34b03037cc3cdd5e275f309854",
-      "public_sha256": "a54aefe171f4c81d4e83233d4a47c55a68bcdd03ac021f8642421ab0416c77e8"
-    },
-    {
-      "file": "src/factorial/prepare.py",
-      "date": "2026-10-30",
-      "change": "tool-named predecessor run folder replaced with a neutral identifier",
-      "original_sha256": "da709b025bce0d27ac46007d94b1fd1e1500f31ec80aed101e9ac02e9246b765",
-      "public_sha256": "3b96513beea57020cb064333b7109d2d2cfe416db9dbd823149f1d80bdc4392b"
-    },
-    {
-      "file": "data/INPUT_LINEAGE.json",
-      "date": "2026-10-30",
-      "change": "tool and model fields removed",
-      "original_sha256": "5d1977ac047715dc141365b7fa00a91672f142995dd26a21cd92356c2a12ae0d",
-      "public_sha256": "e0a8f6f29974566bcf0d4ae0623c0af565e838d491ef6504d87677bfe280a4f8"
-    },
-    {
-      "file": "MD/02_design/ANALYSIS_AMENDMENT_20260826.md",
-      "date": "2026-10-30",
-      "change": "tool and model provenance lines removed",
-      "original_sha256": "d81e9759e3b6a7dfcba272f3c03f6ee22e3778fb52a1c526d7f747d160ffa9ff",
-      "public_sha256": "07b6d1b66599b70b0fc3711f86fae947c962ecf90c612abe5206f0b4049c1980"
-    },
-    {
-      "file": "src/cnn/analyze_architecture.py",
-      "date": "2026-10-30",
-      "change": "tool and model lines removed from the generated report header",
-      "original_sha256": "313703827b555faed7e260c28f9cce1e36f63e3cccaac8f8c8e38d3c43920522",
-      "public_sha256": "42b05e65a516cdb88a5edf831603f568747f362761e58cd41e8b8a9cdf998dd8"
-    },
-    {
-      "file": "src/locked/analyze_confirmatory.py",
-      "date": "2026-10-30",
-      "change": "tool and model lines removed from the generated report header",
-      "original_sha256": "f3d69e115f741663a5988481ad088a4ce568145d76497f66da862df28568b18e",
-      "public_sha256": "7198df13194c7d38ecb55b42b9f3fac213f3ab2de18f219933d23cb825693fa0"
-    },
-    {
-      "file": "src/tuning/core.py",
-      "date": "2026-10-30",
-      "change": "tool and model names removed from the docstring",
-      "original_sha256": "23e7fc0ae4068419d2f42538a260c2939dcdf9bcbfd6db6a9a0d4711fb1a6224",
-      "public_sha256": "f386507bfa884059f8367c516a14aa0aeaf5c655cbd46ab472080342d9e6de17"
-    },
-    {
-      "file": "src/tuning/data.py",
-      "date": "2026-10-30",
-      "change": "tool and model names removed from the docstring",
-      "original_sha256": "78a91b449903e68edd934d38bb0a4964139e391fa9fed3626c929ef9be2197b0",
-      "public_sha256": "011c1765c88bb6525c2b30f967ac3c88c10dce67aaa096a26556f97468d384c5"
-    },
-    {
-      "file": "src/tuning/engine.py",
-      "date": "2026-10-30",
-      "change": "tool and model names removed from the docstring",
-      "original_sha256": "db93eaf9bab99cd6696a3393a7ae5c6e78034c93e096852b77d3f8854763fe81",
-      "public_sha256": "a485f8d3ca9780bd489a1e830f34628aa81051f1b8de55925fcca48063f2da5a"
-    }
-  ],
-  "historical_hash_notice": "Hashes inside original result records describe historical artifacts. SHA256SUMS.txt describes this public export. The selection metadata export has a different hash after hostname removal. The files edited on 2026-10-30 to remove tool names have different hashes as well; results/locked/analysis_summary.json still records the pre-edit hashes of the analysis amendment and the locked analyzer, and those bytes remain in the repository history.",
-  "budget_bytes": 52428800
+ "scope": "code, configuration, tables of runs, and results of the study",
+ "manuscript_included": false,
+ "private_records_included": false,
+ "raw_data_of_the_main_experiment_redistributed": false,
+ "raw_phoneme_redistributed": false,
+ "raw_fashion_mnist_redistributed": false,
+ "raw_cifar_images_redistributed": false,
+ "cifar_10n_labels_redistributed": false,
+ "result_values_modified": false,
+ "note": "original_sha256 is the checksum of the file that was used or locked, public_sha256 that of the file here. The changes concern names, labels, paths, and comments. The one change of an analysis is that of src/predecessor/analyze_q1.py. Checksums inside result files name the original files.",
+ "documented_changes": [
+  {
+   "file": "MD/02_design/ANALYSIS_AMENDMENT_20260826.md",
+   "change": "lines taken out of the header; punctuation and one internal identifier",
+   "original_sha256": "d81e9759e3b6a7dfcba272f3c03f6ee22e3778fb52a1c526d7f747d160ffa9ff",
+   "public_sha256": "fd1b83eae881903c2dba67f5049f9cf31bd091705e32233a58f79bcfe61e1fca"
+  },
+  {
+   "file": "code/common6.py",
+   "change": "names of two sibling folders outside the repository, which are read only if data/ is missing",
+   "original_sha256": "ccf020997e598007caf7ff182e236f842878d385ec6c60e04432ca2a31b6241d",
+   "public_sha256": "c6932beac294c751b03bac4c8eeb2f602688736f5382ca9f63a90f3bcbe2b49b"
+  },
+  {
+   "file": "config/factorial.json",
+   "change": "run identifier replaced with a neutral one; one identifier taken out",
+   "original_sha256": "86db281b2092ee5698ca0486568c213e930401918d959ebd54cbdbdf9096aa2d",
+   "public_sha256": "469412e6270452b2910e22eb3490100b96260f70983d66c1ea2bd864089e681a"
+  },
+  {
+   "file": "config/rate_strength_grid.json",
+   "change": "run identifier; one identifier taken out",
+   "original_sha256": "fac703e94e4f3dec14999657edf41ab88c336c4ebdcf700748840edc4716e427",
+   "public_sha256": "2811644f3d6e83569a4177fafa821ed4f8d0e80944a604e03664d2a2ca51b89d"
+  },
+  {
+   "file": "config/tuning.json",
+   "change": "run identifier replaced with a neutral one; wording of a note; one identifier taken out",
+   "original_sha256": "b9e71fc1108b9cb6d448b323a38c17f799d6689a249f561ff53efa07cbf45f90",
+   "public_sha256": "f518c1c81707008cd140ac5ae93e4e2cd2c5737bf606b3c4e5d955aec420b9bf"
+  },
+  {
+   "file": "data/INPUT_LINEAGE.json",
+   "change": "fields taken out of the header; one identifier taken out",
+   "original_sha256": "5d1977ac047715dc141365b7fa00a91672f142995dd26a21cd92356c2a12ae0d",
+   "public_sha256": "bcf9ebf09be361b1fb2c4dc051c913bc4d90305adeb633f1e9252ffe863de381"
+  },
+  {
+   "file": "prepare_phoneme.py",
+   "change": "help text",
+   "original_sha256": "fcdcf09fa848759b4d8371bfa83baba0e7d8f763da7d8c5a4fb61d61711a28f2",
+   "public_sha256": "cc1dfe34751117e8a187d529329a6866303273c958a038d6f4dbf9e7e00f733c"
+  },
+  {
+   "file": "results/human_labels/clean_and_first_label/results.json",
+   "change": "310 fields with names of jobs or nodes of the cluster; no result",
+   "original_sha256": "4e31f6afec7bf242f56c5437ba5d49b72c9eaa26948b8aee3c9ca4035492d56e",
+   "public_sha256": "7724602cfaa45ff12add866aa1b727259e274a60616f05a3df9bbe620a95546d"
+  },
+  {
+   "file": "results/human_labels/clean_and_first_label/results.md",
+   "change": "the list of the jobs in one line; no result",
+   "original_sha256": "9da2ad54c8bd187646b20ed49cedd69fd156d524a35694234141e9a000c327ae",
+   "public_sha256": "d474e7d54274f87638610dfa3b42f21f1fd795076a8ee25f595ae8b57184bc43"
+  },
+  {
+   "file": "results/human_labels/clean_and_first_label/scores.json",
+   "change": "157 fields with names of jobs or nodes of the cluster; no result",
+   "original_sha256": "32a74a5076c5c6b1f20a989dc9e60f72421a9043afbab460f1648320511608e6",
+   "public_sha256": "c1a9af8703e529648c59935b4dabef7f1132a85d6194809a233822b7de63254a"
+  },
+  {
+   "file": "results/human_labels/clean_and_first_label/start_record.json",
+   "change": "2 fields with names of jobs or nodes of the cluster; no result",
+   "original_sha256": "63310151e16abdf04dd9600d8101f301936aa2e72b7c06e3ccf2cf5f41df04fd",
+   "public_sha256": "5212f8eef39db03b042b020f2a28c47798ec152b2925685353588d840a5f9808"
+  },
+  {
+   "file": "results/human_labels/worst_label/results.json",
+   "change": "83 fields with names of jobs or nodes of the cluster; no result",
+   "original_sha256": "41227b6a767f674d8421ffe6d98444fc0bfe959bad6f7bd9bd4aa78d026f1940",
+   "public_sha256": "ea00834aa56eb583ead763a9efa5aa2c03e433920016871f7b1e358ca6e2b75f"
+  },
+  {
+   "file": "results/human_labels/worst_label/results.md",
+   "change": "the list of the jobs in one line; no result",
+   "original_sha256": "be3918c6aee5417cf93e5f3650005c2ab8b51c8605eb585081385c198ab25845",
+   "public_sha256": "5b07cf80f67f1496cbc3958463ae71c798b696ff48d186d51bc0611feb191338"
+  },
+  {
+   "file": "results/human_labels/worst_label/scores.json",
+   "change": "85 fields with names of jobs or nodes of the cluster; no result",
+   "original_sha256": "76c532bd1cb9e7e58d6595c229ced502fdc521f20b85829947cd32049831a67b",
+   "public_sha256": "f3c2afeb2557b57e8d567d77abfd2f41cd4eb7125dc92d15b9adcca0632010b8"
+  },
+  {
+   "file": "results/human_labels/worst_label/start_record.json",
+   "change": "2 fields with names of jobs or nodes of the cluster; no result",
+   "original_sha256": "b16b1918334f26a3ae945640a1affed20d045ec11d4140ee9dcd183b1a5b31c8",
+   "public_sha256": "55fb50ea7099bab780487f2d0809f5d2b69464208c73a2d610e1bf1506f8516f"
+  },
+  {
+   "file": "results/rate_strength_grid/decision.json",
+   "change": "run identifier",
+   "original_sha256": "cadb8eb20911b5aa28d7ecd5bdf3ce094333327cce5659dbb9bbe3a4f51d5216",
+   "public_sha256": "91ece0178452a21440ef1977206d1e4441f8ee5b8ebfe67fc8ca47a2867991d6"
+  },
+  {
+   "file": "results/repeats/start_record.json",
+   "change": "names of folders of the first executions",
+   "original_sha256": "3f8c9a03b3d39a5423ab3a21942d7018dde9a5f850ef25ab7bc1f9e2e2209a78",
+   "public_sha256": "0373fd8eee1ba4cfa0e17a6296a6a09f9e6f4ff867bb01299fda13c03146262b"
+  },
+  {
+   "file": "results/tuning/SELECTION.json",
+   "change": "field environment.host removed",
+   "original_sha256": "28d8b7dac1bc58987604be2223c1205c7b0dac270b1ae0d1a1898c69dc11da7f",
+   "public_sha256": "c9def6641c5fdc6e58283352879ed71168ac4c216119f8c99c7194701dd59732"
+  },
+  {
+   "file": "results/tuning/decision.json",
+   "change": "run identifier replaced with a neutral one",
+   "original_sha256": "079b59374f0b59acba7e439d759919d628c2d5a042e2a6940a76e2099c4271e9",
+   "public_sha256": "2c549b5c74ca91f24dcbef86d0530cc91e1cadf665f131a2b3d6c5b6c9d71afe"
+  },
+  {
+   "file": "second_analysis/code/analyze2.py",
+   "change": "heads of the files, internal names, and identifiers in comments and messages",
+   "original_sha256": "d192c21d0975420e5fe74709041df1fdbc1d2c1e2b2e1f05eec382da1622bfac",
+   "public_sha256": "5430b37167eb4433c93fe4866742a2b2473bef86162ebe9b4e1bab129c12c1d4"
+  },
+  {
+   "file": "second_analysis/code_b/analyze_b.py",
+   "change": "heads of the files, internal names, and identifiers in comments and messages",
+   "original_sha256": "2e11d7f7795dc12a028d10ca9041220b6e9f4fdcc378b37fd0a3be23c07b479d",
+   "public_sha256": "5a0130435e542e887a9d41b9cf08dc8c487b7f449e944429aaa5aaeb1d934601"
+  },
+  {
+   "file": "second_analysis/code_b/measures_b.py",
+   "change": "heads of the files, internal names, and identifiers in comments and messages",
+   "original_sha256": "7164f7d77c3108e3ab2ea3c4f1dfefba4b58ba4527c6ef2e0e62cf27b57bbeb0",
+   "public_sha256": "5cbcdcd80c845ee56feec56f32df42215ebd5dcb4f782556122e4715a147c8d0"
+  },
+  {
+   "file": "second_analysis/code_b/plan_b.py",
+   "change": "heads of the files, internal names, and identifiers in comments and messages",
+   "original_sha256": "ddb5000b6a6e96c024fc03a280432d52aac917c880b4321ddfee4fc1f979a66a",
+   "public_sha256": "9e8494c961d5f27affbe1ad4c552cd396ad4059ff45210b912019a986e9bbf6e"
+  },
+  {
+   "file": "second_analysis/code_b/read_b.py",
+   "change": "heads of the files, internal names, and identifiers in comments and messages",
+   "original_sha256": "71a76d43a72a0c6e9de9bed1dea45e9b8dd09a8a7c35a5678c70ddac3dd39058",
+   "public_sha256": "71a76d43a72a0c6e9de9bed1dea45e9b8dd09a8a7c35a5678c70ddac3dd39058"
+  },
+  {
+   "file": "second_analysis/code_b/report_b.py",
+   "change": "heads of the files, internal names, and identifiers in comments and messages",
+   "original_sha256": "28e09e77d3bfdbd4bc7517d4f94a9b74079c1797d2393520fe81dcc11b536787",
+   "public_sha256": "efb4b294579e881db1eb0bc9d4a6a62b9c71d57b474696fd09849bf71c249745"
+  },
+  {
+   "file": "second_analysis/code_b/selftest_b.py",
+   "change": "heads of the files, internal names, and identifiers in comments and messages",
+   "original_sha256": "1e542a1f0c9d06754f454e115a3ac8f8a183275dd69d6560aeec00eb4719eb0b",
+   "public_sha256": "1e542a1f0c9d06754f454e115a3ac8f8a183275dd69d6560aeec00eb4719eb0b"
+  },
+  {
+   "file": "second_analysis/code_c/analyze_c.py",
+   "change": "heads of the files, internal names, and identifiers in comments and messages",
+   "original_sha256": "ec30caea069550be521766f56bf6797c0894e015dc1c2175580b964623f8e6bf",
+   "public_sha256": "154656175d042af1320386e0cbf76ae5cba68c1f103d5f29d7b2224639207a63"
+  },
+  {
+   "file": "second_analysis/code_c/calib_c.py",
+   "change": "heads of the files, internal names, and identifiers in comments and messages",
+   "original_sha256": "496c7ae6f4c9e1bd048d95c79d9ab29d6eec50a56658010156252fb0d08f9340",
+   "public_sha256": "42a3437387cd2f89c56e2a1ba4ee92cd8f8fcd28dc89e27fa779bb5d96a04ba3"
+  },
+  {
+   "file": "second_analysis/code_c/read_c.py",
+   "change": "heads of the files, internal names, and identifiers in comments and messages",
+   "original_sha256": "5dae6b06137c1287ec6cb0988b4c46435d2d10c8ed24ed7f22c2f219d965b80b",
+   "public_sha256": "2779a377a30456b1dfde66e2db1f25cd1531ed64c741165a34058239a62c9e5f"
+  },
+  {
+   "file": "second_analysis/code_c/selftest_c.py",
+   "change": "heads of the files, internal names, and identifiers in comments and messages",
+   "original_sha256": "c37f9ae2b5d8b60df5a4b90fb8cea91d49824b8506f7409386e5b411ad4d116d",
+   "public_sha256": "50d6ac8fb9bf03554324838b3ca7d95e5aec6606aad12427e275e7fe71ee4d5f"
+  },
+  {
+   "file": "second_analysis/code_c/stats_c.py",
+   "change": "heads of the files, internal names, and identifiers in comments and messages",
+   "original_sha256": "bfeebac5bece278dc4609ff7d89159ed7fe76f3e6359274a4360a3aa38dda9a9",
+   "public_sha256": "770d1f916bbd304393b3394df67c3b61efe86185387b6a12439a53ed83ab7fab"
+  },
+  {
+   "file": "second_analysis/code_r/second_reading.py",
+   "change": "heads of the files, internal names, and identifiers in comments and messages",
+   "original_sha256": "eb02bd03ffa6afd60dbadb2159ec01702c86f13d0bf3345f4766c0d177a74406",
+   "public_sha256": "c37fd478ef0584c40632eecd6346ba41ddffd44dc15faed903436a7a0c7d3029"
+  },
+  {
+   "file": "second_analysis/code_s/analyze3.py",
+   "change": "heads of the files, internal names, and identifiers in comments and messages",
+   "original_sha256": "8ad08785910817c022b7c7d8fcf5f70b7f0cc75fb101c07c95feb23103116ef3",
+   "public_sha256": "ee1afbf30d87e74e7fef526a2eda842a88cacfd90e42d7b18c8fe782d1131edc"
+  },
+  {
+   "file": "second_analysis/code_s/core3.py",
+   "change": "heads of the files, internal names, and identifiers in comments and messages; checksum of the public form of analyze2.py",
+   "original_sha256": "a20cce9c46b494708eb5e666259af9ea6d547529c452775c7d908c473056e3b3",
+   "public_sha256": "d81c425b11e3cc0f03d03977ea858f12cfd9d1250107020fa5c714ad0d4fff4d"
+  },
+  {
+   "file": "second_analysis/code_s/families3.py",
+   "change": "heads of the files, internal names, and identifiers in comments and messages",
+   "original_sha256": "ca8d05172fdbcb858c3072be0f476ac732e200cca4fb9f0fe27b5180e65fbe3f",
+   "public_sha256": "b6e36854c9ba7f5e34571599b9f938dbeed409efa6c53190c5f168830ccb7cde"
+  },
+  {
+   "file": "second_analysis/coefficients/compare_readings.py",
+   "change": "heads of the files, internal names, and identifiers in comments and messages",
+   "original_sha256": "26145efbd219dc331b352e31286ec6499a83264a5ee71ca087b90bc206730759",
+   "public_sha256": "ad8253261683d55b53b193713792d729e1ee21f28b059e3ffdc7916015c1400c"
+  },
+  {
+   "file": "second_analysis/coefficients/reading1.py",
+   "change": "heads of the files, internal names, and identifiers in comments and messages",
+   "original_sha256": "745045ca0de5f2e6dd72d60849250d22f83fff6824700c0cc9f25872a97cd469",
+   "public_sha256": "9e8db86b771bd14cac16772f0822efd9408f38401647308a0e7070b97ca6e21b"
+  },
+  {
+   "file": "second_analysis/coefficients/reading2.py",
+   "change": "heads of the files, internal names, and identifiers in comments and messages",
+   "original_sha256": "0e1b3d1a46e34767ef69c6a613c8abb23f30406562d72b0bf4c716170be7057c",
+   "public_sha256": "46e882805a86863c1218e2a15b4f4e32b33ce27348dee83085e8a42bb14c1410"
+  },
+  {
+   "file": "second_analysis/results/coefficients.json",
+   "change": "1 fields of the head that name a job, a folder, or an internal identifier; no result",
+   "original_sha256": "374edadc1beeaf21ba3fd9d07fde6c53559e45b4a55fb28b4b50a58e34eaeffc",
+   "public_sha256": "90e955e3d9a2c1e3e1a383eb414a46180e01cb04beb9f797f0cd790a702f1aca"
+  },
+  {
+   "file": "second_analysis/results/human_labels_clean_and_first_label.json",
+   "change": "1 fields of the head that name a job, a folder, or an internal identifier; no result",
+   "original_sha256": "f3c0e852f5fb9735564bc85f5298851792f96edd7232bae1ea49492d9f2d9436",
+   "public_sha256": "a1f6f66034212008857c111729f4b273babfcda8ed428ec83cbcf32dc0509446"
+  },
+  {
+   "file": "second_analysis/results/human_labels_worst_label.json",
+   "change": "1 fields of the head that name a job, a folder, or an internal identifier; no result",
+   "original_sha256": "73012ccb71b02a3ae96fec2545b78ad26a2ea4b583a004d85ccaf3be34679f72",
+   "public_sha256": "b991de968ee8ce550c6feedc8269fead9b8e6d9bdc25eac868bea482e45790c2"
+  },
+  {
+   "file": "second_analysis/results/main_tests.json",
+   "change": "3 fields of the head that name a job, a folder, or an internal identifier; no result",
+   "original_sha256": "8aae8d451168c96539e14b9a1e205746556baadf78065a5ad5b9e3d631b69963",
+   "public_sha256": "68a579cc781ed8fa2d159d2f3b5938578b67d3650a80e0a7c385158dd7a52c56"
+  },
+  {
+   "file": "second_analysis/results/repeats.json",
+   "change": "4 fields of the head that name a job, a folder, or an internal identifier; no result",
+   "original_sha256": "9b066e45da09bf8bf75fef192ae9dd92ed5643a86b16160c9f6f0f0db0992732",
+   "public_sha256": "9147392d90ce6c6a824b1bafd2e2c9c835044bd6ae19d280b61c972015294f9b"
+  },
+  {
+   "file": "second_analysis/results/secondary_analyses.json",
+   "change": "4 fields of the head that name a job, a folder, or an internal identifier; words in a note; no result",
+   "original_sha256": "06afd8cf8ab96296b8ed3ef8ac102011960718088f376aaaaf60ba6c21ff8195",
+   "public_sha256": "0332ca6a34413e366611d6c277bed430bf2033d6156001fb152fc10503fa4512"
+  },
+  {
+   "file": "src/cnn/analyze_architecture.py",
+   "change": "lines taken out of the header of the generated report; internal identifier in the header of the generated report",
+   "original_sha256": "313703827b555faed7e260c28f9cce1e36f63e3cccaac8f8c8e38d3c43920522",
+   "public_sha256": "50fbba32254c94b0a387a6d6fc62a8959a239a3728a9266109a5e91bd8711797"
+  },
+  {
+   "file": "src/cnn/run_fashion.py",
+   "change": "name of an earlier run folder replaced with a neutral one",
+   "original_sha256": "4cca84d13ccd65bd3f19007d526bf4245e579e9ef24ab536a36d831f8481b721",
+   "public_sha256": "2d13b9c683701575d381b6f3566ae6b027d6b356e88e3f8b00860ab9c4d40e8d"
+  },
+  {
+   "file": "src/factorial/prepare.py",
+   "change": "name of an earlier run folder replaced with a neutral one",
+   "original_sha256": "da709b025bce0d27ac46007d94b1fd1e1500f31ec80aed101e9ac02e9246b765",
+   "public_sha256": "3b96513beea57020cb064333b7109d2d2cfe416db9dbd823149f1d80bdc4392b"
+  },
+  {
+   "file": "src/factorial/vendor/common6.py",
+   "change": "names of two sibling folders outside the repository, which are read only if data/ is missing",
+   "original_sha256": "ccf020997e598007caf7ff182e236f842878d385ec6c60e04432ca2a31b6241d",
+   "public_sha256": "c6932beac294c751b03bac4c8eeb2f602688736f5382ca9f63a90f3bcbe2b49b"
+  },
+  {
+   "file": "src/factorial/vendor/strong_baseline_fidelity.py",
+   "change": "one identifier taken out",
+   "original_sha256": "323ac9c756fc29f6bf96844609afc7c7cef926812d9ced534f3b375c98dee58e",
+   "public_sha256": "d6bfcb2f9e7bdd1eb032ce82422830c85384d052c017fc76d3a7dfe7e933aa87"
+  },
+  {
+   "file": "src/locked/analyze_confirmatory.py",
+   "change": "lines taken out of the header of the generated report; one word in a sentence of the generated report; internal identifier in the header of the generated report",
+   "original_sha256": "f3d69e115f741663a5988481ad088a4ce568145d76497f66da862df28568b18e",
+   "public_sha256": "f94fa59804f56b6570c98f01cc91162fc720f0721bd7d9c903876be4968f39ca"
+  },
+  {
+   "file": "src/locked/run_confirmatory.py",
+   "change": "name of an earlier run folder replaced with a neutral one",
+   "original_sha256": "5ef2a4466d52edf5d5aac7f402f40950b289cd34b03037cc3cdd5e275f309854",
+   "public_sha256": "a54aefe171f4c81d4e83233d4a47c55a68bcdd03ac021f8642421ab0416c77e8"
+  },
+  {
+   "file": "src/locked/strong_baseline_fidelity.py",
+   "change": "one identifier taken out",
+   "original_sha256": "323ac9c756fc29f6bf96844609afc7c7cef926812d9ced534f3b375c98dee58e",
+   "public_sha256": "d6bfcb2f9e7bdd1eb032ce82422830c85384d052c017fc76d3a7dfe7e933aa87"
+  },
+  {
+   "file": "src/predecessor/analyze_audit.py",
+   "change": "internal name of the study in the first comment",
+   "original_sha256": "3a144b7deb4818225108bb7ad6feb76fbb6baa06c94f93a06937a295c6e9845b",
+   "public_sha256": "87862773a455935d5cf76fd87b70990b882c2d098e781a32de1ed0e287f48e4d"
+  },
+  {
+   "file": "src/predecessor/analyze_q1.py",
+   "change": "Restrict paired comparisons to the frozen 18-tabular-variant scope; exclude mixed-archive CNN rows",
+   "original_sha256": "b37c7c755336886a7ef58067bdca54ca4c56b029bc8f485856951d7a1839034d",
+   "public_sha256": "bf64da5661bde7585ba5d2b6cf611dd03e0ced3d1e3e5cdc231fb710494b88d7"
+  },
+  {
+   "file": "src/predecessor/common6.py",
+   "change": "names of two sibling folders outside the repository, which are read only if data/ is missing",
+   "original_sha256": "ccf020997e598007caf7ff182e236f842878d385ec6c60e04432ca2a31b6241d",
+   "public_sha256": "c6932beac294c751b03bac4c8eeb2f602688736f5382ca9f63a90f3bcbe2b49b"
+  },
+  {
+   "file": "src/predecessor/make_figures_audit.py",
+   "change": "comments",
+   "original_sha256": "13cb3a8aea4d5d9216cfea5a9796eb82987ae9cda3019012f48855284789a379",
+   "public_sha256": "28cac5bc553dda3ff59752c20ba1188bc8fbfeeec231b8ba53ff0efd8e9591fd"
+  },
+  {
+   "file": "src/predecessor/make_q1_figures.py",
+   "change": "comments",
+   "original_sha256": "d46676ad66bc42a71448336c0cacd56d99adf18d3f4cb0cd05dcdaa200984db2",
+   "public_sha256": "452da3556ecc901735951da50e8d72d173385df0514f090db9f3b40c1c9e9572"
+  },
+  {
+   "file": "src/predecessor/run_experiments_audit.py",
+   "change": "internal name of the study in the first comment",
+   "original_sha256": "48852d2e3d24a96faef032396064f6d3c9dc87c8ac3672f0d65bbf8a0e06f547",
+   "public_sha256": "37ae6eae4b70e81b95a09cd9e8c1c1bc9fb0d2f4524fc738ce46ee8a01427b73"
+  },
+  {
+   "file": "src/rate_strength_grid/vendor/strong_baseline_fidelity.py",
+   "change": "one identifier taken out",
+   "original_sha256": "0dd14843e1ae534b777a402d6756b58a022f874b7863567fb2438b9d0f413c50",
+   "public_sha256": "2f74000f9c0169fd65d0b4032f5414c75365828e387f236fb7a8244e0018cf9b"
+  },
+  {
+   "file": "src/tuning/admission.py",
+   "change": "names of private records that the program asks for and that are not part of the repository",
+   "original_sha256": "46a346e3ca6d747fc7bca3a54e85c8e06cc27331c5e4e8f79b357c4d48ae7834",
+   "public_sha256": "d5f563ef0a91963b322cd9df5ebab75a6f4627ec3ae7e50c7ea2810c3085c6c9"
+  },
+  {
+   "file": "src/tuning/core.py",
+   "change": "lines taken out of the first comment; one identifier taken out",
+   "original_sha256": "23e7fc0ae4068419d2f42538a260c2939dcdf9bcbfd6db6a9a0d4711fb1a6224",
+   "public_sha256": "522510916445b4e9fa466882342f2ba54112b679af7b7f4bc0b997abe56fe415"
+  },
+  {
+   "file": "src/tuning/data.py",
+   "change": "lines taken out of the first comment; one identifier taken out",
+   "original_sha256": "78a91b449903e68edd934d38bb0a4964139e391fa9fed3626c929ef9be2197b0",
+   "public_sha256": "a18b3f6e13cad6cfdb097fc4874edfe7e0d730613b78afb8c7ffab34378eff45"
+  },
+  {
+   "file": "src/tuning/engine.py",
+   "change": "lines taken out of the first comment; one identifier taken out",
+   "original_sha256": "db93eaf9bab99cd6696a3393a7ae5c6e78034c93e096852b77d3f8854763fe81",
+   "public_sha256": "46041b379d38c55602270bf869c79fed917f7b183fa682e74930e85913ee2b84"
+  },
+  {
+   "file": "src/tuning/vendor/common6.py",
+   "change": "names of two sibling folders outside the repository, which are read only if data/ is missing",
+   "original_sha256": "ccf020997e598007caf7ff182e236f842878d385ec6c60e04432ca2a31b6241d",
+   "public_sha256": "c6932beac294c751b03bac4c8eeb2f602688736f5382ca9f63a90f3bcbe2b49b"
+  },
+  {
+   "file": "src/tuning/vendor/strong_baseline_fidelity.py",
+   "change": "one identifier taken out",
+   "original_sha256": "0f9a7eb3568dbf45058740f5deb18df0f15e1c47e75a730828fbf007de31ac53",
+   "public_sha256": "78531854110b1976391f401a3a16358b77fb58d0184e1d463a2e21ce61bfe70c"
+  }
+ ],
+ "locked_files": [
+  {
+   "path": "protocol_code/cifar/cifar_analyze.py",
+   "original_sha256": "16dbdf95e990ba8a5b4b268d3d89e3a5e0ba67673dba8bda21ea75f7e084f5d5",
+   "public_sha256": "64465b8ec2c665eff7b6977d363bae34796f9cf72000abc9b447a24f71722ff9",
+   "change": "internal labels, names, and paths in comments and docstrings; no string, name, or number"
+  },
+  {
+   "path": "protocol_code/cifar/cifar_data.py",
+   "original_sha256": "86774927aaec4dba6c234939b95ad0dd7b5e000372fbf287ba8c1c45e0c51be1",
+   "public_sha256": "204fa515bc7fc793d09abc924a105a43f4c5a4a5ee6e36383241a58f6eb0dbb5",
+   "change": "internal labels, names, and paths in comments and docstrings; no string, name, or number"
+  },
+  {
+   "path": "protocol_code/cifar/cifar_plan.py",
+   "original_sha256": "1cb2de1a3b66188a7d673eadc6b49dab4902fbd610614f35c19eb8832343e749",
+   "public_sha256": "41ac739a970592632d35ea0a099f1076b574d73980c56677110c4c983645e1f1",
+   "change": "internal labels, names, and paths in comments and docstrings; no string, name, or number"
+  },
+  {
+   "path": "protocol_code/cifar/cifar_run.py",
+   "original_sha256": "ac65afb34e07ff3836d696b1aea4c3b5b966f7c15010b6e3b73b1b881c6b0c8a",
+   "public_sha256": "5d0828e848272153ae6b64e3a869fc913d9e16efa4303d38069101a62392c01c",
+   "change": "internal labels, names, and paths in comments and docstrings; 1 string or name, listed in locked_lists/replacements.csv"
+  },
+  {
+   "path": "protocol_code/cifar/cifar_score.py",
+   "original_sha256": "3bd63ba2f8664a7a663ed55b4d03e4a7aec1fa7c046c9d261f3cfb8dc18585af",
+   "public_sha256": "6bee3c8c0cd058e8738e4b71c27bb67695e384cdf55f992dfc30003f6e386323",
+   "change": "internal labels, names, and paths in comments and docstrings; no string, name, or number"
+  },
+  {
+   "path": "protocol_code/cifar/cifar_speed.py",
+   "original_sha256": "169498cb81da8255ff156c83f9da1d48bc13ef198ea6deada5ac548467b5d0e1",
+   "public_sha256": "4511d3661cb50542ae6e226f6252fbc3dc18496e6d343cdbfd8276128434f098",
+   "change": "internal labels, names, and paths in comments and docstrings; no string, name, or number"
+  },
+  {
+   "path": "protocol_code/cifar/cifar_train.py",
+   "original_sha256": "871da0f342c380ac30c61f851afe98fa6128e88f9d8c11537de9d7032323dfdc",
+   "public_sha256": "d045e027113a9c4e5a03b4161b7594c714c614d9ec0c4457178dd9df3ac6a279",
+   "change": "internal labels, names, and paths in comments and docstrings; no string, name, or number"
+  },
+  {
+   "path": "protocol_code/cifar/test_cifar.py",
+   "original_sha256": "eb7721c56609d211cfc2d3d9331730b56b351633e7212749736a06b1706496c4",
+   "public_sha256": "deb3a8064e550bda7d0a9c324db62055046d89d6570e9d89107356c13de8ce47",
+   "change": "internal labels, names, and paths in comments and docstrings; 63 strings or names, listed in locked_lists/replacements.csv"
+  },
+  {
+   "path": "protocol_code/docs/F06_MC010_PROTOCOL.md",
+   "original_sha256": "869470d6f874fc1ba2d794c91d5af76d38f235d1bf35cfea4fab43353993ff8a",
+   "public_sha256": "c31723e73cb8d58ada0e8d4e594f5577e2de26eafe11acc467add5ed2969ff80",
+   "change": "the rules, numbers, and decisions are kept; the history of versions and checks is left out (its first section names what)"
+  },
+  {
+   "path": "protocol_code/docs/F06_MC010_PROTOCOL.md",
+   "original_sha256": "44e684f7657991e6ac3f2272f84a4bc12d5ebad6b73fefae5714e289eacafc54",
+   "public_sha256": "c31723e73cb8d58ada0e8d4e594f5577e2de26eafe11acc467add5ed2969ff80",
+   "change": "the rules, numbers, and decisions are kept; the history of versions and checks is left out (its first section names what)"
+  },
+  {
+   "path": "protocol_code/jobs/cifar5.slurm",
+   "original_sha256": "ed6e8739d378e1ca81bf5cbc49900b714cc0fe51992e456e0ac48240a6635410",
+   "public_sha256": "4b8b84d4aabfab3760e38dcf35c80c0abe74e0eeac2a8f6991f50b42535b3bbe",
+   "change": "internal labels, names, and paths in comments and messages; settings of the cluster"
+  },
+  {
+   "path": "protocol_code/jobs/cifarprep7.slurm",
+   "original_sha256": "3de0f6fafff012279c9e41ef6327b52d77a9bed24eceaa46179c99e460f620d4",
+   "public_sha256": "aa073e7dae29fb929cf145d4ede7f86d52821b29f3b0920470c67befa3df75dd",
+   "change": "internal labels, names, and paths in comments and messages; settings of the cluster"
+  },
+  {
+   "path": "protocol_code/jobs/dev5.slurm",
+   "original_sha256": "a2738f4963ad3f48a6969f6cac87f2c3b71e73edb1df38944a14f88d3f70d3a2",
+   "public_sha256": "298b2b8946b89564777348a243c328e121d9cf5d6ea396e14e2c31af46611f95",
+   "change": "internal labels, names, and paths in comments and messages; settings of the cluster"
+  },
+  {
+   "path": "protocol_code/jobs/devprep6.slurm",
+   "original_sha256": "790b97d89f10b9d033b18fa65645eba69f5a047b9078587d6033e6ed27b57e05",
+   "public_sha256": "57248d8c8b5ce3aeccfa80459a93f2855f5c0edb0fe2a06bd124b671e8652661",
+   "change": "internal labels, names, and paths in comments and messages; settings of the cluster"
+  },
+  {
+   "path": "protocol_code/jobs/gpucheck7.slurm",
+   "original_sha256": "a479692d8a4674930caeb37dcf8a52e6d72e4c87906eca78e490085210977f43",
+   "public_sha256": "acf819eb796e58f32cab2821369771c367261dbbe5ce7a7be040e444e4c21e9c",
+   "change": "internal labels, names, and paths in comments and messages; settings of the cluster"
+  },
+  {
+   "path": "protocol_code/jobs/main5.slurm",
+   "original_sha256": "3a7468ed1aa1cc898038606dd1cc49f2df0debeb0ca66cf76966c1859b580411",
+   "public_sha256": "fb17dbb08f39fe46aca1fadcd7dfe8391e240b0204789e8dfbe0b0dc161044d5",
+   "change": "internal labels, names, and paths in comments and messages; settings of the cluster"
+  },
+  {
+   "path": "protocol_code/jobs/partc6.slurm",
+   "original_sha256": "01498e67c2e8672149c522975231c5bd944464b19dff22e8b77fc2371e242950",
+   "public_sha256": "c7084edec99903748603f27c5d1ab2ed3f71380350ac7b2d54ef7591c76d2ead",
+   "change": "internal labels, names, and paths in comments and messages; settings of the cluster"
+  },
+  {
+   "path": "protocol_code/jobs/partcrun6.slurm",
+   "original_sha256": "8cc99ecafe4053ea581c2384053684f249925d307a6c03b842ed7c5447355f0c",
+   "public_sha256": "689e017ccaa8d138a12b32e67eacaebcd4fa3979e941abf77daa9869f9022e61",
+   "change": "the public file is the form of 2026-12-22, which adds the package folder vendor/; the job files differ in nothing else"
+  },
+  {
+   "path": "protocol_code/jobs/partcrun6.slurm",
+   "original_sha256": "f8580dfb1b611d1e6e22d31258b6d7a975fe80c52ab0b4e584622c5853178553",
+   "public_sha256": "689e017ccaa8d138a12b32e67eacaebcd4fa3979e941abf77daa9869f9022e61",
+   "change": "internal labels, names, and paths in comments and messages; settings of the cluster"
+  },
+  {
+   "path": "protocol_code/jobs/prepnew7.slurm",
+   "original_sha256": "e44bc2c4f7940819eebf8e5fd8a06f952e7a0b4ce60b1c9a3812959141cd7506",
+   "public_sha256": "8d50a351afcc6bf76aec09ee0c3e0383b7fb89cc406de32860e461bbc952c620",
+   "change": "internal labels, names, and paths in comments and messages; settings of the cluster"
+  },
+  {
+   "path": "protocol_code/jobs/tests6.slurm",
+   "original_sha256": "8e7df7d90cd560fce53cc75f7314e935474000d0a9ae3ec8f5657d698a3ef7e2",
+   "public_sha256": "32ff19c3063290c627ec18c67a3c1b1f0536ce9566d511411357f32190edb06a",
+   "change": "internal labels, names, and paths in comments and messages; settings of the cluster"
+  },
+  {
+   "path": "protocol_code/repeats/compare.py",
+   "original_sha256": "f81c6a72db79d529942caca1911187755996a8665d9e888eadc74ac2cacc8171",
+   "public_sha256": "e48bc035b079b0d19732a6e169a350a26a18d8516952db01a9aea7306628fe9d",
+   "change": "internal labels, names, and paths in comments and docstrings; no string, name, or number"
+  },
+  {
+   "path": "protocol_code/repeats/repeat.py",
+   "original_sha256": "211eed56e4002d3aebe2cecc7accf349b9c2469e6a7294d4c638775fbe7c8c8f",
+   "public_sha256": "af801b5f6fd1276647ad905c7428be3b7699d43688c7e414bca2e437228f09fe",
+   "change": "internal labels, names, and paths in comments and docstrings; 5 strings or names, listed in locked_lists/replacements.csv"
+  },
+  {
+   "path": "protocol_code/repeats/run_repeats.py",
+   "original_sha256": "8836fc7bd4303f9a07668d323550e2a3bb3e3a4b362de3c5b19b2dd3bff9fde9",
+   "public_sha256": "26b6bbd8fce84a6bd2bd75d0fe17b984e08ba29a1cd2a1de1843ebd1b79c499e",
+   "change": "internal labels, names, and paths in comments and docstrings; no string, name, or number"
+  },
+  {
+   "path": "protocol_code/repeats/scaling_scan.py",
+   "original_sha256": "a52343694c7d565e43696f83dfb1ad6cbd05f7c4c52eec1ec920667c030ec426",
+   "public_sha256": "c411117949c788bc191b1570975ac7e29feea23434d841538ad8f0628354cc4e",
+   "change": "internal labels, names, and paths in comments and docstrings; 4 strings or names, listed in locked_lists/replacements.csv"
+  },
+  {
+   "path": "protocol_code/repeats/test_compare.py",
+   "original_sha256": "084caa3028b2cfd962df39f6313141418ee9ea71ad0c012deb8412b39691f0d9",
+   "public_sha256": "41af0cf800347d1407d5d92f66214fb959e629d44cacdc5259b89f089edaa08e",
+   "change": "internal labels, names, and paths in comments and docstrings; 61 strings or names, listed in locked_lists/replacements.csv"
+  },
+  {
+   "path": "protocol_code/repeats/test_repeats.py",
+   "original_sha256": "e2ec42acb846092125dbc6c709641fb1f263812a30dd8c76625e0fda75ac4555",
+   "public_sha256": "a9baebce6fad5ed8bea105e7ff1fa9fed550c90da9690d6471b7e1fd86b598b3",
+   "change": "internal labels, names, and paths in comments and docstrings; 4 strings or names, listed in locked_lists/replacements.csv"
+  },
+  {
+   "path": "protocol_code/repeats/test_run_repeats.py",
+   "original_sha256": "c7376cea4ffed0b3a7c9706f9df01d188ffa58f9236a3ee23bb77afe8f3a816f",
+   "public_sha256": "0e89bbd9c0fda6d3a7255d02b135bf61d18d85fa32088fb0dfd4b1a359203bae",
+   "change": "internal labels, names, and paths in comments and docstrings; 6 strings or names, listed in locked_lists/replacements.csv"
+  },
+  {
+   "path": "protocol_code/src/analyze.py",
+   "original_sha256": "c90dcc4dee08fd95cc14aa1b3639c604e82652372e1e241d905af4cb0ce11a79",
+   "public_sha256": "39c99c7aec5018fc138bffa51d06b04f5c7975b7d8dae36526a97cab0da21e1f",
+   "change": "internal labels, names, and paths in comments and docstrings; no string, name, or number"
+  },
+  {
+   "path": "protocol_code/src/cell.py",
+   "original_sha256": "1dd21fad8939b58920ec9fe26d7a1eff93b9d2492bba9bf73ed5d1bef3b9515f",
+   "public_sha256": "687fc047c85850e6672b19503ec6a8e2467a6deb4088f825f284076a0946e553",
+   "change": "internal labels, names, and paths in comments and docstrings; no string, name, or number"
+  },
+  {
+   "path": "protocol_code/src/judge.py",
+   "original_sha256": "d9be263dbcc1e220db505816170430dbb815dfddd536db4b9e787e8dd3ddf916",
+   "public_sha256": "e7b8b1174a30f8989797269502a53d6bbc981947f9d73be1310e49bd2501c686",
+   "change": "internal labels, names, and paths in comments and docstrings; no string, name, or number"
+  },
+  {
+   "path": "protocol_code/src/run.py",
+   "original_sha256": "fb70fd86f64bb13c7a4e2e9f115dc0bee0e3b7a2cc22522afcf140895f05c8a8",
+   "public_sha256": "80e5adec42b6926810a4ff33c5de9fd2089069e714a2477bbf3fd2275ff4edca",
+   "change": "internal labels, names, and paths in comments and docstrings; no string, name, or number"
+  },
+  {
+   "path": "protocol_code/src/verify.py",
+   "original_sha256": "fbe5cd334def33ae04745947633f8b1b04c27428a7e4c9728a5192b670d0b19d",
+   "public_sha256": "acf1115e82692a06671dcfb664677e51e1a2cca7a0baecf3039ffae6325816c3",
+   "change": "internal labels, names, and paths in comments and docstrings; no string, name, or number"
+  },
+  {
+   "path": "protocol_code/tests/check_archive.py",
+   "original_sha256": "6c2503911885651a1049d0adab01caafe605be487af10eaeb641ab217dc85566",
+   "public_sha256": "fe65ca9e59a443fa2e114135ec3d8f2452d6292c0d1f99c9d9671face687f039",
+   "change": "internal labels, names, and paths in comments and docstrings; 1 string or name, listed in locked_lists/replacements.csv"
+  },
+  {
+   "path": "protocol_code/tests/test_analyze.py",
+   "original_sha256": "6ab0d8db38cbae0b7e96cfa06f2659af2f80c7cc31f2fb7a2086b8a6d1b3b83a",
+   "public_sha256": "e0a204d96c64ef03f01c4b9eb95e19fcc6b6c62b6ef02f4dcbc37d7c99705533",
+   "change": "internal labels, names, and paths in comments and docstrings; 13 strings or names, listed in locked_lists/replacements.csv"
+  },
+  {
+   "path": "protocol_code/tests/test_cell.py",
+   "original_sha256": "22b1a7d38bb4cf03b3e293bf63d8c496083e3d443669661d501d6bbc4be3b749",
+   "public_sha256": "e40a5fc90dc73677cebc0a5a75b695b85a350da28d962165bec58ea222564e26",
+   "change": "internal labels, names, and paths in comments and docstrings; 3 strings or names, listed in locked_lists/replacements.csv"
+  },
+  {
+   "path": "protocol_code/tests/test_core.py",
+   "original_sha256": "d26c1a76693667804b37962216bc913f88c9cb87d70e5e0a4444f397a4179f6a",
+   "public_sha256": "4c750c1aed23d52b95633a8d5ac9158210881630db44d4142ca649e44149097d",
+   "change": "internal labels, names, and paths in comments and docstrings; 1 string or name, listed in locked_lists/replacements.csv"
+  },
+  {
+   "path": "protocol_code/tests/test_design.py",
+   "original_sha256": "9bc0148a3172d199599a6b813bc569c787953001f8d89bff8ac9425d65f3f3ce",
+   "public_sha256": "4c53ec5ed790c63e280e812e8afda90d5fbc527602a7d3ae729b70b7e26d03ab",
+   "change": "internal labels, names, and paths in comments and docstrings; no string, name, or number"
+  },
+  {
+   "path": "protocol_code/tests/test_judge.py",
+   "original_sha256": "a72caded8c4bd7e84411cc7cbd3bb0f7727a7331cc1973639230ab99406e1cc9",
+   "public_sha256": "8858c7338b5052a9844fabb5248c4187a983273ccc18d8c1683cc3290c6a287c",
+   "change": "internal labels, names, and paths in comments and docstrings; 9 strings or names, listed in locked_lists/replacements.csv"
+  },
+  {
+   "path": "protocol_code/tests/test_run.py",
+   "original_sha256": "277c94773f5eae2c45531781bd1277c330a6c56fab69758700a1a8343eb3355c",
+   "public_sha256": "70b38235d5ebdcd8404b18e3e6c8d7e987373c0ac3c6273ab5f8f11e7d838883",
+   "change": "internal labels, names, and paths in comments and docstrings; 18 strings or names, listed in locked_lists/replacements.csv"
+  },
+  {
+   "path": "protocol_code/tools/compare_prep.py",
+   "original_sha256": "d732ba1461e921affa885df24c5b2f6b445d94be2231317744baf4027a6b46c6",
+   "public_sha256": "3a9bec5f83dedf8d2c4d057f3af8942cd50af9c48e28c9e641e707410f6ca82b",
+   "change": "internal labels, names, and paths in comments and docstrings; 2 strings or names, listed in locked_lists/replacements.csv"
+  },
+  {
+   "path": "protocol_code/tools/power.py",
+   "original_sha256": "725fa9f496a606d95d0acc29d0bc6ef2b3e82da7b5e758ce404e1663a8b7dbe4",
+   "public_sha256": "e2b01a7d4974da2d62bdba645e3acb0efecc03bc95114da79783ccc46aa41f08",
+   "change": "internal labels, names, and paths in comments and docstrings; no string, name, or number"
+  },
+  {
+   "path": "protocol_code/tools/power_compare.py",
+   "original_sha256": "e4c6a09865bfa5648601f2937a7b71076b67cc2097602dfc60da2a62462899c2",
+   "public_sha256": "fcbd68cf45b810c18b6c7a1e0b154cca6aa8eaf3e087433f371530a12f8781d9",
+   "change": "internal labels, names, and paths in comments and docstrings; no string, name, or number"
+  }
+ ]
 }

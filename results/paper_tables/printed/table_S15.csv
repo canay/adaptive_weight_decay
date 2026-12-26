@@ -1,0 +1,379 @@
+row,column,value
+"Main setting, Clean labels, 1","more than 25% off, A",0.0
+"Main setting, Clean labels, 1","more than 25% off, B",0.0
+"Main setting, Clean labels, 1","more than 25% off, AWD",0.0
+"Main setting, Clean labels, 1","trial limit, A",16
+"Main setting, Clean labels, 1","trial limit, B",0
+"Main setting, Clean labels, 1","trial limit, AWD",0
+"Main setting, Clean labels, 1","strength limit, A",0
+"Main setting, Clean labels, 1","strength limit, B",0
+"Main setting, Clean labels, 1","strength limit, AWD",0
+"Main setting, Clean labels, 1","mean trials, A",3.07
+"Main setting, Clean labels, 1","mean trials, B",1.85
+"Main setting, Clean labels, 1","mean trials, AdaDecay",1.00
+"Main setting, Clean labels, 1","mean trials, AWD",2.32
+"Main setting, Clean labels, 1","mean trials, SWD",1.66
+"Main setting, Clean labels, 1","mean trials, CWD",1.37
+"Main setting, Clean labels, 1","mean known runs, A",4.07
+"Main setting, Clean labels, 1","mean known runs, B",2.85
+"Main setting, Clean labels, 1","mean known runs, AdaDecay",2.00
+"Main setting, Clean labels, 1","mean known runs, AWD",3.32
+"Main setting, Clean labels, 1","mean known runs, SWD",2.66
+"Main setting, Clean labels, 1","mean known runs, CWD",2.37
+"Main setting, 3","more than 25% off, A",0.8
+"Main setting, 3","more than 25% off, B",3.2
+"Main setting, 3","more than 25% off, AWD",0.0
+"Main setting, 3","trial limit, A",16
+"Main setting, 3","trial limit, B",3
+"Main setting, 3","trial limit, AWD",0
+"Main setting, 3","strength limit, A",0
+"Main setting, 3","strength limit, B",8
+"Main setting, 3","strength limit, AWD",0
+"Main setting, 3","mean trials, A",3.21
+"Main setting, 3","mean trials, B",1.93
+"Main setting, 3","mean trials, AdaDecay",1.10
+"Main setting, 3","mean trials, AWD",1.48
+"Main setting, 3","mean trials, SWD",1.53
+"Main setting, 3","mean trials, CWD",1.38
+"Main setting, 3","mean known runs, A",7.28
+"Main setting, 3","mean known runs, B",4.78
+"Main setting, 3","mean known runs, AdaDecay",3.10
+"Main setting, 3","mean known runs, AWD",4.81
+"Main setting, 3","mean known runs, SWD",4.19
+"Main setting, 3","mean known runs, CWD",3.75
+"Main setting, Symmetric 20%, 1","more than 25% off, A",2.0
+"Main setting, Symmetric 20%, 1","more than 25% off, B",0.0
+"Main setting, Symmetric 20%, 1","more than 25% off, AWD",0.0
+"Main setting, Symmetric 20%, 1","trial limit, A",35
+"Main setting, Symmetric 20%, 1","trial limit, B",0
+"Main setting, Symmetric 20%, 1","trial limit, AWD",0
+"Main setting, Symmetric 20%, 1","strength limit, A",0
+"Main setting, Symmetric 20%, 1","strength limit, B",0
+"Main setting, Symmetric 20%, 1","strength limit, AWD",0
+"Main setting, Symmetric 20%, 1","mean trials, A",3.94
+"Main setting, Symmetric 20%, 1","mean trials, B",1.71
+"Main setting, Symmetric 20%, 1","mean trials, AdaDecay",1.00
+"Main setting, Symmetric 20%, 1","mean trials, AWD",2.11
+"Main setting, Symmetric 20%, 1","mean trials, SWD",1.72
+"Main setting, Symmetric 20%, 1","mean trials, CWD",1.19
+"Main setting, Symmetric 20%, 1","mean known runs, A",4.94
+"Main setting, Symmetric 20%, 1","mean known runs, B",2.71
+"Main setting, Symmetric 20%, 1","mean known runs, AdaDecay",2.00
+"Main setting, Symmetric 20%, 1","mean known runs, AWD",3.11
+"Main setting, Symmetric 20%, 1","mean known runs, SWD",2.72
+"Main setting, Symmetric 20%, 1","mean known runs, CWD",2.19
+"Main setting, 3","more than 25% off, A",1.6
+"Main setting, 3","more than 25% off, B",3.6
+"Main setting, 3","more than 25% off, AWD",1.6
+"Main setting, 3","trial limit, A",24
+"Main setting, 3","trial limit, B",0
+"Main setting, 3","trial limit, AWD",6
+"Main setting, 3","strength limit, A",0
+"Main setting, 3","strength limit, B",10
+"Main setting, 3","strength limit, AWD",0
+"Main setting, 3","mean trials, A",3.53
+"Main setting, 3","mean trials, B",1.65
+"Main setting, 3","mean trials, AdaDecay",1.09
+"Main setting, 3","mean trials, AWD",1.52
+"Main setting, 3","mean trials, SWD",1.43
+"Main setting, 3","mean trials, CWD",1.39
+"Main setting, 3","mean known runs, A",8.47
+"Main setting, 3","mean known runs, B",4.36
+"Main setting, 3","mean known runs, AdaDecay",3.09
+"Main setting, 3","mean known runs, AWD",4.62
+"Main setting, 3","mean known runs, SWD",4.15
+"Main setting, 3","mean known runs, CWD",3.58
+"Main setting, Class-dependent 20%, 1","more than 25% off, A",0.0
+"Main setting, Class-dependent 20%, 1","more than 25% off, B",0.0
+"Main setting, Class-dependent 20%, 1","more than 25% off, AWD",0.0
+"Main setting, Class-dependent 20%, 1","trial limit, A",24
+"Main setting, Class-dependent 20%, 1","trial limit, B",0
+"Main setting, Class-dependent 20%, 1","trial limit, AWD",0
+"Main setting, Class-dependent 20%, 1","strength limit, A",0
+"Main setting, Class-dependent 20%, 1","strength limit, B",0
+"Main setting, Class-dependent 20%, 1","strength limit, AWD",0
+"Main setting, Class-dependent 20%, 1","mean trials, A",3.68
+"Main setting, Class-dependent 20%, 1","mean trials, B",1.65
+"Main setting, Class-dependent 20%, 1","mean trials, AdaDecay",1.01
+"Main setting, Class-dependent 20%, 1","mean trials, AWD",2.13
+"Main setting, Class-dependent 20%, 1","mean trials, SWD",1.83
+"Main setting, Class-dependent 20%, 1","mean trials, CWD",1.25
+"Main setting, Class-dependent 20%, 1","mean known runs, A",4.68
+"Main setting, Class-dependent 20%, 1","mean known runs, B",2.65
+"Main setting, Class-dependent 20%, 1","mean known runs, AdaDecay",2.01
+"Main setting, Class-dependent 20%, 1","mean known runs, AWD",3.13
+"Main setting, Class-dependent 20%, 1","mean known runs, SWD",2.83
+"Main setting, Class-dependent 20%, 1","mean known runs, CWD",2.25
+"Main setting, 3","more than 25% off, A",0.8
+"Main setting, 3","more than 25% off, B",0.0
+"Main setting, 3","more than 25% off, AWD",0.0
+"Main setting, 3","trial limit, A",23
+"Main setting, 3","trial limit, B",0
+"Main setting, 3","trial limit, AWD",0
+"Main setting, 3","strength limit, A",0
+"Main setting, 3","strength limit, B",2
+"Main setting, 3","strength limit, AWD",0
+"Main setting, 3","mean trials, A",3.33
+"Main setting, 3","mean trials, B",1.68
+"Main setting, 3","mean trials, AdaDecay",1.14
+"Main setting, 3","mean trials, AWD",1.38
+"Main setting, 3","mean trials, SWD",1.41
+"Main setting, 3","mean trials, CWD",1.35
+"Main setting, 3","mean known runs, A",8.01
+"Main setting, 3","mean known runs, B",4.33
+"Main setting, 3","mean known runs, AdaDecay",3.15
+"Main setting, 3","mean known runs, AWD",4.51
+"Main setting, 3","mean known runs, SWD",4.25
+"Main setting, 3","mean known runs, CWD",3.60
+"Main setting, Symmetric 10%, 1","more than 25% off, A",0.4
+"Main setting, Symmetric 10%, 1","more than 25% off, B",0.0
+"Main setting, Symmetric 10%, 1","more than 25% off, AWD",0.0
+"Main setting, Symmetric 10%, 1","trial limit, A",19
+"Main setting, Symmetric 10%, 1","trial limit, B",0
+"Main setting, Symmetric 10%, 1","trial limit, AWD",0
+"Main setting, Symmetric 10%, 1","strength limit, A",0
+"Main setting, Symmetric 10%, 1","strength limit, B",0
+"Main setting, Symmetric 10%, 1","strength limit, AWD",0
+"Main setting, Symmetric 10%, 1","mean trials, A",3.63
+"Main setting, Symmetric 10%, 1","mean trials, B",1.55
+"Main setting, Symmetric 10%, 1","mean trials, AdaDecay",1.00
+"Main setting, Symmetric 10%, 1","mean trials, AWD",2.10
+"Main setting, Symmetric 10%, 1","mean trials, SWD",1.64
+"Main setting, Symmetric 10%, 1","mean trials, CWD",1.29
+"Main setting, Symmetric 10%, 1","mean known runs, A",4.63
+"Main setting, Symmetric 10%, 1","mean known runs, B",2.55
+"Main setting, Symmetric 10%, 1","mean known runs, AdaDecay",2.00
+"Main setting, Symmetric 10%, 1","mean known runs, AWD",3.10
+"Main setting, Symmetric 10%, 1","mean known runs, SWD",2.64
+"Main setting, Symmetric 10%, 1","mean known runs, CWD",2.29
+"Main setting, 3","more than 25% off, A",0.4
+"Main setting, 3","more than 25% off, B",2.4
+"Main setting, 3","more than 25% off, AWD",0.0
+"Main setting, 3","trial limit, A",20
+"Main setting, 3","trial limit, B",0
+"Main setting, 3","trial limit, AWD",2
+"Main setting, 3","strength limit, A",0
+"Main setting, 3","strength limit, B",9
+"Main setting, 3","strength limit, AWD",0
+"Main setting, 3","mean trials, A",3.02
+"Main setting, 3","mean trials, B",1.52
+"Main setting, 3","mean trials, AdaDecay",1.10
+"Main setting, 3","mean trials, AWD",1.42
+"Main setting, 3","mean trials, SWD",1.43
+"Main setting, 3","mean trials, CWD",1.47
+"Main setting, 3","mean known runs, A",7.64
+"Main setting, 3","mean known runs, B",4.08
+"Main setting, 3","mean known runs, AdaDecay",3.10
+"Main setting, 3","mean known runs, AWD",4.52
+"Main setting, 3","mean known runs, SWD",4.07
+"Main setting, 3","mean known runs, CWD",3.75
+"Main setting, Symmetric 40%, 1","more than 25% off, A",2.0
+"Main setting, Symmetric 40%, 1","more than 25% off, B",0.0
+"Main setting, Symmetric 40%, 1","more than 25% off, AWD",0.0
+"Main setting, Symmetric 40%, 1","trial limit, A",61
+"Main setting, Symmetric 40%, 1","trial limit, B",0
+"Main setting, Symmetric 40%, 1","trial limit, AWD",1
+"Main setting, Symmetric 40%, 1","strength limit, A",0
+"Main setting, Symmetric 40%, 1","strength limit, B",0
+"Main setting, Symmetric 40%, 1","strength limit, AWD",0
+"Main setting, Symmetric 40%, 1","mean trials, A",4.50
+"Main setting, Symmetric 40%, 1","mean trials, B",1.96
+"Main setting, Symmetric 40%, 1","mean trials, AdaDecay",1.00
+"Main setting, Symmetric 40%, 1","mean trials, AWD",2.35
+"Main setting, Symmetric 40%, 1","mean trials, SWD",1.87
+"Main setting, Symmetric 40%, 1","mean trials, CWD",1.17
+"Main setting, Symmetric 40%, 1","mean known runs, A",5.50
+"Main setting, Symmetric 40%, 1","mean known runs, B",2.96
+"Main setting, Symmetric 40%, 1","mean known runs, AdaDecay",2.00
+"Main setting, Symmetric 40%, 1","mean known runs, AWD",3.35
+"Main setting, Symmetric 40%, 1","mean known runs, SWD",2.87
+"Main setting, Symmetric 40%, 1","mean known runs, CWD",2.17
+"Main setting, 3","more than 25% off, A",3.2
+"Main setting, 3","more than 25% off, B",9.9
+"Main setting, 3","more than 25% off, AWD",5.2
+"Main setting, 3","trial limit, A",70
+"Main setting, 3","trial limit, B",0
+"Main setting, 3","trial limit, AWD",16
+"Main setting, 3","strength limit, A",0
+"Main setting, 3","strength limit, B",41
+"Main setting, 3","strength limit, AWD",0
+"Main setting, 3","mean trials, A",4.65
+"Main setting, 3","mean trials, B",1.66
+"Main setting, 3","mean trials, AdaDecay",1.13
+"Main setting, 3","mean trials, AWD",1.87
+"Main setting, 3","mean trials, SWD",1.46
+"Main setting, 3","mean trials, CWD",1.38
+"Main setting, 3","mean known runs, A",10.15
+"Main setting, 3","mean known runs, B",4.62
+"Main setting, 3","mean known runs, AdaDecay",3.13
+"Main setting, 3","mean known runs, AWD",5.23
+"Main setting, 3","mean known runs, SWD",4.34
+"Main setting, 3","mean known runs, CWD",3.56
+"Learning rate 0.001, Clean labels, 1","more than 25% off, A",0.0
+"Learning rate 0.001, Clean labels, 1","more than 25% off, B",0.0
+"Learning rate 0.001, Clean labels, 1","more than 25% off, AWD",0.0
+"Learning rate 0.001, Clean labels, 1","trial limit, A",9
+"Learning rate 0.001, Clean labels, 1","trial limit, B",0
+"Learning rate 0.001, Clean labels, 1","trial limit, AWD",0
+"Learning rate 0.001, Clean labels, 1","strength limit, A",0
+"Learning rate 0.001, Clean labels, 1","strength limit, B",0
+"Learning rate 0.001, Clean labels, 1","strength limit, AWD",0
+"Learning rate 0.001, Clean labels, 1","mean trials, A",3.07
+"Learning rate 0.001, Clean labels, 1","mean trials, B",1.67
+"Learning rate 0.001, Clean labels, 1","mean trials, AdaDecay",1.00
+"Learning rate 0.001, Clean labels, 1","mean trials, AWD",1.98
+"Learning rate 0.001, Clean labels, 1","mean trials, SWD",1.58
+"Learning rate 0.001, Clean labels, 1","mean trials, CWD",1.27
+"Learning rate 0.001, Clean labels, 1","mean known runs, A",4.07
+"Learning rate 0.001, Clean labels, 1","mean known runs, B",2.67
+"Learning rate 0.001, Clean labels, 1","mean known runs, AdaDecay",2.00
+"Learning rate 0.001, Clean labels, 1","mean known runs, AWD",2.98
+"Learning rate 0.001, Clean labels, 1","mean known runs, SWD",2.58
+"Learning rate 0.001, Clean labels, 1","mean known runs, CWD",2.27
+"Learning rate 0.001, 3","more than 25% off, A",0.4
+"Learning rate 0.001, 3","more than 25% off, B",0.4
+"Learning rate 0.001, 3","more than 25% off, AWD",0.0
+"Learning rate 0.001, 3","trial limit, A",5
+"Learning rate 0.001, 3","trial limit, B",0
+"Learning rate 0.001, 3","trial limit, AWD",0
+"Learning rate 0.001, 3","strength limit, A",0
+"Learning rate 0.001, 3","strength limit, B",3
+"Learning rate 0.001, 3","strength limit, AWD",0
+"Learning rate 0.001, 3","mean trials, A",2.79
+"Learning rate 0.001, 3","mean trials, B",1.44
+"Learning rate 0.001, 3","mean trials, AdaDecay",1.00
+"Learning rate 0.001, 3","mean trials, AWD",1.54
+"Learning rate 0.001, 3","mean trials, SWD",1.42
+"Learning rate 0.001, 3","mean trials, CWD",1.37
+"Learning rate 0.001, 3","mean known runs, A",6.86
+"Learning rate 0.001, 3","mean known runs, B",4.11
+"Learning rate 0.001, 3","mean known runs, AdaDecay",3.00
+"Learning rate 0.001, 3","mean known runs, AWD",4.52
+"Learning rate 0.001, 3","mean known runs, SWD",4.00
+"Learning rate 0.001, 3","mean known runs, CWD",3.64
+"Learning rate 0.001, Symmetric 20%, 1","more than 25% off, A",0.0
+"Learning rate 0.001, Symmetric 20%, 1","more than 25% off, B",0.0
+"Learning rate 0.001, Symmetric 20%, 1","more than 25% off, AWD",0.0
+"Learning rate 0.001, Symmetric 20%, 1","trial limit, A",22
+"Learning rate 0.001, Symmetric 20%, 1","trial limit, B",0
+"Learning rate 0.001, Symmetric 20%, 1","trial limit, AWD",0
+"Learning rate 0.001, Symmetric 20%, 1","strength limit, A",0
+"Learning rate 0.001, Symmetric 20%, 1","strength limit, B",0
+"Learning rate 0.001, Symmetric 20%, 1","strength limit, AWD",0
+"Learning rate 0.001, Symmetric 20%, 1","mean trials, A",3.54
+"Learning rate 0.001, Symmetric 20%, 1","mean trials, B",1.40
+"Learning rate 0.001, Symmetric 20%, 1","mean trials, AdaDecay",1.00
+"Learning rate 0.001, Symmetric 20%, 1","mean trials, AWD",2.03
+"Learning rate 0.001, Symmetric 20%, 1","mean trials, SWD",1.66
+"Learning rate 0.001, Symmetric 20%, 1","mean trials, CWD",1.20
+"Learning rate 0.001, Symmetric 20%, 1","mean known runs, A",4.54
+"Learning rate 0.001, Symmetric 20%, 1","mean known runs, B",2.40
+"Learning rate 0.001, Symmetric 20%, 1","mean known runs, AdaDecay",2.00
+"Learning rate 0.001, Symmetric 20%, 1","mean known runs, AWD",3.03
+"Learning rate 0.001, Symmetric 20%, 1","mean known runs, SWD",2.66
+"Learning rate 0.001, Symmetric 20%, 1","mean known runs, CWD",2.20
+"Learning rate 0.001, 3","more than 25% off, A",0.4
+"Learning rate 0.001, 3","more than 25% off, B",0.4
+"Learning rate 0.001, 3","more than 25% off, AWD",0.0
+"Learning rate 0.001, 3","trial limit, A",26
+"Learning rate 0.001, 3","trial limit, B",0
+"Learning rate 0.001, 3","trial limit, AWD",0
+"Learning rate 0.001, 3","strength limit, A",0
+"Learning rate 0.001, 3","strength limit, B",8
+"Learning rate 0.001, 3","strength limit, AWD",0
+"Learning rate 0.001, 3","mean trials, A",3.56
+"Learning rate 0.001, 3","mean trials, B",1.50
+"Learning rate 0.001, 3","mean trials, AdaDecay",1.02
+"Learning rate 0.001, 3","mean trials, AWD",1.50
+"Learning rate 0.001, 3","mean trials, SWD",1.43
+"Learning rate 0.001, 3","mean trials, CWD",1.31
+"Learning rate 0.001, 3","mean known runs, A",8.10
+"Learning rate 0.001, 3","mean known runs, B",3.90
+"Learning rate 0.001, 3","mean known runs, AdaDecay",3.02
+"Learning rate 0.001, 3","mean known runs, AWD",4.52
+"Learning rate 0.001, 3","mean known runs, SWD",4.09
+"Learning rate 0.001, 3","mean known runs, CWD",3.52
+"Network [256, 128], Clean labels, 1","more than 25% off, A",0.8
+"Network [256, 128], Clean labels, 1","more than 25% off, B",0.0
+"Network [256, 128], Clean labels, 1","more than 25% off, AWD",3.6
+"Network [256, 128], Clean labels, 1","trial limit, A",31
+"Network [256, 128], Clean labels, 1","trial limit, B",1
+"Network [256, 128], Clean labels, 1","trial limit, AWD",0
+"Network [256, 128], Clean labels, 1","strength limit, A",0
+"Network [256, 128], Clean labels, 1","strength limit, B",0
+"Network [256, 128], Clean labels, 1","strength limit, AWD",9
+"Network [256, 128], Clean labels, 1","mean trials, A",4.05
+"Network [256, 128], Clean labels, 1","mean trials, B",2.16
+"Network [256, 128], Clean labels, 1","mean trials, AdaDecay",1.00
+"Network [256, 128], Clean labels, 1","mean trials, AWD",2.57
+"Network [256, 128], Clean labels, 1","mean trials, SWD",1.51
+"Network [256, 128], Clean labels, 1","mean trials, CWD",1.17
+"Network [256, 128], Clean labels, 1","mean known runs, A",5.05
+"Network [256, 128], Clean labels, 1","mean known runs, B",3.16
+"Network [256, 128], Clean labels, 1","mean known runs, AdaDecay",2.00
+"Network [256, 128], Clean labels, 1","mean known runs, AWD",3.57
+"Network [256, 128], Clean labels, 1","mean known runs, SWD",2.51
+"Network [256, 128], Clean labels, 1","mean known runs, CWD",2.17
+"Network [256, 128], 3","more than 25% off, A",0.4
+"Network [256, 128], 3","more than 25% off, B",2.4
+"Network [256, 128], 3","more than 25% off, AWD",7.1
+"Network [256, 128], 3","trial limit, A",11
+"Network [256, 128], 3","trial limit, B",3
+"Network [256, 128], 3","trial limit, AWD",0
+"Network [256, 128], 3","strength limit, A",0
+"Network [256, 128], 3","strength limit, B",7
+"Network [256, 128], 3","strength limit, AWD",18
+"Network [256, 128], 3","mean trials, A",2.88
+"Network [256, 128], 3","mean trials, B",2.08
+"Network [256, 128], 3","mean trials, AdaDecay",1.09
+"Network [256, 128], 3","mean trials, AWD",1.36
+"Network [256, 128], 3","mean trials, SWD",1.43
+"Network [256, 128], 3","mean trials, CWD",1.25
+"Network [256, 128], 3","mean known runs, A",7.93
+"Network [256, 128], 3","mean known runs, B",5.25
+"Network [256, 128], 3","mean known runs, AdaDecay",3.09
+"Network [256, 128], 3","mean known runs, AWD",4.93
+"Network [256, 128], 3","mean known runs, SWD",3.94
+"Network [256, 128], 3","mean known runs, CWD",3.42
+"Network [256, 128], Symmetric 20%, 1","more than 25% off, A",0.8
+"Network [256, 128], Symmetric 20%, 1","more than 25% off, B",0.0
+"Network [256, 128], Symmetric 20%, 1","more than 25% off, AWD",0.0
+"Network [256, 128], Symmetric 20%, 1","trial limit, A",35
+"Network [256, 128], Symmetric 20%, 1","trial limit, B",0
+"Network [256, 128], Symmetric 20%, 1","trial limit, AWD",1
+"Network [256, 128], Symmetric 20%, 1","strength limit, A",0
+"Network [256, 128], Symmetric 20%, 1","strength limit, B",0
+"Network [256, 128], Symmetric 20%, 1","strength limit, AWD",0
+"Network [256, 128], Symmetric 20%, 1","mean trials, A",4.20
+"Network [256, 128], Symmetric 20%, 1","mean trials, B",1.69
+"Network [256, 128], Symmetric 20%, 1","mean trials, AdaDecay",1.01
+"Network [256, 128], Symmetric 20%, 1","mean trials, AWD",2.46
+"Network [256, 128], Symmetric 20%, 1","mean trials, SWD",1.47
+"Network [256, 128], Symmetric 20%, 1","mean trials, CWD",1.06
+"Network [256, 128], Symmetric 20%, 1","mean known runs, A",5.20
+"Network [256, 128], Symmetric 20%, 1","mean known runs, B",2.69
+"Network [256, 128], Symmetric 20%, 1","mean known runs, AdaDecay",2.01
+"Network [256, 128], Symmetric 20%, 1","mean known runs, AWD",3.46
+"Network [256, 128], Symmetric 20%, 1","mean known runs, SWD",2.47
+"Network [256, 128], Symmetric 20%, 1","mean known runs, CWD",2.06
+"Network [256, 128], 3","more than 25% off, A",1.2
+"Network [256, 128], 3","more than 25% off, B",2.4
+"Network [256, 128], 3","more than 25% off, AWD",1.6
+"Network [256, 128], 3","trial limit, A",34
+"Network [256, 128], 3","trial limit, B",0
+"Network [256, 128], 3","trial limit, AWD",8
+"Network [256, 128], 3","strength limit, A",0
+"Network [256, 128], 3","strength limit, B",9
+"Network [256, 128], 3","strength limit, AWD",0
+"Network [256, 128], 3","mean trials, A",3.78
+"Network [256, 128], 3","mean trials, B",1.81
+"Network [256, 128], 3","mean trials, AdaDecay",1.10
+"Network [256, 128], 3","mean trials, AWD",1.62
+"Network [256, 128], 3","mean trials, SWD",1.39
+"Network [256, 128], 3","mean trials, CWD",1.18
+"Network [256, 128], 3","mean known runs, A",8.98
+"Network [256, 128], 3","mean known runs, B",4.50
+"Network [256, 128], 3","mean known runs, AdaDecay",3.10
+"Network [256, 128], 3","mean known runs, AWD",5.08
+"Network [256, 128], 3","mean known runs, SWD",3.86
+"Network [256, 128], 3","mean known runs, CWD",3.24

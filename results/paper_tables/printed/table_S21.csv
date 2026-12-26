@@ -1,0 +1,79 @@
+row,column,value
+"Four conditions for R as a simple reference, one-sided t tests, Above 0: R minus its own last weights, noisy",mean,0.63
+"Four conditions for R as a simple reference, one-sided t tests, Above 0: R minus its own last weights, noisy",95% interval,"[0.39, 0.87]"
+"Four conditions for R as a simple reference, one-sided t tests, Above 0: R minus its own last weights, noisy",positive,24/28
+"Four conditions for R as a simple reference, one-sided t tests, Above 0: R minus its own last weights, noisy",90% t interval,"[0.42, 0.85]"
+"Four conditions for R as a simple reference, one-sided t tests, Above 0: R minus its own last weights, noisy",p,1.6e-5
+"Four conditions for R as a simple reference, one-sided t tests, Above 0: R minus its own last weights, noisy",result,met
+"Four conditions for R as a simple reference, one-sided t tests, Above 0: R minus the same with cross-entropy, noisy",mean,0.83
+"Four conditions for R as a simple reference, one-sided t tests, Above 0: R minus the same with cross-entropy, noisy",95% interval,"[0.23, 1.59]"
+"Four conditions for R as a simple reference, one-sided t tests, Above 0: R minus the same with cross-entropy, noisy",positive,22/28
+"Four conditions for R as a simple reference, one-sided t tests, Above 0: R minus the same with cross-entropy, noisy",90% t interval,"[0.23, 1.44]"
+"Four conditions for R as a simple reference, one-sided t tests, Above 0: R minus the same with cross-entropy, noisy",p,0.013
+"Four conditions for R as a simple reference, one-sided t tests, Above 0: R minus the same with cross-entropy, noisy",result,met
+"Four conditions for R as a simple reference, one-sided t tests, Above -0.5: R minus averaged searched constant, clean",mean,-1.24
+"Four conditions for R as a simple reference, one-sided t tests, Above -0.5: R minus averaged searched constant, clean",95% interval,"[-2.12, -0.52]"
+"Four conditions for R as a simple reference, one-sided t tests, Above -0.5: R minus averaged searched constant, clean",positive,5/28
+"Four conditions for R as a simple reference, one-sided t tests, Above -0.5: R minus averaged searched constant, clean",90% t interval,"[-1.96, -0.52]"
+"Four conditions for R as a simple reference, one-sided t tests, Above -0.5: R minus averaged searched constant, clean",p,0.955
+"Four conditions for R as a simple reference, one-sided t tests, Above -0.5: R minus averaged searched constant, clean",result,not met
+"Four conditions for R as a simple reference, one-sided t tests, Above -0.5: R minus averaged searched constant, noisy",mean,-0.67
+"Four conditions for R as a simple reference, one-sided t tests, Above -0.5: R minus averaged searched constant, noisy",95% interval,"[-1.25, -0.14]"
+"Four conditions for R as a simple reference, one-sided t tests, Above -0.5: R minus averaged searched constant, noisy",positive,11/28
+"Four conditions for R as a simple reference, one-sided t tests, Above -0.5: R minus averaged searched constant, noisy",90% t interval,"[-1.16, -0.18]"
+"Four conditions for R as a simple reference, one-sided t tests, Above -0.5: R minus averaged searched constant, noisy",p,0.717
+"Four conditions for R as a simple reference, one-sided t tests, Above -0.5: R minus averaged searched constant, noisy",result,not met
+"R minus networks with their last weights, sign-flip tests with raw p, no claim, Jointly searched constant, clean",mean,-0.74
+"R minus networks with their last weights, sign-flip tests with raw p, no claim, Jointly searched constant, clean",95% interval,"[-1.59, -0.03]"
+"R minus networks with their last weights, sign-flip tests with raw p, no claim, Jointly searched constant, clean",positive,11/28
+"R minus networks with their last weights, sign-flip tests with raw p, no claim, Jointly searched constant, clean",p,0.085
+"R minus networks with their last weights, sign-flip tests with raw p, no claim, Jointly searched constant, noisy",mean,0.30
+"R minus networks with their last weights, sign-flip tests with raw p, no claim, Jointly searched constant, noisy",95% interval,"[-0.24, 0.81]"
+"R minus networks with their last weights, sign-flip tests with raw p, no claim, Jointly searched constant, noisy",positive,18/28
+"R minus networks with their last weights, sign-flip tests with raw p, no claim, Jointly searched constant, noisy",p,0.292
+"R minus networks with their last weights, sign-flip tests with raw p, no claim, Rule A, preset settings, clean",mean,-0.01
+"R minus networks with their last weights, sign-flip tests with raw p, no claim, Rule A, preset settings, clean",95% interval,"[-0.45, 0.36]"
+"R minus networks with their last weights, sign-flip tests with raw p, no claim, Rule A, preset settings, clean",positive,14/28
+"R minus networks with their last weights, sign-flip tests with raw p, no claim, Rule A, preset settings, clean",p,0.977
+"R minus networks with their last weights, sign-flip tests with raw p, no claim, Rule A, preset settings, noisy",mean,1.19
+"R minus networks with their last weights, sign-flip tests with raw p, no claim, Rule A, preset settings, noisy",95% interval,"[0.74, 1.64]"
+"R minus networks with their last weights, sign-flip tests with raw p, no claim, Rule A, preset settings, noisy",positive,23/28
+"R minus networks with their last weights, sign-flip tests with raw p, no claim, Rule A, preset settings, noisy",p,2.3e-5
+"R minus networks with their last weights, sign-flip tests with raw p, no claim, Rule B, preset settings, clean",mean,1.06
+"R minus networks with their last weights, sign-flip tests with raw p, no claim, Rule B, preset settings, clean",95% interval,"[0.55, 1.64]"
+"R minus networks with their last weights, sign-flip tests with raw p, no claim, Rule B, preset settings, clean",positive,24/28
+"R minus networks with their last weights, sign-flip tests with raw p, no claim, Rule B, preset settings, clean",p,4.0e-5
+"R minus networks with their last weights, sign-flip tests with raw p, no claim, Rule B, preset settings, noisy",mean,1.53
+"R minus networks with their last weights, sign-flip tests with raw p, no claim, Rule B, preset settings, noisy",95% interval,"[1.11, 1.98]"
+"R minus networks with their last weights, sign-flip tests with raw p, no claim, Rule B, preset settings, noisy",positive,27/28
+"R minus networks with their last weights, sign-flip tests with raw p, no claim, Rule B, preset settings, noisy",p,6.0e-8
+"Averaged weights minus the last weights of the same training, descriptive, No decay, clean",mean,0.38
+"Averaged weights minus the last weights of the same training, descriptive, No decay, clean",95% interval,"[0.21, 0.55]"
+"Averaged weights minus the last weights of the same training, descriptive, No decay, clean",positive,23/28
+"Averaged weights minus the last weights of the same training, descriptive, No decay, noisy",mean,0.95
+"Averaged weights minus the last weights of the same training, descriptive, No decay, noisy",95% interval,"[0.70, 1.20]"
+"Averaged weights minus the last weights of the same training, descriptive, No decay, noisy",positive,27/28
+"Averaged weights minus the last weights of the same training, descriptive, Constant 1, clean",mean,0.44
+"Averaged weights minus the last weights of the same training, descriptive, Constant 1, clean",95% interval,"[0.28, 0.61]"
+"Averaged weights minus the last weights of the same training, descriptive, Constant 1, clean",positive,23/28
+"Averaged weights minus the last weights of the same training, descriptive, Constant 1, noisy",mean,0.93
+"Averaged weights minus the last weights of the same training, descriptive, Constant 1, noisy",95% interval,"[0.69, 1.17]"
+"Averaged weights minus the last weights of the same training, descriptive, Constant 1, noisy",positive,26/28
+"Averaged weights minus the last weights of the same training, descriptive, Rule A, preset settings, clean",mean,0.50
+"Averaged weights minus the last weights of the same training, descriptive, Rule A, preset settings, clean",95% interval,"[0.38, 0.64]"
+"Averaged weights minus the last weights of the same training, descriptive, Rule A, preset settings, clean",positive,26/28
+"Averaged weights minus the last weights of the same training, descriptive, Rule A, preset settings, noisy",mean,1.02
+"Averaged weights minus the last weights of the same training, descriptive, Rule A, preset settings, noisy",95% interval,"[0.83, 1.20]"
+"Averaged weights minus the last weights of the same training, descriptive, Rule A, preset settings, noisy",positive,28/28
+"Averaged weights minus the last weights of the same training, descriptive, Rule B, preset settings, clean",mean,0.47
+"Averaged weights minus the last weights of the same training, descriptive, Rule B, preset settings, clean",95% interval,"[0.31, 0.62]"
+"Averaged weights minus the last weights of the same training, descriptive, Rule B, preset settings, clean",positive,26/28
+"Averaged weights minus the last weights of the same training, descriptive, Rule B, preset settings, noisy",mean,0.98
+"Averaged weights minus the last weights of the same training, descriptive, Rule B, preset settings, noisy",95% interval,"[0.79, 1.17]"
+"Averaged weights minus the last weights of the same training, descriptive, Rule B, preset settings, noisy",positive,28/28
+"Averaged weights minus the last weights of the same training, descriptive, Jointly searched constant, clean",mean,0.36
+"Averaged weights minus the last weights of the same training, descriptive, Jointly searched constant, clean",95% interval,"[0.22, 0.54]"
+"Averaged weights minus the last weights of the same training, descriptive, Jointly searched constant, clean",positive,25/28
+"Averaged weights minus the last weights of the same training, descriptive, Jointly searched constant, noisy",mean,0.85
+"Averaged weights minus the last weights of the same training, descriptive, Jointly searched constant, noisy",95% interval,"[0.64, 1.07]"
+"Averaged weights minus the last weights of the same training, descriptive, Jointly searched constant, noisy",positive,27/28

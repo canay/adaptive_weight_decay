@@ -1,24 +1,20 @@
-# Third-party notices
+# Code and data by others
 
-The repository MIT license applies to original project code and original
-experiment result artifacts. It does not replace dataset or dependency licenses.
+The MIT license of this repository covers the original code and the original result files. It does not replace the licenses below.
 
-## Benchmark datasets
+## Data
 
-The eight redistributed UCI-derived tabular datasets retain CC BY 4.0.
-Their creators, source links, and transformations are listed in [DATA.md](DATA.md).
-Phoneme, Fashion-MNIST images, and Electricity raw data are not redistributed.
+Eight processed data sets of the earlier experiments keep the license CC BY 4.0 of their sources; [DATA.md](DATA.md) names creators, links, and changes. The data of the main experiment, Phoneme, Fashion-MNIST, CIFAR-10, CIFAR-10N, and the Electricity stream are not redistributed.
 
-## Constrained Parameter Regularization (CPR)
+## Code in this repository
 
-`src/tuning/vendor/pytorch_cpr/` contains the frozen upstream CPR implementation
-used by the tuning experiment. It retains its Apache License 2.0, reproduced in
-[`src/tuning/vendor/CPR_LICENSE`](src/tuning/vendor/CPR_LICENSE).
-The vendored files are unmodified. The compatibility subclass in `src/tuning/core.py`
-adapts a renamed PyTorch health-check method; it does not change CPR arithmetic.
+| Folder | Content | License |
+|---|---|---|
+| `src/tuning/vendor/pytorch_cpr/` | Constrained Parameter Regularization (CPR), unmodified files of the official implementation | Apache License 2.0, `src/tuning/vendor/CPR_LICENSE` |
+| `protocol_code/vendor/adamp/` | adamp 0.3.0, unmodified files of the official source distribution | MIT, `protocol_code/vendor/adamp/LICENSE` |
 
-## External dependencies
+A subclass in `src/tuning/core.py` adapts a renamed method of PyTorch for CPR and does not change its arithmetic.
 
-NumPy, pandas, SciPy, scikit-learn, PyTorch, torchvision, matplotlib, psutil, and
-AdamP are external dependencies, not copied distributions. Obtain them from
-their official projects/package indexes under their respective licenses.
+## Packages that you install
+
+Python, PyTorch, torchvision, NumPy, SciPy, pandas, scikit-learn, matplotlib, psutil, and Pillow are not copied here. Obtain them from their official sources under their own licenses.

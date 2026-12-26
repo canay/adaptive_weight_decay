@@ -10,7 +10,7 @@ from reproduce import ROOT, scientific_functions, read_json
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--download", action="store_true", required=True,
-                        help="Explicitly download OpenML 1489; review its source terms first")
+                        help="Explicitly download OpenML 1489; read its source terms first")
     parser.add_argument("--output", type=Path, default=ROOT / "reproduced/phoneme")
     args = parser.parse_args()
     from sklearn.datasets import fetch_openml

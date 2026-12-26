@@ -20,7 +20,7 @@ TASK_LABEL = {"adult": "Adult", "bank": "Bank", "digits": "Digits", "phoneme": "
 # separable in grayscale and under deuteranopia.
 PARETO_MARKERS = {"no decay": "o", "median fixed": "s", "AdaDecay": "^",
                   "validation tuning": "P", "oracle (non-deployable)": "D"}
-# The review copy places the regime figure at the text width, 390 TeX points.
+# The regime figure is drawn for a text width of 390 TeX points.
 PRINT_WIDTH_IN = 390 / 72.27
 PRINT_PT = 7.0
 
@@ -69,7 +69,7 @@ def main():
     # The x value counts training runs spent on decay selection. The oracle is
     # the best of the seven fixed-grid runs, so it spends seven; validation
     # tuning sweeps the grid on a held-out split and then retrains once, so it
-    # spends eight (author decision, 2026-10-09).
+    # spends eight.
     pts = [("no decay", 1, cell_pool(df, names, 0.0), "#7f8c8d"),
            ("median fixed", 1, pm("median"), "#7fcdbb"),
            ("AdaDecay", 1, pm("adadecay"), "#9b59b6"),
@@ -88,7 +88,7 @@ def main():
         ax.scatter([cost], [acc], s=160 if is_controller else 90, color=c, marker=mk, zorder=3, label=lab)
     # The figure prints at the column width (about 0.70 of its drawn width), so
     # 10.6 pt ticks and legend print near 7.4 pt: every size is 1.4 pt below the
-    # earlier set, one printed point (author request, 2026-09-30).
+    # earlier set, one printed point.
     ax.set_xlabel("training runs spent on decay selection (cost)", fontsize=11.1)
     ax.set_ylabel("pooled test accuracy (18 task variants)", fontsize=11.1)
     ax.set_xticks([1, 7, 8])
@@ -103,7 +103,7 @@ def main():
     noisy = [f"{t}_n20" for t in TAB]
 
     # Every text uses one size, fitted so that it prints at the 7 pt floor at
-    # the single-column text width (author request, 2026-10-27).
+    # the single-column text width.
     def draw_regime(fs):
         fig, axes = plt.subplots(1, 2, figsize=(6.9, 3.3), sharey=True)
         handles = labels = None

@@ -1,0 +1,33 @@
+row,column,value
+Preset settings,"0%, mean",-0.82
+Preset settings,"0%, 95% interval","[-1.68, -0.10]"
+Preset settings,"10%, mean",-0.19
+Preset settings,"10%, 95% interval","[-0.96, 0.60]"
+Preset settings,"20%, mean",0.81
+Preset settings,"20%, 95% interval","[-0.05, 1.86]"
+Preset settings,"40%, mean",1.71
+Preset settings,"40%, 95% interval","[0.50, 3.36]"
+Joint search,"0%, mean",-0.07
+Joint search,"0%, 95% interval","[-0.27, 0.07]"
+Joint search,"10%, mean",0.10
+Joint search,"10%, 95% interval","[-0.04, 0.25]"
+Joint search,"20%, mean",0.10
+Joint search,"20%, 95% interval","[-0.15, 0.36]"
+Joint search,"40%, mean",-0.06
+Joint search,"40%, 95% interval","[-0.93, 0.67]"
+Target level 1,"0%, mean",-0.09
+Target level 1,"0%, 95% interval","[-0.18, 0.00]"
+Target level 1,"10%, mean",-0.06
+Target level 1,"10%, 95% interval","[-0.17, 0.06]"
+Target level 1,"20%, mean",-0.03
+Target level 1,"20%, 95% interval","[-0.27, 0.22]"
+Target level 1,"40%, mean",-0.26
+Target level 1,"40%, 95% interval","[-0.93, 0.33]"
+Target level 3,"0%, mean",-0.81
+Target level 3,"0%, 95% interval","[-1.33, -0.38]"
+Target level 3,"10%, mean",-0.79
+Target level 3,"10%, 95% interval","[-1.40, -0.31]"
+Target level 3,"20%, mean",-1.03
+Target level 3,"20%, 95% interval","[-1.85, -0.29]"
+Target level 3,"40%, mean",-4.00
+Target level 3,"40%, 95% interval","[-6.17, -1.93]"

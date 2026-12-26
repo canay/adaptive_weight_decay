@@ -1,0 +1,7 @@
+condition,after joint search,Holm p,toward the target,Holm p,"level 1, clean, %","level 1, noisy, %","level 3, clean, %","level 3, noisy, %","largest deviation, %"
+Symmetric 20% (main),smaller,0.00015,smaller,3.1e-6,97.2,92.5,94.4,92.1,60
+Class-dependent 20%,not shown,0.073,smaller,0.00029,97.2,96.4,94.4,96.0,52
+Symmetric 10%,not shown,0.068,smaller,0.019,97.2,98.4,94.4,93.3,63
+Symmetric 40%,smaller,0.00052,smaller,0.00034,97.2,89.3,94.4,77.4,67
+Learning rate 0.001,not run,,smaller,1.7e-5,99.2,98.0,98.8,93.7,41
+"Network [256, 128]",not run,,smaller,1.7e-5,92.5,93.7,89.7,89.3,91

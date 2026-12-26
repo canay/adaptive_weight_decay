@@ -1,0 +1,8 @@
+arm,tabular_rows,fashion_mnist_rows,total
+fixed,630,30,660
+ctrlA,90,6,96
+ctrlB,90,6,96
+adadecay_regime,90,6,96
+ctrlBpp,90,0,90
+valtuned,90,0,90
+total,1080,48,1128

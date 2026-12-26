@@ -1,0 +1,39 @@
+{
+ "archived": {
+  "code/common6.py": "ccf020997e598007caf7ff182e236f842878d385ec6c60e04432ca2a31b6241d",
+  "code/q1_suite.py": "bd780810084909e69baeeec78bce979c215905f66a9eab8487962bd36cc938d1",
+  "code/run_experiments_audit.py": "48852d2e3d24a96faef032396064f6d3c9dc87c8ac3672f0d65bbf8a0e06f547",
+  "code/run_streaming_drift.py": "c34172d1161104e1ef7f8e73e9622e232a53e8c65bdd3cd314b5a005431445ae",
+  "experiments/2026-08-26_fashion_mnist_layer/src/run_fashion.py": "4cca84d13ccd65bd3f19007d526bf4245e579e9ef24ab536a36d831f8481b721",
+  "experiments/2026-08-26_locked_confirmatory_matrix/src/run_confirmatory.py": "5ef2a4466d52edf5d5aac7f402f40950b289cd34b03037cc3cdd5e275f309854",
+  "experiments/2026-08-26_strong_baseline_fidelity/src/strong_baseline_fidelity.py": "323ac9c756fc29f6bf96844609afc7c7cef926812d9ced534f3b375c98dee58e",
+  "experiments/2026-09-04_equal_update_budget_factorial/freeze.json": "b74c81325b721f08e2a1d29c667d82ebdfe70acafd8c7ec516f5ee5c35beb3b7",
+  "experiments/2026-09-04_method_specific_search/freeze.json": "58aec8c8bfa141e9a8516b184fd0bc7392e8d14594cbcd71e7dc5b68b8dbbe41",
+  "experiments/2026-09-04_method_specific_search/outputs/main/SELECTION.json": "28d8b7dac1bc58987604be2223c1205c7b0dac270b1ae0d1a1898c69dc11da7f"
+ },
+ "code": {
+  "compare.py": "f81c6a72db79d529942caca1911187755996a8665d9e888eadc74ac2cacc8171",
+  "repeat.py": "211eed56e4002d3aebe2cecc7accf349b9c2469e6a7294d4c638775fbe7c8c8f",
+  "run.py": "fb70fd86f64bb13c7a4e2e9f115dc0bee0e3b7a2cc22522afcf140895f05c8a8",
+  "run_repeats.py": "8836fc7bd4303f9a07668d323550e2a3bb3e3a4b362de3c5b19b2dd3bff9fde9",
+  "scaling_scan.py": "a52343694c7d565e43696f83dfb1ad6cbd05f7c4c52eec1ec920667c030ec426",
+  "stream_check2.py": "c7de0ba88402f8af4b808001a46214d56c55381faa16e13ff49a0117628c5bc6",
+  "stream_scan.py": "095ac56407b336afe624e5a58e74188de0ede4f0b71ab82eed99ce0b22bd8763"
+ },
+ "environment": {
+  "cpu": "Intel(R) Xeon(R) Platinum 8480+",
+  "image": "69f008909c3d2105e8779e2aac5ab65b4d93975a7070aaeb17af1ac9109cda82",
+  "instructions": "AVX512",
+  "machine": "x86_64",
+  "numpy": "2.3.5",
+  "python": "3.12.12",
+  "system": "Linux",
+  "torch": "2.11.0+cpu"
+ },
+ "first_started_at": "2026-12-22T10:32:05+03:00",
+ "image_digest_file": "e31de3e9adeeeae452af929f3fe5aae45de4e899f129a583afb3a5bc0faf33d7",
+ "limit": 0,
+ "lock": "b5ee061976696a2b39328a1037205fadeaa922e21e1792efd43a507bf81e7f98",
+ "lock_published": "b5ee061976696a2b39328a1037205fadeaa922e21e1792efd43a507bf81e7f98",
+ "role": "repeats"
+}

@@ -1,0 +1,291 @@
+row,column,value
+"Clean labels, Constant, preset",accuracy,94.55
+"Clean labels, Constant, preset",SD,0.09
+"Clean labels, Constant, preset",calibration error,0.037
+"Clean labels, Constant, preset",decay over target by seed,"1.00, 1.00, 1.00"
+"Clean labels, A, preset",accuracy,94.62
+"Clean labels, A, preset",SD,0.09
+"Clean labels, A, preset",calibration error,0.039
+"Clean labels, A, preset",decay over target by seed,"0.81, 0.82, 0.83"
+"Clean labels, B, preset",accuracy,94.11
+"Clean labels, B, preset",SD,0.15
+"Clean labels, B, preset",calibration error,0.025
+"Clean labels, B, preset",decay over target by seed,"4.19, 3.95, 4.30"
+"Clean labels, AdaDecay, preset",accuracy,94.17
+"Clean labels, AdaDecay, preset",SD,0.28
+"Clean labels, AdaDecay, preset",calibration error,0.040
+"Clean labels, AdaDecay, preset",decay over target by seed,"0.81, 0.81, 0.81"
+"Clean labels, AWD, preset",accuracy,93.40
+"Clean labels, AWD, preset",SD,0.22
+"Clean labels, AWD, preset",calibration error,0.053
+"Clean labels, AWD, preset",decay over target by seed,"0.00, 0.00, 0.00"
+"Clean labels, SWD, preset",accuracy,94.58
+"Clean labels, SWD, preset",SD,0.09
+"Clean labels, SWD, preset",calibration error,0.037
+"Clean labels, SWD, preset",decay over target by seed,"0.57, 0.58, 0.57"
+"Clean labels, CWD, preset",accuracy,94.56
+"Clean labels, CWD, preset",SD,0.20
+"Clean labels, CWD, preset",calibration error,0.039
+"Clean labels, CWD, preset",decay over target by seed,"0.48, 0.48, 0.48"
+"Clean labels, Constant, reference",accuracy,94.55
+"Clean labels, Constant, reference",SD,0.09
+"Clean labels, Constant, reference",calibration error,0.037
+"Clean labels, Constant, reference",decay over target by seed,"1.00, 1.00, 1.00"
+"Clean labels, Constant, reference",strength by seed,1
+"Clean labels, A, tuned",accuracy,94.51
+"Clean labels, A, tuned",SD,0.11
+"Clean labels, A, tuned",calibration error,0.040
+"Clean labels, A, tuned",decay over target by seed,"0.99, 1.01, 1.02"
+"Clean labels, A, tuned",strength by seed,"1.69, 1.69, 1.69"
+"Clean labels, B, tuned",accuracy,94.65
+"Clean labels, B, tuned",SD,0.04
+"Clean labels, B, tuned",calibration error,0.033
+"Clean labels, B, tuned",decay over target by seed,"0.96, 1.00, 0.96"
+"Clean labels, B, tuned",strength by seed,"0.108, 0.118, 0.108"
+"Clean labels, AdaDecay, tuned",accuracy,94.40
+"Clean labels, AdaDecay, tuned",SD,0.04
+"Clean labels, AdaDecay, tuned",calibration error,0.038
+"Clean labels, AdaDecay, tuned",decay over target by seed,"1.00, 1.00, 1.00"
+"Clean labels, AdaDecay, tuned",strength by seed,"1.23, 1.23, 1.23"
+"Clean labels, AWD, tuned",accuracy,94.22
+"Clean labels, AWD, tuned",SD,0.25
+"Clean labels, AWD, tuned",calibration error,0.045
+"Clean labels, AWD, tuned",decay over target by seed,"0.33, 0.27, 0.30"
+"Clean labels, AWD, tuned",strength by seed,"12.7, 12.7, 12.7"
+"Clean labels, SWD, tuned",accuracy,94.52
+"Clean labels, SWD, tuned",SD,0.16
+"Clean labels, SWD, tuned",calibration error,0.037
+"Clean labels, SWD, tuned",decay over target by seed,"1.00, 1.03, 1.02"
+"Clean labels, SWD, tuned",strength by seed,"0.00113, 0.00113, 0.00113"
+"Clean labels, CWD, tuned",accuracy,94.66
+"Clean labels, CWD, tuned",SD,0.17
+"Clean labels, CWD, tuned",calibration error,0.036
+"Clean labels, CWD, tuned",decay over target by seed,"0.99, 0.99, 0.99"
+"Clean labels, CWD, tuned",strength by seed,"2.08, 2.08, 2.08"
+"Clean labels, A, exact",accuracy,94.51
+"Clean labels, A, exact",SD,0.21
+"Clean labels, A, exact",calibration error,0.040
+"Clean labels, A, exact",decay over target by seed,"1.00, 1.00, 1.00"
+"Clean labels, B, exact",accuracy,94.54
+"Clean labels, B, exact",SD,0.17
+"Clean labels, B, exact",calibration error,0.034
+"Clean labels, B, exact",decay over target by seed,"1.00, 1.00, 1.00"
+"Clean labels, No decay, last epoch",accuracy,93.61
+"Clean labels, No decay, last epoch",SD,0.18
+"Clean labels, No decay, last epoch",calibration error,0.051
+"Clean labels, No decay, last epoch",decay over target by seed,"0.00, 0.00, 0.00"
+"Clean labels, No decay, early stopping",accuracy,93.52
+"Clean labels, No decay, early stopping",SD,0.12
+"Clean labels, No decay, early stopping",calibration error,0.052
+"Clean labels, No decay, early stopping",decay over target by seed,"0.00, 0.00, 0.00"
+"Clean labels, Constant, GCE, searched",accuracy,93.48
+"Clean labels, Constant, GCE, searched",SD,0.13
+"Clean labels, Constant, GCE, searched",calibration error,0.052
+"Clean labels, Constant, GCE, searched",decay over target by seed,"1.00, 1.00, 1.00"
+"Clean labels, Constant, GCE, searched",strength by seed,1
+"First human label, Constant, preset",accuracy,83.05
+"First human label, Constant, preset",SD,0.34
+"First human label, Constant, preset",calibration error,0.094
+"First human label, Constant, preset",fitted wrong labels,94.8
+"First human label, Constant, preset",decay over target by seed,"3.33, 3.33, 3.33"
+"First human label, A, preset",accuracy,82.86
+"First human label, A, preset",SD,0.36
+"First human label, A, preset",calibration error,0.108
+"First human label, A, preset",fitted wrong labels,96.9
+"First human label, A, preset",decay over target by seed,"2.84, 2.82, 2.83"
+"First human label, B, preset",accuracy,85.33
+"First human label, B, preset",SD,0.44
+"First human label, B, preset",calibration error,0.010
+"First human label, B, preset",fitted wrong labels,59.8
+"First human label, B, preset",decay over target by seed,"9.98, 9.60, 10.42"
+"First human label, AdaDecay, preset",accuracy,83.14
+"First human label, AdaDecay, preset",SD,0.23
+"First human label, AdaDecay, preset",calibration error,0.098
+"First human label, AdaDecay, preset",fitted wrong labels,95.3
+"First human label, AdaDecay, preset",decay over target by seed,"2.73, 2.73, 2.72"
+"First human label, AWD, preset",accuracy,83.05
+"First human label, AWD, preset",SD,0.22
+"First human label, AWD, preset",calibration error,0.132
+"First human label, AWD, preset",fitted wrong labels,99.8
+"First human label, AWD, preset",decay over target by seed,"0.00, 0.00, 0.00"
+"First human label, SWD, preset",accuracy,83.10
+"First human label, SWD, preset",SD,0.46
+"First human label, SWD, preset",calibration error,0.112
+"First human label, SWD, preset",fitted wrong labels,98.5
+"First human label, SWD, preset",decay over target by seed,"2.35, 2.40, 2.23"
+"First human label, CWD, preset",accuracy,83.60
+"First human label, CWD, preset",SD,0.23
+"First human label, CWD, preset",calibration error,0.111
+"First human label, CWD, preset",fitted wrong labels,99.3
+"First human label, CWD, preset",decay over target by seed,"1.61, 1.61, 1.61"
+"First human label, Constant, reference",accuracy,84.27
+"First human label, Constant, reference",SD,0.28
+"First human label, Constant, reference",calibration error,0.111
+"First human label, Constant, reference",fitted wrong labels,99.7
+"First human label, Constant, reference",decay over target by seed,"1.00, 1.00, 1.00"
+"First human label, Constant, reference",strength by seed,0.3
+"First human label, A, tuned",accuracy,83.80
+"First human label, A, tuned",SD,0.27
+"First human label, A, tuned",calibration error,0.116
+"First human label, A, tuned",fitted wrong labels,99.6
+"First human label, A, tuned",decay over target by seed,"1.01, 1.00, 1.01"
+"First human label, A, tuned",strength by seed,"0.15, 0.15, 0.15"
+"First human label, B, tuned",accuracy,84.09
+"First human label, B, tuned",SD,0.19
+"First human label, B, tuned",calibration error,0.103
+"First human label, B, tuned",fitted wrong labels,99.6
+"First human label, B, tuned",decay over target by seed,"1.02, 1.01, 1.04"
+"First human label, B, tuned",strength by seed,"0.0425, 0.0425, 0.0425"
+"First human label, AdaDecay, tuned",accuracy,83.70
+"First human label, AdaDecay, tuned",SD,0.19
+"First human label, AdaDecay, tuned",calibration error,0.116
+"First human label, AdaDecay, tuned",fitted wrong labels,99.5
+"First human label, AdaDecay, tuned",decay over target by seed,"0.99, 0.99, 0.99"
+"First human label, AdaDecay, tuned",strength by seed,"0.366, 0.366, 0.366"
+"First human label, AWD, tuned",accuracy,83.76
+"First human label, AWD, tuned",SD,0.22
+"First human label, AWD, tuned",calibration error,0.124
+"First human label, AWD, tuned",fitted wrong labels,99.8
+"First human label, AWD, tuned",decay over target by seed,"0.20, 0.59, 0.62"
+"First human label, AWD, tuned",strength by seed,"5.66, 12.6, 12"
+"First human label, SWD, tuned",accuracy,83.66
+"First human label, SWD, tuned",SD,0.32
+"First human label, SWD, tuned",calibration error,0.116
+"First human label, SWD, tuned",fitted wrong labels,99.6
+"First human label, SWD, tuned",decay over target by seed,"0.99, 1.03, 0.97"
+"First human label, SWD, tuned",strength by seed,"0.000171, 0.000171, 0.000171"
+"First human label, CWD, tuned",accuracy,83.98
+"First human label, CWD, tuned",SD,0.28
+"First human label, CWD, tuned",calibration error,0.114
+"First human label, CWD, tuned",fitted wrong labels,99.7
+"First human label, CWD, tuned",decay over target by seed,"1.01, 1.01, 1.01"
+"First human label, CWD, tuned",strength by seed,"0.623, 0.623, 0.623"
+"First human label, A, exact",accuracy,83.70
+"First human label, A, exact",SD,0.33
+"First human label, A, exact",calibration error,0.117
+"First human label, A, exact",fitted wrong labels,99.6
+"First human label, A, exact",decay over target by seed,"1.00, 1.00, 1.00"
+"First human label, B, exact",accuracy,84.24
+"First human label, B, exact",SD,0.25
+"First human label, B, exact",calibration error,0.103
+"First human label, B, exact",fitted wrong labels,99.6
+"First human label, B, exact",decay over target by seed,"1.00, 1.00, 1.00"
+"First human label, No decay, last epoch",accuracy,82.99
+"First human label, No decay, last epoch",SD,0.20
+"First human label, No decay, last epoch",calibration error,0.133
+"First human label, No decay, last epoch",fitted wrong labels,99.8
+"First human label, No decay, last epoch",decay over target by seed,"0.00, 0.00, 0.00"
+"First human label, No decay, early stopping",accuracy,85.44
+"First human label, No decay, early stopping",SD,0.29
+"First human label, No decay, early stopping",calibration error,0.067
+"First human label, No decay, early stopping",fitted wrong labels,21.8
+"First human label, No decay, early stopping",decay over target by seed,"0.00, 0.00, 0.00"
+"First human label, Constant, GCE, searched",accuracy,89.73
+"First human label, Constant, GCE, searched",SD,0.18
+"First human label, Constant, GCE, searched",calibration error,0.079
+"First human label, Constant, GCE, searched",fitted wrong labels,28.1
+"First human label, Constant, GCE, searched",decay over target by seed,"3.33, 3.33, 3.33"
+"First human label, Constant, GCE, searched",strength by seed,1
+"Worst human label, Constant, preset",accuracy,64.32
+"Worst human label, Constant, preset",SD,0.34
+"Worst human label, Constant, preset",calibration error,0.187
+"Worst human label, Constant, preset",fitted wrong labels,89.9
+"Worst human label, Constant, preset",decay over target by seed,"0.33, 0.33, 0.33"
+"Worst human label, A, preset",accuracy,63.64
+"Worst human label, A, preset",SD,0.14
+"Worst human label, A, preset",calibration error,0.213
+"Worst human label, A, preset",fitted wrong labels,91.8
+"Worst human label, A, preset",decay over target by seed,"0.28, 0.28, 0.26"
+"Worst human label, B, preset",accuracy,70.34
+"Worst human label, B, preset",SD,0.68
+"Worst human label, B, preset",calibration error,0.029
+"Worst human label, B, preset",fitted wrong labels,59.7
+"Worst human label, B, preset",decay over target by seed,"0.72, 0.70, 0.73"
+"Worst human label, AdaDecay, preset",accuracy,64.33
+"Worst human label, AdaDecay, preset",SD,0.28
+"Worst human label, AdaDecay, preset",calibration error,0.194
+"Worst human label, AdaDecay, preset",fitted wrong labels,90.7
+"Worst human label, AdaDecay, preset",decay over target by seed,"0.27, 0.27, 0.27"
+"Worst human label, AWD, preset",accuracy,64.45
+"Worst human label, AWD, preset",SD,0.73
+"Worst human label, AWD, preset",calibration error,0.275
+"Worst human label, AWD, preset",fitted wrong labels,99.2
+"Worst human label, AWD, preset",decay over target by seed,"0.00, 0.00, 0.00"
+"Worst human label, SWD, preset",accuracy,63.89
+"Worst human label, SWD, preset",SD,0.26
+"Worst human label, SWD, preset",calibration error,0.219
+"Worst human label, SWD, preset",fitted wrong labels,93.0
+"Worst human label, SWD, preset",decay over target by seed,"0.28, 0.29, 0.27"
+"Worst human label, CWD, preset",accuracy,65.63
+"Worst human label, CWD, preset",SD,0.43
+"Worst human label, CWD, preset",calibration error,0.229
+"Worst human label, CWD, preset",fitted wrong labels,98.6
+"Worst human label, CWD, preset",decay over target by seed,"0.16, 0.16, 0.16"
+"Worst human label, Constant, reference",accuracy,69.52
+"Worst human label, Constant, reference",SD,0.95
+"Worst human label, Constant, reference",calibration error,0.036
+"Worst human label, Constant, reference",fitted wrong labels,59.1
+"Worst human label, Constant, reference",decay over target by seed,"1.00, 1.00, 1.00"
+"Worst human label, Constant, reference",strength by seed,3
+"Worst human label, A, tuned",accuracy,69.62
+"Worst human label, A, tuned",SD,3.95
+"Worst human label, A, tuned",calibration error,0.071
+"Worst human label, A, tuned",fitted wrong labels,57.5
+"Worst human label, A, tuned",decay over target by seed,"0.71, 1.06, 1.09"
+"Worst human label, A, tuned",strength by seed,"6.53, 7.99, 8.3"
+"Worst human label, B, tuned",accuracy,72.67
+"Worst human label, B, tuned",SD,0.54
+"Worst human label, B, tuned",calibration error,0.044
+"Worst human label, B, tuned",fitted wrong labels,50.4
+"Worst human label, B, tuned",decay over target by seed,"1.00, 0.96, 1.01"
+"Worst human label, B, tuned",strength by seed,"1.54, 1.54, 1.54"
+"Worst human label, AdaDecay, tuned",accuracy,70.28
+"Worst human label, AdaDecay, tuned",SD,0.41
+"Worst human label, AdaDecay, tuned",calibration error,0.026
+"Worst human label, AdaDecay, tuned",fitted wrong labels,55.7
+"Worst human label, AdaDecay, tuned",decay over target by seed,"1.00, 1.00, 1.00"
+"Worst human label, AdaDecay, tuned",strength by seed,"3.67, 3.67, 3.67"
+"Worst human label, AWD, tuned",accuracy,65.91
+"Worst human label, AWD, tuned",SD,1.36
+"Worst human label, AWD, tuned",calibration error,0.253
+"Worst human label, AWD, tuned",fitted wrong labels,99.4
+"Worst human label, AWD, tuned",decay over target by seed,"0.01, 0.07, 0.09"
+"Worst human label, AWD, tuned",strength by seed,"2.82, 14.1, 14.1"
+"Worst human label, SWD, tuned",accuracy,67.37
+"Worst human label, SWD, tuned",SD,0.67
+"Worst human label, SWD, tuned",calibration error,0.070
+"Worst human label, SWD, tuned",fitted wrong labels,65.9
+"Worst human label, SWD, tuned",decay over target by seed,"0.99, 1.03, 0.96"
+"Worst human label, SWD, tuned",strength by seed,"0.0027, 0.0027, 0.0027"
+"Worst human label, CWD, tuned",accuracy,69.21
+"Worst human label, CWD, tuned",SD,0.76
+"Worst human label, CWD, tuned",calibration error,0.039
+"Worst human label, CWD, tuned",fitted wrong labels,61.1
+"Worst human label, CWD, tuned",decay over target by seed,"0.96, 0.97, 1.01"
+"Worst human label, CWD, tuned",strength by seed,"6.23, 6.23, 6.23"
+"Worst human label, A, exact",accuracy,70.67
+"Worst human label, A, exact",SD,3.31
+"Worst human label, A, exact",calibration error,0.058
+"Worst human label, A, exact",fitted wrong labels,55.6
+"Worst human label, A, exact",decay over target by seed,"1.00, 1.00, 1.00"
+"Worst human label, B, exact",accuracy,72.54
+"Worst human label, B, exact",SD,0.36
+"Worst human label, B, exact",calibration error,0.046
+"Worst human label, B, exact",fitted wrong labels,50.4
+"Worst human label, B, exact",decay over target by seed,"1.00, 1.00, 1.00"
+"Worst human label, No decay, last epoch",accuracy,64.46
+"Worst human label, No decay, last epoch",SD,0.84
+"Worst human label, No decay, last epoch",calibration error,0.274
+"Worst human label, No decay, last epoch",fitted wrong labels,99.2
+"Worst human label, No decay, last epoch",decay over target by seed,"0.00, 0.00, 0.00"
+"Worst human label, No decay, early stopping",accuracy,78.21
+"Worst human label, No decay, early stopping",SD,1.46
+"Worst human label, No decay, early stopping",calibration error,0.199
+"Worst human label, No decay, early stopping",fitted wrong labels,17.2
+"Worst human label, No decay, early stopping",decay over target by seed,"0.00, 0.00, 0.00"
+"Worst human label, Constant, GCE, searched",accuracy,80.42
+"Worst human label, Constant, GCE, searched",SD,0.25
+"Worst human label, Constant, GCE, searched",calibration error,0.136
+"Worst human label, Constant, GCE, searched",fitted wrong labels,26.7
+"Worst human label, Constant, GCE, searched",decay over target by seed,"1.00, 1.00, 1.00"
+"Worst human label, Constant, GCE, searched",strength by seed,3

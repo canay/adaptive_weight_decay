@@ -1,0 +1,17 @@
+"interaction, noise minus clean",mean,95% interval,positive,raw p,result
+Preset settings,1.64,"[0.86, 2.56]",22/28,1.2e-5,established
+Joint search,0.17,"[-0.01, 0.39]",18/28,0.104,
+Target level 1,0.07,"[-0.15, 0.30]",15/28,0.586,
+Target level 3,-0.22,"[-0.63, 0.22]",10/28,0.336,
+Preset settings with GCE,0.30,"[0.08, 0.51]",22/28,0.012,
+Amount-matched constants,1.41,"[0.70, 2.26]",23/28,,
+"Frozen constants, one per rule",0.76,"[0.34, 1.21]",20/28,,
+A and B against both constants,0.63,"[0.11, 1.22]",20/28,,
+Both constants against the rules,1.01,"[0.45, 1.61]",21/28,,
+A and B against constant 1,1.00,"[0.35, 1.79]",20/28,,
+Constant 1 against the rules,0.63,"[0.32, 0.98]",22/28,,
+A and B against constant 3,0.26,"[-0.30, 0.80]",16/28,,
+Constant 3 against the rules,1.38,"[0.54, 2.31]",21/28,,
+Share kept by matched constants,0.86,"[0.77, 0.92]",,,
+Matched minus frozen constants,0.65,"[0.06, 1.31]",19/28,,
+Preset minus frozen constants,0.88,"[0.26, 1.58]",18/28,,

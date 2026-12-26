@@ -1,0 +1,145 @@
+row,column,value
+Assigned scores,clean,"24,948"
+Assigned scores,noisy,"24,948"
+Assigned scores,class-dependent,"14,364"
+Assigned scores,10% symmetric,"14,364"
+Assigned scores,40% symmetric,"14,364"
+Assigned scores,"clean, setting lr001","5,292"
+Assigned scores,"noisy, setting lr001","5,292"
+Assigned scores,"clean, setting wide","5,292"
+Assigned scores,"noisy, setting wide","5,292"
+Trained networks,clean,"20,986"
+Trained networks,noisy,"21,218"
+Trained networks,class-dependent,"12,472"
+Trained networks,10% symmetric,"12,070"
+Trained networks,40% symmetric,"13,568"
+Trained networks,"clean, setting lr001","7,091"
+Trained networks,"noisy, setting lr001","7,345"
+Trained networks,"clean, setting wide","7,703"
+Trained networks,"noisy, setting wide","7,753"
+Trainings of these networks,clean,"20,987"
+Trainings of these networks,noisy,"21,221"
+Trainings of these networks,class-dependent,"12,472"
+Trainings of these networks,10% symmetric,"12,072"
+Trainings of these networks,40% symmetric,"13,580"
+Trainings of these networks,"clean, setting lr001","7,091"
+Trainings of these networks,"noisy, setting lr001","7,345"
+Trainings of these networks,"clean, setting wide","7,703"
+Trainings of these networks,"noisy, setting wide","7,758"
+Networks that were not finite in two trainings,clean,1
+Networks that were not finite in two trainings,noisy,3
+Networks that were not finite in two trainings,class-dependent,0
+Networks that were not finite in two trainings,10% symmetric,2
+Networks that were not finite in two trainings,40% symmetric,12
+Networks that were not finite in two trainings,"clean, setting lr001",0
+Networks that were not finite in two trainings,"noisy, setting lr001",0
+Networks that were not finite in two trainings,"clean, setting wide",0
+Networks that were not finite in two trainings,"noisy, setting wide",5
+Networks with a decay factor of zero or below,clean,10
+Networks with a decay factor of zero or below,noisy,57
+Networks with a decay factor of zero or below,class-dependent,0
+Networks with a decay factor of zero or below,10% symmetric,19
+Networks with a decay factor of zero or below,40% symmetric,96
+Networks with a decay factor of zero or below,"clean, setting lr001",0
+Networks with a decay factor of zero or below,"noisy, setting lr001",5
+Networks with a decay factor of zero or below,"clean, setting wide",5
+Networks with a decay factor of zero or below,"noisy, setting wide",47
+Smallest decay factor of any network,clean,-118.1
+Smallest decay factor of any network,noisy,-356.0
+Smallest decay factor of any network,class-dependent,0.1
+Smallest decay factor of any network,10% symmetric,-376.7
+Smallest decay factor of any network,40% symmetric,-1821.8
+Smallest decay factor of any network,"clean, setting lr001",0.4
+Smallest decay factor of any network,"noisy, setting lr001",-130.9
+Smallest decay factor of any network,"clean, setting wide",-44.6
+Smallest decay factor of any network,"noisy, setting wide",-242.9
+"Smallest decay factor of a network, median",clean,0.9957
+"Smallest decay factor of a network, median",noisy,0.9960
+"Smallest decay factor of a network, median",class-dependent,0.9927
+"Smallest decay factor of a network, median",10% symmetric,0.9927
+"Smallest decay factor of a network, median",40% symmetric,0.9919
+"Smallest decay factor of a network, median","clean, setting lr001",0.9971
+"Smallest decay factor of a network, median","noisy, setting lr001",0.9970
+"Smallest decay factor of a network, median","clean, setting wide",0.9910
+"Smallest decay factor of a network, median","noisy, setting wide",0.9910
+"Decay before window 16, smallest share, %",clean,0.0
+"Decay before window 16, smallest share, %",noisy,0.0
+"Decay before window 16, smallest share, %",class-dependent,0.0
+"Decay before window 16, smallest share, %",10% symmetric,0.0
+"Decay before window 16, smallest share, %",40% symmetric,0.0
+"Decay before window 16, smallest share, %","clean, setting lr001",1.0
+"Decay before window 16, smallest share, %","noisy, setting lr001",0.6
+"Decay before window 16, smallest share, %","clean, setting wide",0.7
+"Decay before window 16, smallest share, %","noisy, setting wide",0.7
+"Decay before window 16, median share, %",clean,49.6
+"Decay before window 16, median share, %",noisy,49.5
+"Decay before window 16, median share, %",class-dependent,46.7
+"Decay before window 16, median share, %",10% symmetric,47.2
+"Decay before window 16, median share, %",40% symmetric,45.3
+"Decay before window 16, median share, %","clean, setting lr001",47.6
+"Decay before window 16, median share, %","noisy, setting lr001",47.2
+"Decay before window 16, median share, %","clean, setting wide",46.6
+"Decay before window 16, median share, %","noisy, setting wide",45.0
+"Decay before window 16, largest share, %",clean,98.0
+"Decay before window 16, largest share, %",noisy,85.8
+"Decay before window 16, largest share, %",class-dependent,82.2
+"Decay before window 16, largest share, %",10% symmetric,83.7
+"Decay before window 16, largest share, %",40% symmetric,83.1
+"Decay before window 16, largest share, %","clean, setting lr001",85.3
+"Decay before window 16, largest share, %","noisy, setting lr001",81.5
+"Decay before window 16, largest share, %","clean, setting wide",99.2
+"Decay before window 16, largest share, %","noisy, setting wide",96.3
+"Wrong labels, inner training rows, smallest share, %",clean,0.0
+"Wrong labels, inner training rows, smallest share, %",noisy,18.7
+"Wrong labels, inner training rows, smallest share, %",class-dependent,18.6
+"Wrong labels, inner training rows, smallest share, %",10% symmetric,9.1
+"Wrong labels, inner training rows, smallest share, %",40% symmetric,38.5
+"Wrong labels, inner training rows, smallest share, %","clean, setting lr001",0.0
+"Wrong labels, inner training rows, smallest share, %","noisy, setting lr001",18.7
+"Wrong labels, inner training rows, smallest share, %","clean, setting wide",0.0
+"Wrong labels, inner training rows, smallest share, %","noisy, setting wide",18.7
+"Wrong labels, inner training rows, mean share, %",clean,0.0
+"Wrong labels, inner training rows, mean share, %",noisy,20.0
+"Wrong labels, inner training rows, mean share, %",class-dependent,20.0
+"Wrong labels, inner training rows, mean share, %",10% symmetric,10.0
+"Wrong labels, inner training rows, mean share, %",40% symmetric,39.8
+"Wrong labels, inner training rows, mean share, %","clean, setting lr001",0.0
+"Wrong labels, inner training rows, mean share, %","noisy, setting lr001",20.0
+"Wrong labels, inner training rows, mean share, %","clean, setting wide",0.0
+"Wrong labels, inner training rows, mean share, %","noisy, setting wide",20.0
+"Wrong labels, inner training rows, largest share, %",clean,0.0
+"Wrong labels, inner training rows, largest share, %",noisy,21.1
+"Wrong labels, inner training rows, largest share, %",class-dependent,20.8
+"Wrong labels, inner training rows, largest share, %",10% symmetric,10.8
+"Wrong labels, inner training rows, largest share, %",40% symmetric,40.7
+"Wrong labels, inner training rows, largest share, %","clean, setting lr001",0.0
+"Wrong labels, inner training rows, largest share, %","noisy, setting lr001",21.1
+"Wrong labels, inner training rows, largest share, %","clean, setting wide",0.0
+"Wrong labels, inner training rows, largest share, %","noisy, setting wide",21.1
+"Wrong labels, validation rows, smallest share, %",clean,0.0
+"Wrong labels, validation rows, smallest share, %",noisy,15.7
+"Wrong labels, validation rows, smallest share, %",class-dependent,16.5
+"Wrong labels, validation rows, smallest share, %",10% symmetric,6.8
+"Wrong labels, validation rows, smallest share, %",40% symmetric,37.2
+"Wrong labels, validation rows, smallest share, %","clean, setting lr001",0.0
+"Wrong labels, validation rows, smallest share, %","noisy, setting lr001",15.7
+"Wrong labels, validation rows, smallest share, %","clean, setting wide",0.0
+"Wrong labels, validation rows, smallest share, %","noisy, setting wide",15.7
+"Wrong labels, validation rows, mean share, %",clean,0.0
+"Wrong labels, validation rows, mean share, %",noisy,20.0
+"Wrong labels, validation rows, mean share, %",class-dependent,20.1
+"Wrong labels, validation rows, mean share, %",10% symmetric,9.9
+"Wrong labels, validation rows, mean share, %",40% symmetric,40.6
+"Wrong labels, validation rows, mean share, %","clean, setting lr001",0.0
+"Wrong labels, validation rows, mean share, %","noisy, setting lr001",20.0
+"Wrong labels, validation rows, mean share, %","clean, setting wide",0.0
+"Wrong labels, validation rows, mean share, %","noisy, setting wide",20.0
+"Wrong labels, validation rows, largest share, %",clean,0.0
+"Wrong labels, validation rows, largest share, %",noisy,25.1
+"Wrong labels, validation rows, largest share, %",class-dependent,25.4
+"Wrong labels, validation rows, largest share, %",10% symmetric,13.6
+"Wrong labels, validation rows, largest share, %",40% symmetric,46.0
+"Wrong labels, validation rows, largest share, %","clean, setting lr001",0.0
+"Wrong labels, validation rows, largest share, %","noisy, setting lr001",25.1
+"Wrong labels, validation rows, largest share, %","clean, setting wide",0.0
+"Wrong labels, validation rows, largest share, %","noisy, setting wide",25.1

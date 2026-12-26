@@ -1,0 +1,246 @@
+file,kind,line,public_text
+cifar/cifar_run.py,string,563,version 9: hold the whole run folder; a second worker on it is refused (jobs/cifar5.slurm)
+cifar/test_cifar.py,name,567,test_scoring_repeated_by_the_same_command
+cifar/test_cifar.py,string,595,test_scoring_repeated_by_the_same_command: v9: an interrupted or stopped scoring is repeated by the same command in a new numbered attempt and published once
+cifar/test_cifar.py,name,595,test_scoring_repeated_by_the_same_command
+cifar/test_cifar.py,name,598,test_analysis_repeated_by_the_same_command
+cifar/test_cifar.py,string,615,test_analysis_repeated_by_the_same_command: v9: an interrupted analysis is repeated by the same command and restarts from the completed scores
+cifar/test_cifar.py,name,615,test_analysis_repeated_by_the_same_command
+cifar/test_cifar.py,name,618,test_changed_score_refused
+cifar/test_cifar.py,string,652,test_changed_score_refused: v9.1: a stored score that differs from its arrays or its publication manifest is refused at reuse and by the analysis
+cifar/test_cifar.py,name,652,test_changed_score_refused
+cifar/test_cifar.py,name,655,test_changed_record_refused
+cifar/test_cifar.py,string,721,test_changed_record_refused: v9.3: a changed validation count in a finished record is refused before the next job and before the first scoring
+cifar/test_cifar.py,name,721,test_changed_record_refused
+cifar/test_cifar.py,string,733,"v8: scores.json of the worker run counts every training of the plan once, by condition and purpose, and it adds up"
+cifar/test_cifar.py,string,774,v8: an interruption before record_attempt2.json trains no third time; the record and the first attempt stay bound
+cifar/test_cifar.py,string,800,"v8: an Adam moment that is not finite ends the run as not finite, with its reason"
+cifar/test_cifar.py,string,817,v8: predictions from logits that are not finite are stored as 255 and the counts of learned wrong labels are empty with the reason
+cifar/test_cifar.py,string,852,"v8: repeats are counted once per physical training, by condition and purpose, apart from the scoring roles"
+cifar/test_cifar.py,string,879,v8: no target gives 'hit rate not available'; the count of non-positive factors is checked
+cifar/test_cifar.py,string,896,"v8: the tolerance of the shares of wrong labels is .00005 and accepts the same counts on 50,000 images as .000051"
+cifar/test_cifar.py,name,990,test_checkpoint_bound
+cifar/test_cifar.py,string,1005,"test_checkpoint_bound: v9: checkpoints and kept results are bound to run, settings, start and attempt"
+cifar/test_cifar.py,name,1005,test_checkpoint_bound
+cifar/test_cifar.py,name,1008,test_second_state_and_foreign_first_attempt
+cifar/test_cifar.py,string,1041,test_second_state_and_foreign_first_attempt: v9: a changed second state and a foreign first attempt are refused at both interruption boundaries
+cifar/test_cifar.py,name,1041,test_second_state_and_foreign_first_attempt
+cifar/test_cifar.py,name,1044,test_completion_rechecked_under_claim
+cifar/test_cifar.py,string,1069,test_completion_rechecked_under_claim: v9: completion is checked again under the acquired claim
+cifar/test_cifar.py,name,1069,test_completion_rechecked_under_claim
+cifar/test_cifar.py,name,1072,test_stale_takeover_serialized
+cifar/test_cifar.py,string,1102,test_stale_takeover_serialized: v9: stale-claim takeover cannot interleave into two owners
+cifar/test_cifar.py,name,1102,test_stale_takeover_serialized
+cifar/test_cifar.py,name,1105,test_one_worker_per_run_folder
+cifar/test_cifar.py,string,1114,gpunode9
+cifar/test_cifar.py,string,1130,test_one_worker_per_run_folder: v9: one worker per run folder with --single; every event names its job
+cifar/test_cifar.py,name,1130,test_one_worker_per_run_folder
+cifar/test_cifar.py,name,1133,test_every_log_line_names_the_job
+cifar/test_cifar.py,string,1151,test_every_log_line_names_the_job: v9: every log line of the worker names the Slurm job
+cifar/test_cifar.py,name,1151,test_every_log_line_names_the_job
+cifar/test_cifar.py,name,1154,test_history_reconciled
+cifar/test_cifar.py,string,1169,test_history_reconciled: v9: attempts are reconciled with the log of all workers
+cifar/test_cifar.py,name,1169,test_history_reconciled
+cifar/test_cifar.py,name,1172,test_lock_checked_before_inputs
+cifar/test_cifar.py,string,1186,test_lock_checked_before_inputs: v9: the lock record is validated completely before a CIFAR input is hashed or read
+cifar/test_cifar.py,name,1186,test_lock_checked_before_inputs
+cifar/test_cifar.py,name,1189,test_job_files_bind_the_device
+cifar/test_cifar.py,string,1210,test_job_files_bind_the_device: v9: the GPU job files bind and check the assigned GPU; every job log names the job
+cifar/test_cifar.py,name,1210,test_job_files_bind_the_device
+cifar/test_cifar.py,name,1214,test_early_network_bound
+cifar/test_cifar.py,string,1244,test_early_network_bound: v9.1: the early network is bound to the checksum recorded when it was written
+cifar/test_cifar.py,name,1244,test_early_network_bound
+cifar/test_cifar.py,name,1247,test_feedback_exercised
+cifar/test_cifar.py,string,1271,test_feedback_exercised: v9.1: the GPU check of A and B exercises a controller update and its application; GCE uses the constant rule
+cifar/test_cifar.py,name,1271,test_feedback_exercised
+cifar/test_cifar.py,name,1274,test_job_routes
+cifar/test_cifar.py,string,1281,"run, fallback route: sbatch -p GPU_PARTITION"
+cifar/test_cifar.py,string,1281,"run, main route: sbatch -p debug -C GPU_PARTITION"
+cifar/test_cifar.py,string,1282,fallback route: sbatch -p CPU_PARTITION -c 56
+cifar/test_cifar.py,string,1286,test_job_routes: v9.1: the job files state the four-hour plan and the CPU_PARTITION fallback of the preparations
+cifar/test_cifar.py,name,1286,test_job_routes
+cifar/test_cifar.py,string,1318,"#!/bin/bash # stub of scontrol for the device tests: the GRES index of STUB_IDX (no index if it is unset or empty) if [ -n ""${STUB_IDX:-}"" ]; then g=""GRES=gpu:1(IDX:$STUB_IDX)""; else g=""GRES=gpu:1""; f"
+cifar/test_cifar.py,name,1325,test_gpu_bound_by_gres_index
+cifar/test_cifar.py,string,1376,"test_gpu_bound_by_gres_index: v9.2: the GPU is bound through the GRES index and the minor number, on confining and non-confining nodes"
+cifar/test_cifar.py,name,1376,test_gpu_bound_by_gres_index
+jobs/cifar5.slurm,line,2,#SBATCH -p GPU_PARTITION
+jobs/cifar5.slurm,line,3,#SBATCH -A ACCOUNT
+jobs/cifar5.slurm,line,11,#SBATCH -o /path/to/work/logs/%x-%j.out
+jobs/cifar5.slurm,line,12,#SBATCH -e /path/to/work/logs/%x-%j.err
+jobs/cifar5.slurm,line,56,W=/path/to/work
+jobs/cifar5.slurm,line,76,"GPU=$(nvidia-smi --query-gpu=name --format=csv,noheader 2>&1 || true) # version 8: only the GPU type of the experiment"
+jobs/cifarprep7.slurm,line,3,#SBATCH -C CPU_PARTITION
+jobs/cifarprep7.slurm,line,4,#SBATCH -A ACCOUNT
+jobs/cifarprep7.slurm,line,11,#SBATCH -o /path/to/work/logs/%x-%j.out
+jobs/cifarprep7.slurm,line,12,#SBATCH -e /path/to/work/logs/%x-%j.err
+jobs/cifarprep7.slurm,line,33,W=/path/to/work
+jobs/dev5.slurm,line,3,#SBATCH -C CPU_PARTITION
+jobs/dev5.slurm,line,4,#SBATCH -A ACCOUNT
+jobs/dev5.slurm,line,11,#SBATCH -o /path/to/work/logs/%x-%j.out
+jobs/dev5.slurm,line,12,#SBATCH -e /path/to/work/logs/%x-%j.err
+jobs/dev5.slurm,line,24,W=/path/to/work
+jobs/devprep6.slurm,line,3,#SBATCH -C CPU_PARTITION
+jobs/devprep6.slurm,line,4,#SBATCH -A ACCOUNT
+jobs/devprep6.slurm,line,11,#SBATCH -o /path/to/work/logs/%x-%j.out
+jobs/devprep6.slurm,line,12,#SBATCH -e /path/to/work/logs/%x-%j.err
+jobs/devprep6.slurm,line,21,W=/path/to/work
+jobs/devprep6.slurm,line,33,"in_box ""$C/src/data.py"" --config ""$C/configs/datasets.json"" --out ""$O/dev_cluster"" --role development --home ""$O/home"" > ""$O/data_py.log"" 2>&1 || rc=$?"
+jobs/devprep6.slurm,line,38,"in_box ""$C/tools/compare_prep.py"" ""$O/dev_cluster"" ""$W/data/dev3"" ""$O/compare_dev3.json"" > ""$O/compare.log"" 2>&1 || crc=$?"
+jobs/gpucheck7.slurm,line,2,#SBATCH -p GPU_PARTITION
+jobs/gpucheck7.slurm,line,3,#SBATCH -A ACCOUNT
+jobs/gpucheck7.slurm,line,11,#SBATCH -o /path/to/work/logs/%x-%j.out
+jobs/gpucheck7.slurm,line,12,#SBATCH -e /path/to/work/logs/%x-%j.err
+jobs/gpucheck7.slurm,line,40,W=/path/to/work
+jobs/main5.slurm,line,3,#SBATCH -C CPU_PARTITION
+jobs/main5.slurm,line,4,#SBATCH -A ACCOUNT
+jobs/main5.slurm,line,11,#SBATCH -o /path/to/work/logs/%x-%j.out
+jobs/main5.slurm,line,12,#SBATCH -e /path/to/work/logs/%x-%j.err
+jobs/main5.slurm,line,33,W=/path/to/work
+jobs/partc6.slurm,line,3,#SBATCH -C CPU_PARTITION
+jobs/partc6.slurm,line,4,#SBATCH -A ACCOUNT
+jobs/partc6.slurm,line,11,#SBATCH -o /path/to/work/logs/%x-%j.out
+jobs/partc6.slurm,line,12,#SBATCH -e /path/to/work/logs/%x-%j.err
+jobs/partc6.slurm,line,28,W=/path/to/work
+jobs/partc6.slurm,line,54,"( go check_archive.log ""$C/tests/check_archive.py"" ""$P"" ""$O/check_archive.json"" 10,11 ) & # version 8: check 3, 252 runs"
+jobs/partcrun6.slurm,line,3,#SBATCH -C CPU_PARTITION
+jobs/partcrun6.slurm,line,4,#SBATCH -A ACCOUNT
+jobs/partcrun6.slurm,line,11,#SBATCH -o /path/to/work/logs/%x-%j.out
+jobs/partcrun6.slurm,line,12,#SBATCH -e /path/to/work/logs/%x-%j.err
+jobs/partcrun6.slurm,line,34,W=/path/to/work
+jobs/prepnew7.slurm,line,3,#SBATCH -C CPU_PARTITION
+jobs/prepnew7.slurm,line,4,#SBATCH -A ACCOUNT
+jobs/prepnew7.slurm,line,11,#SBATCH -o /path/to/work/logs/%x-%j.out
+jobs/prepnew7.slurm,line,12,#SBATCH -e /path/to/work/logs/%x-%j.err
+jobs/prepnew7.slurm,line,32,W=/path/to/work
+jobs/tests6.slurm,line,3,#SBATCH -C CPU_PARTITION
+jobs/tests6.slurm,line,4,#SBATCH -A ACCOUNT
+jobs/tests6.slurm,line,11,#SBATCH -o /path/to/work/logs/%x-%j.out
+jobs/tests6.slurm,line,12,#SBATCH -e /path/to/work/logs/%x-%j.err
+jobs/tests6.slurm,line,25,W=/path/to/work
+repeats/repeat.py,string,42,experiments/2026-09-04_equal_update_budget_factorial
+repeats/repeat.py,string,43,experiments/2026-09-04_method_specific_search
+repeats/repeat.py,string,44,experiments/2026-08-26_locked_confirmatory_matrix
+repeats/repeat.py,string,45,experiments/2026-08-26_fashion_mnist_layer
+repeats/repeat.py,string,46,experiments/2026-08-26_strong_baseline_fidelity
+repeats/scaling_scan.py,string,20,experiments/2026-09-04_equal_update_budget_factorial
+repeats/scaling_scan.py,string,20,experiments/2026-09-04_equal_update_budget_factorial_held_back
+repeats/scaling_scan.py,string,21,experiments/2026-09-04_method_specific_search
+repeats/scaling_scan.py,string,22,experiments/2026-08-26_locked_confirmatory_matrix
+repeats/test_compare.py,string,246,"v8: with no other fault, the Controls section of results.md names the stop"
+repeats/test_compare.py,string,626,v8 and v9: the synthetic production record of version 8 is refused (it was a verification); the test record needs --fixture
+repeats/test_compare.py,name,630,test_verification_logic
+repeats/test_compare.py,string,666,"v9, a test of the verification logic with synthetic units (v9.1): only the lock record, its published digest, the pinned"
+repeats/test_compare.py,name,668,test_verification_logic
+repeats/test_compare.py,string,685,"v8: a STOP already in the run folder: report written, not a verification, exit code 3"
+repeats/test_compare.py,string,713,"v8: a done.json of another form, missing or malformed fields and malformed arrays give exit code 2, never a traceback"
+repeats/test_compare.py,string,760,v8: unreadable archived rows at every reading place are faults after the report; STOP keeps exit code 3 before 4
+repeats/test_compare.py,string,788,"v8: a missing held-out estimate is reported with its count and reason, never a crash"
+repeats/test_compare.py,string,804,v8: typed trees and the decision fields of the archived files
+repeats/test_compare.py,name,808,test_corrected_rows
+repeats/test_compare.py,string,836,"v9: corrected rows replace the archived rows completely; a missing measurement, a diverged strong run, a missing or doubled run are refused"
+repeats/test_compare.py,name,836,test_corrected_rows
+repeats/test_compare.py,name,839,test_diverged_strong
+repeats/test_compare.py,string,857,v9: a diverged run of the strong baselines is refused before their program runs (exit code 4 after the report); the control is still made
+repeats/test_compare.py,name,857,test_diverged_strong
+repeats/test_compare.py,name,860,test_own_choice_missing
+repeats/test_compare.py,string,893,"v9: an own-choice result that is missing keeps the computable STOP of the fixed-choice interaction (exit code 3, not 4)"
+repeats/test_compare.py,name,893,test_own_choice_missing
+repeats/test_compare.py,name,896,test_missing_archived_runs
+repeats/test_compare.py,string,925,"v9: a missing archived development or archived-choice run is a fault (4 after the report, 3 with STOP); only a new own choice may lack it"
+repeats/test_compare.py,name,925,test_missing_archived_runs
+repeats/test_compare.py,name,928,test_unit_checks
+repeats/test_compare.py,string,958,"v9: stream methods, search choices, finite logits, sources and measurements are checked per unit (exit code 2)"
+repeats/test_compare.py,name,958,test_unit_checks
+repeats/test_compare.py,name,961,test_stop_first
+repeats/test_compare.py,string,983,"v9: an earlier STOP comes before a refusal (exit code 3, short report written, STOP kept)"
+repeats/test_compare.py,name,983,test_stop_first
+repeats/test_compare.py,name,986,test_d4_reads_no_d5_d6_table
+repeats/test_compare.py,string,1002,v9: stage d4 loads no archived table of D5 or D6 (no fault from unreadable tables); stage all still faults
+repeats/test_compare.py,name,1002,test_d4_reads_no_d5_d6_table
+repeats/test_compare.py,name,1006,test_auxiliary_missing
+repeats/test_compare.py,string,1046,"v9.1: an unavailable auxiliary result (constant 1, a replayed run) never hides a computable STOP (exit code 3)"
+repeats/test_compare.py,name,1046,test_auxiliary_missing
+repeats/test_compare.py,name,1049,test_logits
+repeats/test_compare.py,string,1066,v9.1: a complete evaluation that did not diverge without its logits is a malformed unit (exit code 2)
+repeats/test_compare.py,name,1066,test_logits
+repeats/test_compare.py,name,1069,test_denominators
+repeats/test_compare.py,string,1091,"v9.1: a run missing from a group of the calibration interaction is reported with the counts, never left out silently"
+repeats/test_compare.py,name,1091,test_denominators
+repeats/test_compare.py,name,1094,test_electricity
+repeats/test_compare.py,string,1129,"v9.1: the Electricity control matches stream, method, strength and seed one to one in both scalings"
+repeats/test_compare.py,name,1129,test_electricity
+repeats/test_compare.py,name,1132,test_adult_keys
+repeats/test_compare.py,string,1149,v9.1: the Adult control matches its runs one to one by their logical keys
+repeats/test_compare.py,name,1149,test_adult_keys
+repeats/test_compare.py,name,1152,test_search_identities
+repeats/test_compare.py,string,1168,"v9.1: the search experiment holds the distinct archived identities (phase, setting, seed) one to one"
+repeats/test_compare.py,name,1168,test_search_identities
+repeats/test_compare.py,name,1176,test_stop_kept
+repeats/test_compare.py,string,1208,v9.1 and v9.2: after a STOP a comparison that trips again leaves the run folder unchanged byte for byte and reports beside it
+repeats/test_compare.py,name,1208,test_stop_kept
+repeats/test_compare.py,name,1232,test_duplicate_seed
+repeats/test_compare.py,string,1250,v9.3: a duplicate or missing evaluation seed of a changed own choice is a malformed unit (exit code 2); the STOP of the valid case stays
+repeats/test_compare.py,name,1251,test_duplicate_seed
+repeats/test_compare.py,name,1254,test_stale_logits
+repeats/test_compare.py,string,1284,"v9.3: a failed or diverged run keeps no logits, a valtuned run keeps its whole held-out grid (exact inventory, exit code 2)"
+repeats/test_compare.py,name,1284,test_stale_logits
+repeats/test_compare.py,name,1287,test_calibration
+repeats/test_compare.py,string,1315,v9.3: the calibration leaves out a failed or diverged run independently of its arrays
+repeats/test_compare.py,name,1315,test_calibration
+repeats/test_repeats.py,string,204,"v9: stored test logits without the test accuracy fail the check of the unit (repeat.py and compare.py), never skipped"
+repeats/test_repeats.py,string,237,"v9.1: fields and arrays of another form give 'not checkable' in check_unit, never an exception; a run without its logits fails"
+repeats/test_repeats.py,string,244,v9.1 and v9.3: real repeated runs have the identity of their archived runs and keep exactly the logits of their inventory
+repeats/test_repeats.py,string,262,"v9.3: a real diverged run that keeps its logits fails the check of its unit, never a traceback"
+repeats/test_run_repeats.py,name,193,test_d4_call
+repeats/test_run_repeats.py,string,221,"v9: the comparison of D4 of a run with the lock record gets the lock record, its published digest and the pinned container file; a trial keeps --partial"
+repeats/test_run_repeats.py,name,222,test_d4_call
+repeats/test_run_repeats.py,name,225,test_supervisor_check
+repeats/test_run_repeats.py,string,245,"v9.1: a malformed finished unit at a resume is a failed check of the supervisor (exit code 2, record), never a traceback"
+repeats/test_run_repeats.py,name,245,test_supervisor_check
+tests/check_archive.py,string,25,experiments/2026-09-04_equal_update_budget_factorial/verified_main
+tests/test_analyze.py,string,503,"test_collapse: in %d path(s) with scores replaced by the class shares, the replacements (all predicting one class) are counted"
+tests/test_analyze.py,string,516,"v8: the one-class description covers all six paths of Section 4.4 in every condition, the rate-only and the strength-only path included"
+tests/test_analyze.py,string,544,"test_counts: trained networks, attempts, assigned scores by source and class-share records, for the main setting and both robustness settings"
+tests/test_analyze.py,string,563,test_shares: the record of the class shares used by two assignments is no trained network and counts two assigned scores
+tests/test_analyze.py,string,592,"test_substitutes: the exact replay that falls back to a tuned network is a substitute network, not the own network (version 9"
+tests/test_analyze.py,string,626,"test_qualification: the general qualification stands once, word for word, beside the main result table, with the two families and what it does not cover"
+tests/test_analyze.py,string,644,"v8, test_per_set: Gamma_pub per data set first, then the contrasts of P1, P2, P3, Loss, Levels and EQUIV, each with smallest, largest, spread, above +0.5 and below -0.5"
+tests/test_analyze.py,string,666,"test_beside: beside the main P1 estimate: positive in %s of %s sets, range, Holm p, sign test and the raw sign-flip p without the"
+tests/test_analyze.py,string,677,"test_not_computed: negative control: when the sensitivity analysis computes no P1 (no set left out, or fewer than two left),"
+tests/test_analyze.py,string,682,test_key: results.json names the exact-match rule exact_match_differs at both levels and no longer depends_on_how_the_decay_is_reached
+tests/test_analyze.py,string,696,test_exact_clause_last: the exact-match clause is appended last and replaces no clause (in this analysis: %s); without the
+tests/test_analyze.py,string,759,test_analysis: an unresolved failed check stops the analysis run alone; negative control: with its dated note the analysis goes on
+tests/test_analyze.py,string,788,"test_analysis: an interrupted record, an orphan failure mark and an orphan failure line stop the analysis run alone; negative"
+tests/test_cell.py,name,334,test_value_invariants
+tests/test_cell.py,string,349,"test_value_invariants: the explicit ValueError checks of plan.py, core.py and tuning.py are invariants (exit code 65); other ValueErrors are not"
+tests/test_cell.py,name,350,test_value_invariants
+tests/test_core.py,string,14,experiments/2026-09-04_method_specific_search/src
+tests/test_judge.py,name,483,test_exact_sentence
+tests/test_judge.py,name,494,test_qualification
+tests/test_judge.py,name,513,test_warnings
+tests/test_judge.py,string,538,"v9: the narrowed exact-match sentence; the rule, its secondary place and the counts stay"
+tests/test_judge.py,name,538,test_exact_sentence
+tests/test_judge.py,string,539,"v9: the qualification names the two families, their joint .05 level and what it does not cover"
+tests/test_judge.py,name,539,test_qualification
+tests/test_judge.py,string,540,"v9: non-rejection warnings in Levels, Amount and P3, and the conditional assumption of the shifted sign tests"
+tests/test_judge.py,name,540,test_warnings
+tests/test_run.py,string,220,"test_resume: a damage that only the complete check finds (quick check passes: %s) stops the resume with exit code 2 (exit code %s),"
+tests/test_run.py,string,226,test_order: with the unresolved record and a fresh progress file a restart ends with exit code 2 before the freshness check (not 3) and starts nothing (exit code %s)
+tests/test_run.py,string,236,"test_goes_on: after the dated note the same command runs the unit as a new attempt (a03), whose result equals the original bytes;"
+tests/test_run.py,string,298,"import os, shutil, signal, sys, time sys.path.insert(0, %r) unit, out, mode = sys.argv[sys.argv.index(""--unit"") + 1], sys.argv[sys.argv.index(""--out"") + 1], os.environ[""F06_STAND_IN""] first = out.ends"
+tests/test_run.py,string,365,"v8: state check_failed: no second attempt, no new unit, exit code 2, the attempt is kept and recorded on disk (exit code %s, %d starts)"
+tests/test_run.py,string,369,v8: a restart with the persisted record is refused with exit code 2 and starts no unit (exit code %s)
+tests/test_run.py,string,394,"v8: an %s raised inside the worker ends it with exit code %d; not repeated, no further unit, exit code 2, recorded (exit code %s, %d starts)"
+tests/test_run.py,string,415,"test_value_invariant (%s): the ValueError of the real check ends the worker with exit code %d; not repeated, no further unit, exit code 2,"
+tests/test_run.py,string,421,"test_value_other: negative control: another ValueError (an unknown unit, plan.py parse) stays on the retry path (worker exit codes %s)"
+tests/test_run.py,string,450,"test_record_first: an interruption after the check and before the line of units.jsonl leaves the durable record, and the restart"
+tests/test_run.py,string,464,test_evidence: verify.failure_evidence finds the three pieces of evidence before the start (%s) and none after the supervisor
+tests/test_run.py,string,472,"test_reconcile: a line of units.jsonl without its record, a worker log with the mark of cell.py and an interrupted record become"
+tests/test_run.py,string,481,"test_reconcile_none: negative control: a system failure (state failed, a memory error in the log) makes no record, and the run goes on (exit code %s)"
+tests/test_run.py,string,493,"test_dry_run: a dry run that finds a failing finished cell writes the record, moves the cell to failed_cells/ and writes a line of units.jsonl (exit code %s)"
+tests/test_run.py,string,498,test_move: the next start completes an interrupted move (no second record) and then refuses with exit code 2 (exit code %s)
+tests/test_run.py,string,505,"test_new_attempt: after the note the same call runs the unit as a new attempt; the kept cell stays, and the new cell is never moved (exit codes %s, %s)"
+tests/test_run.py,string,513,test_outside: a damaged finished cell outside the plan of the call (--units t90_s0_sym20) stops the run with exit code 2 before any
+tests/test_run.py,string,520,"test_outside_ok: negative control: an intact cell outside the plan passes the check, stays in cells/, and the restricted run goes on (exit code %s)"
+tools/compare_prep.py,name,73,cluster
+tools/compare_prep.py,string,76,cluster against laptop: %s; %d differences

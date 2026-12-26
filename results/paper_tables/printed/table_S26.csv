@@ -1,0 +1,361 @@
+row,column,value
+"Clean labels, Preset settings","one class, All",0.0
+"Clean labels, Preset settings","one class, Shortest",0.0
+"Clean labels, Preset settings","one class, Longest",0.0
+"Clean labels, Preset settings","most frequent class, All",50.0
+"Clean labels, Preset settings","most frequent class, Shortest",44.8
+"Clean labels, Preset settings","most frequent class, Longest",57.4
+"Clean labels, Preset settings","gain, All",34.4
+"Clean labels, Preset settings","gain, Shortest",42.7
+"Clean labels, Preset settings","gain, Longest",21.1
+"Clean labels, Preset settings","agreement, All",92.5
+"Clean labels, Preset settings","agreement, Shortest",94.7
+"Clean labels, Preset settings","agreement, Longest",88.2
+"Clean labels, Search of the rate","one class, All",0.1
+"Clean labels, Search of the rate","one class, Shortest",0.0
+"Clean labels, Search of the rate","one class, Longest",0.4
+"Clean labels, Search of the rate","most frequent class, All",50.3
+"Clean labels, Search of the rate","most frequent class, Shortest",45.0
+"Clean labels, Search of the rate","most frequent class, Longest",57.9
+"Clean labels, Search of the rate","gain, All",34.6
+"Clean labels, Search of the rate","gain, Shortest",42.7
+"Clean labels, Search of the rate","gain, Longest",21.3
+"Clean labels, Search of the rate","agreement, All",92.8
+"Clean labels, Search of the rate","agreement, Shortest",94.2
+"Clean labels, Search of the rate","agreement, Longest",89.1
+"Clean labels, Search of the strength","one class, All",0.0
+"Clean labels, Search of the strength","one class, Shortest",0.0
+"Clean labels, Search of the strength","one class, Longest",0.0
+"Clean labels, Search of the strength","most frequent class, All",50.2
+"Clean labels, Search of the strength","most frequent class, Shortest",44.8
+"Clean labels, Search of the strength","most frequent class, Longest",58.2
+"Clean labels, Search of the strength","gain, All",35.1
+"Clean labels, Search of the strength","gain, Shortest",43.3
+"Clean labels, Search of the strength","gain, Longest",22.1
+"Clean labels, Search of the strength","agreement, All",95.7
+"Clean labels, Search of the strength","agreement, Shortest",97.0
+"Clean labels, Search of the strength","agreement, Longest",93.4
+"Clean labels, Joint search","one class, All",0.1
+"Clean labels, Joint search","one class, Shortest",0.0
+"Clean labels, Joint search","one class, Longest",0.0
+"Clean labels, Joint search","most frequent class, All",50.1
+"Clean labels, Joint search","most frequent class, Shortest",44.9
+"Clean labels, Joint search","most frequent class, Longest",57.7
+"Clean labels, Joint search","gain, All",35.1
+"Clean labels, Joint search","gain, Shortest",43.2
+"Clean labels, Joint search","gain, Longest",22.3
+"Clean labels, Joint search","agreement, All",95.4
+"Clean labels, Joint search","agreement, Shortest",95.6
+"Clean labels, Joint search","agreement, Longest",94.1
+"Clean labels, Target level 1","one class, All",0.0
+"Clean labels, Target level 1","one class, Shortest",0.0
+"Clean labels, Target level 1","one class, Longest",0.0
+"Clean labels, Target level 1","most frequent class, All",50.9
+"Clean labels, Target level 1","most frequent class, Shortest",44.6
+"Clean labels, Target level 1","most frequent class, Longest",59.5
+"Clean labels, Target level 1","gain, All",34.5
+"Clean labels, Target level 1","gain, Shortest",43.1
+"Clean labels, Target level 1","gain, Longest",20.8
+"Clean labels, Target level 1","agreement, All",96.2
+"Clean labels, Target level 1","agreement, Shortest",97.5
+"Clean labels, Target level 1","agreement, Longest",94.0
+"Clean labels, Target level 3","one class, All",1.3
+"Clean labels, Target level 3","one class, Shortest",0.0
+"Clean labels, Target level 3","one class, Longest",4.0
+"Clean labels, Target level 3","most frequent class, All",52.6
+"Clean labels, Target level 3","most frequent class, Shortest",45.6
+"Clean labels, Target level 3","most frequent class, Longest",62.0
+"Clean labels, Target level 3","gain, All",33.0
+"Clean labels, Target level 3","gain, Shortest",41.7
+"Clean labels, Target level 3","gain, Longest",19.2
+"Clean labels, Target level 3","agreement, All",94.5
+"Clean labels, Target level 3","agreement, Shortest",95.3
+"Clean labels, Target level 3","agreement, Longest",92.2
+"Symmetric 20%, Preset settings","one class, All",0.0
+"Symmetric 20%, Preset settings","one class, Shortest",0.0
+"Symmetric 20%, Preset settings","one class, Longest",0.0
+"Symmetric 20%, Preset settings","most frequent class, All",50.2
+"Symmetric 20%, Preset settings","most frequent class, Shortest",43.9
+"Symmetric 20%, Preset settings","most frequent class, Longest",58.2
+"Symmetric 20%, Preset settings","gain, All",31.5
+"Symmetric 20%, Preset settings","gain, Shortest",38.0
+"Symmetric 20%, Preset settings","gain, Longest",18.7
+"Symmetric 20%, Preset settings","agreement, All",90.2
+"Symmetric 20%, Preset settings","agreement, Shortest",91.6
+"Symmetric 20%, Preset settings","agreement, Longest",86.1
+"Symmetric 20%, Search of the rate","one class, All",0.4
+"Symmetric 20%, Search of the rate","one class, Shortest",0.0
+"Symmetric 20%, Search of the rate","one class, Longest",1.2
+"Symmetric 20%, Search of the rate","most frequent class, All",50.4
+"Symmetric 20%, Search of the rate","most frequent class, Shortest",43.9
+"Symmetric 20%, Search of the rate","most frequent class, Longest",58.9
+"Symmetric 20%, Search of the rate","gain, All",32.1
+"Symmetric 20%, Search of the rate","gain, Shortest",38.9
+"Symmetric 20%, Search of the rate","gain, Longest",19.3
+"Symmetric 20%, Search of the rate","agreement, All",91.0
+"Symmetric 20%, Search of the rate","agreement, Shortest",92.4
+"Symmetric 20%, Search of the rate","agreement, Longest",86.6
+"Symmetric 20%, Search of the strength","one class, All",1.1
+"Symmetric 20%, Search of the strength","one class, Shortest",1.0
+"Symmetric 20%, Search of the strength","one class, Longest",1.6
+"Symmetric 20%, Search of the strength","most frequent class, All",51.4
+"Symmetric 20%, Search of the strength","most frequent class, Shortest",46.6
+"Symmetric 20%, Search of the strength","most frequent class, Longest",58.9
+"Symmetric 20%, Search of the strength","gain, All",32.8
+"Symmetric 20%, Search of the strength","gain, Shortest",39.9
+"Symmetric 20%, Search of the strength","gain, Longest",20.3
+"Symmetric 20%, Search of the strength","agreement, All",92.8
+"Symmetric 20%, Search of the strength","agreement, Shortest",92.9
+"Symmetric 20%, Search of the strength","agreement, Longest",90.9
+"Symmetric 20%, Joint search","one class, All",0.8
+"Symmetric 20%, Joint search","one class, Shortest",0.6
+"Symmetric 20%, Joint search","one class, Longest",0.8
+"Symmetric 20%, Joint search","most frequent class, All",51.1
+"Symmetric 20%, Joint search","most frequent class, Shortest",46.3
+"Symmetric 20%, Joint search","most frequent class, Longest",58.3
+"Symmetric 20%, Joint search","gain, All",33.0
+"Symmetric 20%, Joint search","gain, Shortest",40.5
+"Symmetric 20%, Joint search","gain, Longest",20.4
+"Symmetric 20%, Joint search","agreement, All",93.0
+"Symmetric 20%, Joint search","agreement, Shortest",93.4
+"Symmetric 20%, Joint search","agreement, Longest",91.1
+"Symmetric 20%, Target level 1","one class, All",0.0
+"Symmetric 20%, Target level 1","one class, Shortest",0.0
+"Symmetric 20%, Target level 1","one class, Longest",0.0
+"Symmetric 20%, Target level 1","most frequent class, All",51.1
+"Symmetric 20%, Target level 1","most frequent class, Shortest",44.0
+"Symmetric 20%, Target level 1","most frequent class, Longest",60.0
+"Symmetric 20%, Target level 1","gain, All",31.6
+"Symmetric 20%, Target level 1","gain, Shortest",38.1
+"Symmetric 20%, Target level 1","gain, Longest",18.7
+"Symmetric 20%, Target level 1","agreement, All",94.2
+"Symmetric 20%, Target level 1","agreement, Shortest",94.6
+"Symmetric 20%, Target level 1","agreement, Longest",91.6
+"Symmetric 20%, Target level 3","one class, All",2.3
+"Symmetric 20%, Target level 3","one class, Shortest",0.0
+"Symmetric 20%, Target level 3","one class, Longest",6.9
+"Symmetric 20%, Target level 3","most frequent class, All",53.7
+"Symmetric 20%, Target level 3","most frequent class, Shortest",46.0
+"Symmetric 20%, Target level 3","most frequent class, Longest",63.7
+"Symmetric 20%, Target level 3","gain, All",30.7
+"Symmetric 20%, Target level 3","gain, Shortest",38.2
+"Symmetric 20%, Target level 3","gain, Longest",17.8
+"Symmetric 20%, Target level 3","agreement, All",92.6
+"Symmetric 20%, Target level 3","agreement, Shortest",92.6
+"Symmetric 20%, Target level 3","agreement, Longest",90.3
+"Class-dependent 20%, Preset settings","one class, All",0.1
+"Class-dependent 20%, Preset settings","one class, Shortest",0.0
+"Class-dependent 20%, Preset settings","one class, Longest",0.4
+"Class-dependent 20%, Preset settings","most frequent class, All",55.6
+"Class-dependent 20%, Preset settings","most frequent class, Shortest",46.7
+"Class-dependent 20%, Preset settings","most frequent class, Longest",66.5
+"Class-dependent 20%, Preset settings","gain, All",29.6
+"Class-dependent 20%, Preset settings","gain, Shortest",35.9
+"Class-dependent 20%, Preset settings","gain, Longest",17.2
+"Class-dependent 20%, Preset settings","agreement, All",89.8
+"Class-dependent 20%, Preset settings","agreement, Shortest",90.7
+"Class-dependent 20%, Preset settings","agreement, Longest",86.7
+"Class-dependent 20%, Search of the rate","one class, All",2.4
+"Class-dependent 20%, Search of the rate","one class, Shortest",0.0
+"Class-dependent 20%, Search of the rate","one class, Longest",7.1
+"Class-dependent 20%, Search of the rate","most frequent class, All",56.7
+"Class-dependent 20%, Search of the rate","most frequent class, Shortest",47.8
+"Class-dependent 20%, Search of the rate","most frequent class, Longest",68.9
+"Class-dependent 20%, Search of the rate","gain, All",29.9
+"Class-dependent 20%, Search of the rate","gain, Shortest",36.6
+"Class-dependent 20%, Search of the rate","gain, Longest",17.3
+"Class-dependent 20%, Search of the rate","agreement, All",90.8
+"Class-dependent 20%, Search of the rate","agreement, Shortest",91.6
+"Class-dependent 20%, Search of the rate","agreement, Longest",88.6
+"Class-dependent 20%, Search of the strength","one class, All",6.3
+"Class-dependent 20%, Search of the strength","one class, Shortest",1.8
+"Class-dependent 20%, Search of the strength","one class, Longest",16.5
+"Class-dependent 20%, Search of the strength","most frequent class, All",58.1
+"Class-dependent 20%, Search of the strength","most frequent class, Shortest",49.4
+"Class-dependent 20%, Search of the strength","most frequent class, Longest",71.4
+"Class-dependent 20%, Search of the strength","gain, All",30.0
+"Class-dependent 20%, Search of the strength","gain, Shortest",36.9
+"Class-dependent 20%, Search of the strength","gain, Longest",17.5
+"Class-dependent 20%, Search of the strength","agreement, All",94.2
+"Class-dependent 20%, Search of the strength","agreement, Shortest",93.0
+"Class-dependent 20%, Search of the strength","agreement, Longest",94.5
+"Class-dependent 20%, Joint search","one class, All",4.8
+"Class-dependent 20%, Joint search","one class, Shortest",0.6
+"Class-dependent 20%, Joint search","one class, Longest",11.9
+"Class-dependent 20%, Joint search","most frequent class, All",58.3
+"Class-dependent 20%, Joint search","most frequent class, Shortest",49.1
+"Class-dependent 20%, Joint search","most frequent class, Longest",71.7
+"Class-dependent 20%, Joint search","gain, All",30.1
+"Class-dependent 20%, Joint search","gain, Shortest",37.4
+"Class-dependent 20%, Joint search","gain, Longest",17.5
+"Class-dependent 20%, Joint search","agreement, All",93.4
+"Class-dependent 20%, Joint search","agreement, Shortest",92.8
+"Class-dependent 20%, Joint search","agreement, Longest",93.7
+"Class-dependent 20%, Target level 1","one class, All",3.6
+"Class-dependent 20%, Target level 1","one class, Shortest",0.0
+"Class-dependent 20%, Target level 1","one class, Longest",10.9
+"Class-dependent 20%, Target level 1","most frequent class, All",57.3
+"Class-dependent 20%, Target level 1","most frequent class, Shortest",46.4
+"Class-dependent 20%, Target level 1","most frequent class, Longest",70.8
+"Class-dependent 20%, Target level 1","gain, All",29.4
+"Class-dependent 20%, Target level 1","gain, Shortest",36.2
+"Class-dependent 20%, Target level 1","gain, Longest",16.5
+"Class-dependent 20%, Target level 1","agreement, All",94.4
+"Class-dependent 20%, Target level 1","agreement, Shortest",94.7
+"Class-dependent 20%, Target level 1","agreement, Longest",92.6
+"Class-dependent 20%, Target level 3","one class, All",6.3
+"Class-dependent 20%, Target level 3","one class, Shortest",0.0
+"Class-dependent 20%, Target level 3","one class, Longest",18.1
+"Class-dependent 20%, Target level 3","most frequent class, All",60.7
+"Class-dependent 20%, Target level 3","most frequent class, Shortest",49.3
+"Class-dependent 20%, Target level 3","most frequent class, Longest",75.3
+"Class-dependent 20%, Target level 3","gain, All",27.9
+"Class-dependent 20%, Target level 3","gain, Shortest",35.7
+"Class-dependent 20%, Target level 3","gain, Longest",14.6
+"Class-dependent 20%, Target level 3","agreement, All",93.6
+"Class-dependent 20%, Target level 3","agreement, Shortest",92.4
+"Class-dependent 20%, Target level 3","agreement, Longest",93.9
+"Symmetric 10%, Preset settings","one class, All",0.0
+"Symmetric 10%, Preset settings","one class, Shortest",0.0
+"Symmetric 10%, Preset settings","one class, Longest",0.0
+"Symmetric 10%, Preset settings","most frequent class, All",49.9
+"Symmetric 10%, Preset settings","most frequent class, Shortest",43.9
+"Symmetric 10%, Preset settings","most frequent class, Longest",57.9
+"Symmetric 10%, Preset settings","gain, All",33.1
+"Symmetric 10%, Preset settings","gain, Shortest",40.5
+"Symmetric 10%, Preset settings","gain, Longest",20.1
+"Symmetric 10%, Preset settings","agreement, All",91.4
+"Symmetric 10%, Preset settings","agreement, Shortest",93.2
+"Symmetric 10%, Preset settings","agreement, Longest",87.3
+"Symmetric 10%, Search of the rate","one class, All",0.0
+"Symmetric 10%, Search of the rate","one class, Shortest",0.0
+"Symmetric 10%, Search of the rate","one class, Longest",0.0
+"Symmetric 10%, Search of the rate","most frequent class, All",50.2
+"Symmetric 10%, Search of the rate","most frequent class, Shortest",44.4
+"Symmetric 10%, Search of the rate","most frequent class, Longest",58.3
+"Symmetric 10%, Search of the rate","gain, All",33.5
+"Symmetric 10%, Search of the rate","gain, Shortest",41.0
+"Symmetric 10%, Search of the rate","gain, Longest",20.4
+"Symmetric 10%, Search of the rate","agreement, All",92.0
+"Symmetric 10%, Search of the rate","agreement, Shortest",93.5
+"Symmetric 10%, Search of the rate","agreement, Longest",87.8
+"Symmetric 10%, Search of the strength","one class, All",0.0
+"Symmetric 10%, Search of the strength","one class, Shortest",0.0
+"Symmetric 10%, Search of the strength","one class, Longest",0.0
+"Symmetric 10%, Search of the strength","most frequent class, All",50.4
+"Symmetric 10%, Search of the strength","most frequent class, Shortest",45.7
+"Symmetric 10%, Search of the strength","most frequent class, Longest",57.6
+"Symmetric 10%, Search of the strength","gain, All",34.0
+"Symmetric 10%, Search of the strength","gain, Shortest",41.6
+"Symmetric 10%, Search of the strength","gain, Longest",21.3
+"Symmetric 10%, Search of the strength","agreement, All",94.5
+"Symmetric 10%, Search of the strength","agreement, Shortest",94.1
+"Symmetric 10%, Search of the strength","agreement, Longest",93.1
+"Symmetric 10%, Joint search","one class, All",0.5
+"Symmetric 10%, Joint search","one class, Shortest",1.0
+"Symmetric 10%, Joint search","one class, Longest",0.4
+"Symmetric 10%, Joint search","most frequent class, All",50.5
+"Symmetric 10%, Joint search","most frequent class, Shortest",45.9
+"Symmetric 10%, Joint search","most frequent class, Longest",57.8
+"Symmetric 10%, Joint search","gain, All",34.1
+"Symmetric 10%, Joint search","gain, Shortest",41.7
+"Symmetric 10%, Joint search","gain, Longest",21.6
+"Symmetric 10%, Joint search","agreement, All",94.0
+"Symmetric 10%, Joint search","agreement, Shortest",94.1
+"Symmetric 10%, Joint search","agreement, Longest",92.3
+"Symmetric 10%, Target level 1","one class, All",0.0
+"Symmetric 10%, Target level 1","one class, Shortest",0.0
+"Symmetric 10%, Target level 1","one class, Longest",0.0
+"Symmetric 10%, Target level 1","most frequent class, All",50.8
+"Symmetric 10%, Target level 1","most frequent class, Shortest",43.9
+"Symmetric 10%, Target level 1","most frequent class, Longest",59.4
+"Symmetric 10%, Target level 1","gain, All",33.1
+"Symmetric 10%, Target level 1","gain, Shortest",40.7
+"Symmetric 10%, Target level 1","gain, Longest",19.9
+"Symmetric 10%, Target level 1","agreement, All",95.5
+"Symmetric 10%, Target level 1","agreement, Shortest",96.1
+"Symmetric 10%, Target level 1","agreement, Longest",93.4
+"Symmetric 10%, Target level 3","one class, All",1.3
+"Symmetric 10%, Target level 3","one class, Shortest",0.0
+"Symmetric 10%, Target level 3","one class, Longest",3.8
+"Symmetric 10%, Target level 3","most frequent class, All",52.6
+"Symmetric 10%, Target level 3","most frequent class, Shortest",45.2
+"Symmetric 10%, Target level 3","most frequent class, Longest",61.8
+"Symmetric 10%, Target level 3","gain, All",31.9
+"Symmetric 10%, Target level 3","gain, Shortest",40.0
+"Symmetric 10%, Target level 3","gain, Longest",18.6
+"Symmetric 10%, Target level 3","agreement, All",94.0
+"Symmetric 10%, Target level 3","agreement, Shortest",94.4
+"Symmetric 10%, Target level 3","agreement, Longest",91.7
+"Symmetric 40%, Preset settings","one class, All",0.0
+"Symmetric 40%, Preset settings","one class, Shortest",0.0
+"Symmetric 40%, Preset settings","one class, Longest",0.0
+"Symmetric 40%, Preset settings","most frequent class, All",49.7
+"Symmetric 40%, Preset settings","most frequent class, Shortest",42.4
+"Symmetric 40%, Preset settings","most frequent class, Longest",58.5
+"Symmetric 40%, Preset settings","gain, All",24.1
+"Symmetric 40%, Preset settings","gain, Shortest",28.2
+"Symmetric 40%, Preset settings","gain, Longest",13.6
+"Symmetric 40%, Preset settings","agreement, All",83.8
+"Symmetric 40%, Preset settings","agreement, Shortest",86.3
+"Symmetric 40%, Preset settings","agreement, Longest",79.9
+"Symmetric 40%, Search of the rate","one class, All",0.7
+"Symmetric 40%, Search of the rate","one class, Shortest",0.0
+"Symmetric 40%, Search of the rate","one class, Longest",2.0
+"Symmetric 40%, Search of the rate","most frequent class, All",51.3
+"Symmetric 40%, Search of the rate","most frequent class, Shortest",43.3
+"Symmetric 40%, Search of the rate","most frequent class, Longest",61.1
+"Symmetric 40%, Search of the rate","gain, All",25.5
+"Symmetric 40%, Search of the rate","gain, Shortest",30.3
+"Symmetric 40%, Search of the rate","gain, Longest",14.3
+"Symmetric 40%, Search of the rate","agreement, All",84.2
+"Symmetric 40%, Search of the rate","agreement, Shortest",87.3
+"Symmetric 40%, Search of the rate","agreement, Longest",79.4
+"Symmetric 40%, Search of the strength","one class, All",2.8
+"Symmetric 40%, Search of the strength","one class, Shortest",2.2
+"Symmetric 40%, Search of the strength","one class, Longest",6.2
+"Symmetric 40%, Search of the strength","most frequent class, All",53.2
+"Symmetric 40%, Search of the strength","most frequent class, Shortest",47.3
+"Symmetric 40%, Search of the strength","most frequent class, Longest",62.7
+"Symmetric 40%, Search of the strength","gain, All",26.7
+"Symmetric 40%, Search of the strength","gain, Shortest",31.9
+"Symmetric 40%, Search of the strength","gain, Longest",14.9
+"Symmetric 40%, Search of the strength","agreement, All",86.5
+"Symmetric 40%, Search of the strength","agreement, Shortest",86.7
+"Symmetric 40%, Search of the strength","agreement, Longest",82.2
+"Symmetric 40%, Joint search","one class, All",2.0
+"Symmetric 40%, Joint search","one class, Shortest",0.2
+"Symmetric 40%, Joint search","one class, Longest",4.8
+"Symmetric 40%, Joint search","most frequent class, All",53.1
+"Symmetric 40%, Joint search","most frequent class, Shortest",45.6
+"Symmetric 40%, Joint search","most frequent class, Longest",63.5
+"Symmetric 40%, Joint search","gain, All",27.1
+"Symmetric 40%, Joint search","gain, Shortest",32.7
+"Symmetric 40%, Joint search","gain, Longest",15.1
+"Symmetric 40%, Joint search","agreement, All",86.3
+"Symmetric 40%, Joint search","agreement, Shortest",88.4
+"Symmetric 40%, Joint search","agreement, Longest",82.1
+"Symmetric 40%, Target level 1","one class, All",0.7
+"Symmetric 40%, Target level 1","one class, Shortest",0.0
+"Symmetric 40%, Target level 1","one class, Longest",2.0
+"Symmetric 40%, Target level 1","most frequent class, All",52.5
+"Symmetric 40%, Target level 1","most frequent class, Shortest",42.8
+"Symmetric 40%, Target level 1","most frequent class, Longest",63.9
+"Symmetric 40%, Target level 1","gain, All",25.4
+"Symmetric 40%, Target level 1","gain, Shortest",28.6
+"Symmetric 40%, Target level 1","gain, Longest",13.9
+"Symmetric 40%, Target level 1","agreement, All",89.1
+"Symmetric 40%, Target level 1","agreement, Shortest",89.8
+"Symmetric 40%, Target level 1","agreement, Longest",85.2
+"Symmetric 40%, Target level 3","one class, All",9.5
+"Symmetric 40%, Target level 3","one class, Shortest",0.0
+"Symmetric 40%, Target level 3","one class, Longest",19.2
+"Symmetric 40%, Target level 3","most frequent class, All",58.2
+"Symmetric 40%, Target level 3","most frequent class, Shortest",46.6
+"Symmetric 40%, Target level 3","most frequent class, Longest",71.2
+"Symmetric 40%, Target level 3","gain, All",24.4
+"Symmetric 40%, Target level 3","gain, Shortest",29.9
+"Symmetric 40%, Target level 3","gain, Longest",12.8
+"Symmetric 40%, Target level 3","agreement, All",86.1
+"Symmetric 40%, Target level 3","agreement, Shortest",87.4
+"Symmetric 40%, Target level 3","agreement, Longest",84.4

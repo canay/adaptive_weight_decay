@@ -1,0 +1,14 @@
+row,column,value
+Preset interaction,smallest mean,1.39
+Preset interaction,largest mean,1.72
+Preset interaction,largest p,2.4e-5
+Preset minus joint search,smallest mean,1.24
+Preset minus joint search,largest mean,1.54
+Preset minus joint search,largest p,0.00031
+Preset minus target level 1,smallest mean,1.36
+Preset minus target level 1,largest mean,1.65
+Preset minus target level 1,largest p,3.1e-6
+Preset minus target level 3,smallest mean,1.63
+Preset minus target level 3,largest mean,1.94
+Preset minus target level 3,largest p,1.3e-6
+both target levels together,largest p,3.1e-6

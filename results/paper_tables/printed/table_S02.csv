@@ -1,0 +1,62 @@
+row,column,value
+Preset interaction,smallest,-0.71
+Preset interaction,largest,8.32
+Preset interaction,spread,9.03
+Preset interaction,above 0.5,19
+Preset interaction,below -0.5,2
+Preset interaction,sign test p,0.004
+Preset minus joint search,smallest,-0.67
+Preset minus joint search,largest,7.47
+Preset minus joint search,spread,8.14
+Preset minus joint search,above 0.5,17
+Preset minus joint search,below -0.5,3
+Preset minus joint search,sign test p,0.013
+Preset minus target level 1,smallest,-0.53
+Preset minus target level 1,largest,7.22
+Preset minus target level 1,spread,7.76
+Preset minus target level 1,above 0.5,21
+Preset minus target level 1,below -0.5,2
+Preset minus target level 1,sign test p,0.00018
+Preset minus target level 3,smallest,-0.46
+Preset minus target level 3,largest,7.86
+Preset minus target level 3,spread,8.32
+Preset minus target level 3,above 0.5,22
+Preset minus target level 3,below -0.5,0
+Preset minus target level 3,sign test p,2.7e-5
+Half of preset minus target level 1,smallest,-0.24
+Half of preset minus target level 1,largest,3.19
+Half of preset minus target level 1,spread,3.42
+Half of preset minus target level 1,above 0.5,14
+Half of preset minus target level 1,below -0.5,0
+Half of preset plus target level 1,smallest,-0.89
+Half of preset plus target level 1,largest,6.14
+Half of preset plus target level 1,spread,7.04
+Half of preset plus target level 1,above 0.5,14
+Half of preset plus target level 1,below -0.5,3
+Half of preset minus target level 3,smallest,-0.45
+Half of preset minus target level 3,largest,4.49
+Half of preset minus target level 3,spread,4.95
+Half of preset minus target level 3,above 0.5,20
+Half of preset minus target level 3,below -0.5,0
+Half of preset plus target level 3,smallest,-3.24
+Half of preset plus target level 3,largest,7.31
+Half of preset plus target level 3,spread,10.55
+Half of preset plus target level 3,above 0.5,11
+Half of preset plus target level 3,below -0.5,7
+Cross-entropy minus GCE,smallest,-0.94
+Cross-entropy minus GCE,largest,7.25
+Cross-entropy minus GCE,spread,8.20
+Cross-entropy minus GCE,above 0.5,13
+Cross-entropy minus GCE,below -0.5,1
+Cross-entropy minus GCE,sign test p,0.004
+Target level 1 minus level 3,smallest,-2.08
+Target level 1 minus level 3,largest,2.34
+Target level 1 minus level 3,spread,4.43
+Target level 1 minus level 3,above 0.5,8
+Target level 1 minus level 3,below -0.5,3
+Target level 1 minus level 3,sign test p,0.185
+Preset minus amount-matched constants,smallest,-0.43
+Preset minus amount-matched constants,largest,0.87
+Preset minus amount-matched constants,spread,1.31
+Preset minus amount-matched constants,above 0.5,7
+Preset minus amount-matched constants,below -0.5,0

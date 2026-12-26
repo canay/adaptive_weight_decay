@@ -1,0 +1,65 @@
+row,column,value
+No decay,"clean, CE",0.058
+No decay,"clean, GCE",0.139
+No decay,"clean, difference",0.081
+No decay,"clean, 95% interval","[0.055, 0.109]"
+No decay,"noisy, CE",0.132
+No decay,"noisy, GCE",0.129
+No decay,"noisy, difference",-0.003
+No decay,"noisy, 95% interval","[-0.048, 0.042]"
+Constant,"clean, CE",0.035
+Constant,"clean, GCE",0.102
+Constant,"clean, difference",0.066
+Constant,"clean, 95% interval","[0.042, 0.092]"
+Constant,"noisy, CE",0.136
+Constant,"noisy, GCE",0.081
+Constant,"noisy, difference",-0.056
+Constant,"noisy, 95% interval","[-0.098, -0.013]"
+A,"clean, CE",0.043
+A,"clean, GCE",0.104
+A,"clean, difference",0.062
+A,"clean, 95% interval","[0.037, 0.088]"
+A,"noisy, CE",0.141
+A,"noisy, GCE",0.086
+A,"noisy, difference",-0.055
+A,"noisy, 95% interval","[-0.099, -0.010]"
+B,"clean, CE",0.053
+B,"clean, GCE",0.103
+B,"clean, difference",0.050
+B,"clean, 95% interval","[0.026, 0.076]"
+B,"noisy, CE",0.156
+B,"noisy, GCE",0.084
+B,"noisy, difference",-0.072
+B,"noisy, 95% interval","[-0.115, -0.028]"
+AdaDecay,"clean, CE",0.035
+AdaDecay,"clean, GCE",0.104
+AdaDecay,"clean, difference",0.068
+AdaDecay,"clean, 95% interval","[0.045, 0.094]"
+AdaDecay,"noisy, CE",0.134
+AdaDecay,"noisy, GCE",0.084
+AdaDecay,"noisy, difference",-0.050
+AdaDecay,"noisy, 95% interval","[-0.093, -0.008]"
+AWD,"clean, CE",0.058
+AWD,"clean, GCE",0.139
+AWD,"clean, difference",0.081
+AWD,"clean, 95% interval","[0.055, 0.110]"
+AWD,"noisy, CE",0.133
+AWD,"noisy, GCE",0.130
+AWD,"noisy, difference",-0.003
+AWD,"noisy, 95% interval","[-0.048, 0.042]"
+SWD,"clean, CE",0.051
+SWD,"clean, GCE",0.127
+SWD,"clean, difference",0.076
+SWD,"clean, 95% interval","[0.052, 0.103]"
+SWD,"noisy, CE",0.132
+SWD,"noisy, GCE",0.115
+SWD,"noisy, difference",-0.017
+SWD,"noisy, 95% interval","[-0.061, 0.028]"
+CWD,"clean, CE",0.040
+CWD,"clean, GCE",0.116
+CWD,"clean, difference",0.076
+CWD,"clean, 95% interval","[0.052, 0.104]"
+CWD,"noisy, CE",0.132
+CWD,"noisy, GCE",0.101
+CWD,"noisy, difference",-0.031
+CWD,"noisy, 95% interval","[-0.076, 0.014]"
